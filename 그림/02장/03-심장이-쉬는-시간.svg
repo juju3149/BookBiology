@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">심장은 쉴 때 피를 받는다</title><desc id="d">분당 75번과 150번 뛸 때 심실이 짜는 시간과 쉬는 시간, 관상동맥 흐름의 개념도</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">심장은 쉴 때 피를 받는다</text>
+<text x="60" y="92" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">분당 75번</text>
+<text x="840" y="92" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">한 박자 0.8초: 짜기 약 0.27초, 쉬기 약 0.53초</text>
+<rect x="60.0" y="106" width="263.2" height="44" rx="4" fill="#ec9a8f" stroke="#ffffff" stroke-width="2"/>
+<text x="191.6" y="134" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">짬</text>
+<rect x="323.2" y="106" width="516.8" height="44" rx="4" fill="#bfe3dc" stroke="#ffffff" stroke-width="2"/>
+<text x="581.6" y="134" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">쉼(피를 채우고, 심장도 피를 받음)</text>
+<path d="M60 230 C99 248 165 247 323 246 C375 174 452 172 530 182 C659 198 762 216 840 230" fill="none" stroke="#2f8f83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 252H840" fill="none" stroke="#9aa8b4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="318" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">분당 150번</text>
+<text x="840" y="318" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">한 박자 0.4초: 쉬는 시간이 더 많이 줄어든다</text>
+<rect x="60.0" y="332" width="195.0" height="44" rx="4" fill="#ec9a8f" stroke="#ffffff" stroke-width="2"/>
+<text x="157.5" y="360" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">짬</text>
+<rect x="255.0" y="332" width="195.0" height="44" rx="4" fill="#bfe3dc" stroke="#ffffff" stroke-width="2"/>
+<text x="352.5" y="360" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">쉼</text>
+<path d="M60 456 C89 474 138 473 255 472 C274 400 304 398 333 408 C382 424 421 442 450 456" fill="none" stroke="#2f8f83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="450.0" y="332" width="195.0" height="44" rx="4" fill="#ec9a8f" stroke="#ffffff" stroke-width="2"/>
+<text x="547.5" y="360" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">짬</text>
+<rect x="645.0" y="332" width="195.0" height="44" rx="4" fill="#bfe3dc" stroke="#ffffff" stroke-width="2"/>
+<text x="742.5" y="360" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">쉼</text>
+<path d="M450 456 C479 474 528 473 645 472 C664 400 694 398 723 408 C772 424 811 442 840 456" fill="none" stroke="#2f8f83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 478H840" fill="none" stroke="#9aa8b4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="60" y="272" font-size="14" fill="#2f8f83" text-anchor="start" font-weight="700">관상동맥으로 들어가는 피(개념도)</text>
+<text x="60" y="498" font-size="14" fill="#2f8f83" text-anchor="start" font-weight="700">관상동맥으로 들어가는 피(개념도)</text>
+<text x="450" y="536" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">맥박이 두 배가 되면 짜는 시간보다 쉬는 시간이 더 크게 줄어든다. 심장의 식사 시간이 짧아지는 셈이다.</text>
+</svg>

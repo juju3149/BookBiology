@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">펌프 두 대가 한 줄로 이어진 고리</title><desc id="d">폐에서 산소를 실은 피가 왼쪽 심장을 거쳐 온몸으로 가고, 온몸을 돈 피가 오른쪽 심장을 거쳐 폐로 간다</desc>
+<rect width="900" height="620" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">펌프 두 대가 한 줄로 이어진 고리</text>
+<rect x="330" y="75" width="240" height="76" rx="10" fill="#eef3f7" stroke="#9fb2c1" stroke-width="2"/>
+<text x="450" y="108" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">폐</text>
+<text x="450" y="134" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">산소를 싣고 이산화탄소를 내린다</text>
+<rect x="330" y="500" width="240" height="76" rx="10" fill="#eef3f7" stroke="#9fb2c1" stroke-width="2"/>
+<text x="450" y="533" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">온몸</text>
+<text x="450" y="559" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">산소를 내리고 이산화탄소를 싣는다</text>
+<rect x="255" y="215" width="390" height="225" rx="26" fill="#fbeceb" stroke="#d9a19b" stroke-width="2"/>
+<rect x="275" y="235" width="150" height="70" rx="12" fill="#cfe3f4" stroke="#1f6fb2" stroke-width="2"/>
+<text x="350" y="266" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">오른심방</text>
+<text x="350" y="289" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">온몸의 피를 받음</text>
+<rect x="275" y="335" width="150" height="82" rx="12" fill="#a9cdea" stroke="#1f6fb2" stroke-width="4"/>
+<text x="350" y="372" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">오른심실</text>
+<text x="350" y="396" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">폐로 보냄</text>
+<rect x="475" y="235" width="150" height="70" rx="12" fill="#f8d3cd" stroke="#c0392b" stroke-width="2"/>
+<text x="550" y="266" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">왼심방</text>
+<text x="550" y="289" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">폐의 피를 받음</text>
+<rect x="475" y="335" width="150" height="82" rx="12" fill="#f0aaa0" stroke="#c0392b" stroke-width="10"/>
+<text x="550" y="372" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">왼심실</text>
+<text x="550" y="396" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">온몸으로 보냄</text>
+<path d="M350 307V322" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="350.0,334.0 344.0,319.6 356.0,319.6" fill="#1f6fb2"/>
+<path d="M550 307V322" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="550.0,334.0 544.0,319.6 556.0,319.6" fill="#c0392b"/>
+<path d="M328 538H120V270H261" fill="none" stroke="#1f6fb2" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 292V248" fill="none" stroke="#ffffff" stroke-width="19" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M273 376H200V113H314" fill="none" stroke="#1f6fb2" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="333.0,113.0 309.6,122.8 309.6,103.2" fill="#1f6fb2"/>
+<path d="M572 113H700V270H641" fill="none" stroke="#c0392b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="623.0,270.0 646.4,260.2 646.4,279.8" fill="#c0392b"/>
+<path d="M631 376H780V538H588" fill="none" stroke="#c0392b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="569.0,538.0 592.4,528.2 592.4,547.8" fill="#c0392b"/>
+<polygon points="279.0,270.0 255.6,279.8 255.6,260.2" fill="#1f6fb2"/>
+<text x="185" y="190" font-size="17" fill="#1f6fb2" text-anchor="end" font-weight="700">폐순환</text>
+<text x="185" y="213" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">짧은 길</text>
+<text x="795" y="440" font-size="17" fill="#c0392b" text-anchor="start" font-weight="700">온몸순환</text>
+<text x="795" y="463" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">긴 길</text>
+<rect x="36" y="588" width="26" height="12" rx="3" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="70" y="600" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">산소가 적은 피</text>
+<rect x="190" y="588" width="26" height="12" rx="3" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="224" y="600" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">산소가 많은 피</text>
+<text x="864" y="600" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">왼심실의 테두리가 굵은 것은 벽이 두껍다는 뜻</text>
+</svg>

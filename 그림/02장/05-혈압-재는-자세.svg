@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">같은 사람도 자세에 따라 숫자가 달라진다</title><desc id="d">의자에 등을 기대고 팔을 심장 높이에 받친 자세와 어긋났을 때 늘어나는 수축기 혈압</desc>
+<rect width="900" height="600" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">같은 사람도 자세에 따라 숫자가 달라진다</text>
+<rect x="30" y="65" width="440" height="490" rx="12" fill="#f4f9f8" stroke="#bfd9d3" stroke-width="2"/>
+<text x="250" y="97" font-size="19" fill="#2f8f83" text-anchor="middle" font-weight="700">바르게 재는 자세</text>
+<path d="M150 190V400" fill="none" stroke="#8d6e53" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146 400H262" fill="none" stroke="#8d6e53" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M155 404V505M255 404V505" fill="none" stroke="#8d6e53" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="195" cy="165" r="30" fill="#f4cfae" stroke="#b98a63" stroke-width="2"/>
+<path d="M172 212Q195 196 220 212L226 385H166Z" fill="#7fb2dc" stroke="#3f7fb3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 383H300V486" fill="none" stroke="#33475b" stroke-width="28" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300 492H328" fill="none" stroke="#33475b" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 506H440" fill="none" stroke="#c5ccd3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="292" y="306" width="160" height="12" rx="3" fill="#c79a6b" stroke="#8d6e53" stroke-width="2"/>
+<path d="M438 318V504" fill="none" stroke="#8d6e53" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214 232L262 288L346 294" fill="none" stroke="#f4cfae" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="222" y="234" width="36" height="32" rx="6" fill="#c0392b" stroke="#8e2a20" stroke-width="2"/>
+<rect x="372" y="268" width="58" height="36" rx="5" fill="#33475b" stroke="none" stroke-width="2"/>
+<text x="401" y="292" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">120/80</text>
+<circle cx="205" cy="256" r="7" fill="#c0392b"/>
+<path d="M60 256H196" fill="none" stroke="#c0392b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="60" y="246" font-size="14" fill="#c0392b" text-anchor="start" font-weight="700">심장 높이</text>
+<text x="60" y="166" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">말하지 않기</text>
+<text x="60" y="332" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">등 기대기</text>
+<text x="270" y="236" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">커프는 심장 높이에</text>
+<text x="330" y="350" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">팔 받치기</text>
+<text x="60" y="532" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">두 발은 바닥에, 다리는 꼬지 않기</text>
+<rect x="490" y="65" width="380" height="490" rx="12" fill="#fdf6f1" stroke="#ecc9ae" stroke-width="2"/>
+<text x="680" y="97" font-size="18" fill="#d9731a" text-anchor="middle" font-weight="700">어긋나면 위 숫자가 이만큼 커진다</text>
+<rect x="510" y="122" width="340" height="48" rx="8" fill="#ffffff" stroke="#ecd9c9" stroke-width="1.5"/>
+<text x="526" y="153" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">팔을 무릎에 둠</text>
+<text x="836" y="153" font-size="18" fill="#c0392b" text-anchor="end" font-weight="700">평균 +3.9</text>
+<rect x="510" y="180" width="340" height="48" rx="8" fill="#ffffff" stroke="#ecd9c9" stroke-width="1.5"/>
+<text x="526" y="211" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">팔을 옆으로 늘어뜨림</text>
+<text x="836" y="211" font-size="18" fill="#c0392b" text-anchor="end" font-weight="700">평균 +6.5</text>
+<rect x="510" y="238" width="340" height="48" rx="8" fill="#ffffff" stroke="#ecd9c9" stroke-width="1.5"/>
+<text x="526" y="269" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">커프가 두 치수 작음</text>
+<text x="836" y="269" font-size="18" fill="#c0392b" text-anchor="end" font-weight="700">평균 +19.5</text>
+<rect x="510" y="296" width="340" height="48" rx="8" fill="#ffffff" stroke="#ecd9c9" stroke-width="1.5"/>
+<text x="526" y="327" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">재는 동안 말함</text>
+<text x="836" y="327" font-size="18" fill="#c0392b" text-anchor="end" font-weight="700">+4 ~ +19</text>
+<rect x="510" y="354" width="340" height="48" rx="8" fill="#ffffff" stroke="#ecd9c9" stroke-width="1.5"/>
+<text x="526" y="385" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">소변이 차 있음</text>
+<text x="836" y="385" font-size="18" fill="#c0392b" text-anchor="end" font-weight="700">+4 ~ +33</text>
+<rect x="510" y="412" width="340" height="48" rx="8" fill="#ffffff" stroke="#ecd9c9" stroke-width="1.5"/>
+<text x="526" y="443" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">무릎에서 다리를 꼼</text>
+<text x="836" y="443" font-size="18" fill="#c0392b" text-anchor="end" font-weight="700">+3 ~ +15</text>
+<text x="510" y="496" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">단위는 mmHg. 앞의 세 줄은 시험 한 편의 평균이고,</text>
+<text x="510" y="518" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">뒤의 세 줄은 여러 연구에서 나온 범위다.</text>
+<text x="510" y="540" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">내 혈압에서 이만큼 빼면 된다는 뜻은 아니다.</text>
+<text x="450" y="584" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">혈압계의 120/80은 보기로 적은 숫자다.</text>
+</svg>
