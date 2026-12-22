@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">세포막을 지나는 세 가지 길</title><desc id="d">단순 확산, 단백질 통로를 통한 이동, ATP를 쓰는 나트륨-칼륨 펌프</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#33475b"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6fb2"/></marker></defs>
+<rect width="900" height="540" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">세포막을 지나는 세 가지 길</text>
+<rect x="30" y="65" width="840" height="150" fill="#e8f3fb"/><rect x="30" y="285" width="840" height="150" fill="#fff4df"/>
+<text x="45" y="92" font-size="16" fill="#1f6fb2" text-anchor="start" font-weight="700">세포 바깥</text>
+<text x="45" y="424" font-size="16" fill="#b36b12" text-anchor="start" font-weight="700">세포 안쪽</text>
+<circle cx="40" cy="222" r="7" fill="#d98e2b"/><circle cx="40" cy="278" r="7" fill="#d98e2b"/><path d="M38 229v18M42 229v18M38 271v-18M42 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="56" cy="222" r="7" fill="#d98e2b"/><circle cx="56" cy="278" r="7" fill="#d98e2b"/><path d="M54 229v18M58 229v18M54 271v-18M58 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="72" cy="222" r="7" fill="#d98e2b"/><circle cx="72" cy="278" r="7" fill="#d98e2b"/><path d="M70 229v18M74 229v18M70 271v-18M74 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="88" cy="222" r="7" fill="#d98e2b"/><circle cx="88" cy="278" r="7" fill="#d98e2b"/><path d="M86 229v18M90 229v18M86 271v-18M90 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="104" cy="222" r="7" fill="#d98e2b"/><circle cx="104" cy="278" r="7" fill="#d98e2b"/><path d="M102 229v18M106 229v18M102 271v-18M106 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="120" cy="222" r="7" fill="#d98e2b"/><circle cx="120" cy="278" r="7" fill="#d98e2b"/><path d="M118 229v18M122 229v18M118 271v-18M122 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="136" cy="222" r="7" fill="#d98e2b"/><circle cx="136" cy="278" r="7" fill="#d98e2b"/><path d="M134 229v18M138 229v18M134 271v-18M138 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="152" cy="222" r="7" fill="#d98e2b"/><circle cx="152" cy="278" r="7" fill="#d98e2b"/><path d="M150 229v18M154 229v18M150 271v-18M154 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="168" cy="222" r="7" fill="#d98e2b"/><circle cx="168" cy="278" r="7" fill="#d98e2b"/><path d="M166 229v18M170 229v18M166 271v-18M170 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="184" cy="222" r="7" fill="#d98e2b"/><circle cx="184" cy="278" r="7" fill="#d98e2b"/><path d="M182 229v18M186 229v18M182 271v-18M186 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="200" cy="222" r="7" fill="#d98e2b"/><circle cx="200" cy="278" r="7" fill="#d98e2b"/><path d="M198 229v18M202 229v18M198 271v-18M202 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="216" cy="222" r="7" fill="#d98e2b"/><circle cx="216" cy="278" r="7" fill="#d98e2b"/><path d="M214 229v18M218 229v18M214 271v-18M218 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="232" cy="222" r="7" fill="#d98e2b"/><circle cx="232" cy="278" r="7" fill="#d98e2b"/><path d="M230 229v18M234 229v18M230 271v-18M234 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="248" cy="222" r="7" fill="#d98e2b"/><circle cx="248" cy="278" r="7" fill="#d98e2b"/><path d="M246 229v18M250 229v18M246 271v-18M250 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="264" cy="222" r="7" fill="#d98e2b"/><circle cx="264" cy="278" r="7" fill="#d98e2b"/><path d="M262 229v18M266 229v18M262 271v-18M266 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="280" cy="222" r="7" fill="#d98e2b"/><circle cx="280" cy="278" r="7" fill="#d98e2b"/><path d="M278 229v18M282 229v18M278 271v-18M282 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="296" cy="222" r="7" fill="#d98e2b"/><circle cx="296" cy="278" r="7" fill="#d98e2b"/><path d="M294 229v18M298 229v18M294 271v-18M298 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="312" cy="222" r="7" fill="#d98e2b"/><circle cx="312" cy="278" r="7" fill="#d98e2b"/><path d="M310 229v18M314 229v18M310 271v-18M314 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="328" cy="222" r="7" fill="#d98e2b"/><circle cx="328" cy="278" r="7" fill="#d98e2b"/><path d="M326 229v18M330 229v18M326 271v-18M330 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="344" cy="222" r="7" fill="#d98e2b"/><circle cx="344" cy="278" r="7" fill="#d98e2b"/><path d="M342 229v18M346 229v18M342 271v-18M346 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="360" cy="222" r="7" fill="#d98e2b"/><circle cx="360" cy="278" r="7" fill="#d98e2b"/><path d="M358 229v18M362 229v18M358 271v-18M362 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="376" cy="222" r="7" fill="#d98e2b"/><circle cx="376" cy="278" r="7" fill="#d98e2b"/><path d="M374 229v18M378 229v18M374 271v-18M378 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="392" cy="222" r="7" fill="#d98e2b"/><circle cx="392" cy="278" r="7" fill="#d98e2b"/><path d="M390 229v18M394 229v18M390 271v-18M394 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="408" cy="222" r="7" fill="#d98e2b"/><circle cx="408" cy="278" r="7" fill="#d98e2b"/><path d="M406 229v18M410 229v18M406 271v-18M410 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="504" cy="222" r="7" fill="#d98e2b"/><circle cx="504" cy="278" r="7" fill="#d98e2b"/><path d="M502 229v18M506 229v18M502 271v-18M506 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="520" cy="222" r="7" fill="#d98e2b"/><circle cx="520" cy="278" r="7" fill="#d98e2b"/><path d="M518 229v18M522 229v18M518 271v-18M522 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="536" cy="222" r="7" fill="#d98e2b"/><circle cx="536" cy="278" r="7" fill="#d98e2b"/><path d="M534 229v18M538 229v18M534 271v-18M538 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="552" cy="222" r="7" fill="#d98e2b"/><circle cx="552" cy="278" r="7" fill="#d98e2b"/><path d="M550 229v18M554 229v18M550 271v-18M554 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="568" cy="222" r="7" fill="#d98e2b"/><circle cx="568" cy="278" r="7" fill="#d98e2b"/><path d="M566 229v18M570 229v18M566 271v-18M570 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="584" cy="222" r="7" fill="#d98e2b"/><circle cx="584" cy="278" r="7" fill="#d98e2b"/><path d="M582 229v18M586 229v18M582 271v-18M586 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="600" cy="222" r="7" fill="#d98e2b"/><circle cx="600" cy="278" r="7" fill="#d98e2b"/><path d="M598 229v18M602 229v18M598 271v-18M602 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="616" cy="222" r="7" fill="#d98e2b"/><circle cx="616" cy="278" r="7" fill="#d98e2b"/><path d="M614 229v18M618 229v18M614 271v-18M618 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="632" cy="222" r="7" fill="#d98e2b"/><circle cx="632" cy="278" r="7" fill="#d98e2b"/><path d="M630 229v18M634 229v18M630 271v-18M634 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="648" cy="222" r="7" fill="#d98e2b"/><circle cx="648" cy="278" r="7" fill="#d98e2b"/><path d="M646 229v18M650 229v18M646 271v-18M650 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="664" cy="222" r="7" fill="#d98e2b"/><circle cx="664" cy="278" r="7" fill="#d98e2b"/><path d="M662 229v18M666 229v18M662 271v-18M666 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="680" cy="222" r="7" fill="#d98e2b"/><circle cx="680" cy="278" r="7" fill="#d98e2b"/><path d="M678 229v18M682 229v18M678 271v-18M682 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="792" cy="222" r="7" fill="#d98e2b"/><circle cx="792" cy="278" r="7" fill="#d98e2b"/><path d="M790 229v18M794 229v18M790 271v-18M794 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="808" cy="222" r="7" fill="#d98e2b"/><circle cx="808" cy="278" r="7" fill="#d98e2b"/><path d="M806 229v18M810 229v18M806 271v-18M810 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="824" cy="222" r="7" fill="#d98e2b"/><circle cx="824" cy="278" r="7" fill="#d98e2b"/><path d="M822 229v18M826 229v18M822 271v-18M826 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="840" cy="222" r="7" fill="#d98e2b"/><circle cx="840" cy="278" r="7" fill="#d98e2b"/><path d="M838 229v18M842 229v18M838 271v-18M842 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<circle cx="856" cy="222" r="7" fill="#d98e2b"/><circle cx="856" cy="278" r="7" fill="#d98e2b"/><path d="M854 229v18M858 229v18M854 271v-18M858 271v-18" stroke="#e8b873" stroke-width="1.6"/>
+<rect x="415" y="212" width="24" height="76" rx="10" fill="#6fb7a9" stroke="#2f8f83" stroke-width="2"/><rect x="461" y="212" width="24" height="76" rx="10" fill="#6fb7a9" stroke="#2f8f83" stroke-width="2"/>
+<rect x="695" y="206" width="90" height="88" rx="20" fill="#c9bdec" stroke="#6b55b0" stroke-width="3"/>
+<text x="740" y="256" font-size="17" fill="#3d2c78" text-anchor="middle" font-weight="700">펌프</text>
+<line x1="170" y1="150" x2="170" y2="345" stroke="#33475b" stroke-width="3" marker-end="url(#a)"/>
+<circle cx="148" cy="128" r="7" fill="#7f8c8d"/>
+<circle cx="170" cy="118" r="7" fill="#7f8c8d"/>
+<circle cx="192" cy="130" r="7" fill="#7f8c8d"/>
+<circle cx="162" cy="140" r="7" fill="#7f8c8d"/>
+<line x1="450" y1="150" x2="450" y2="345" stroke="#33475b" stroke-width="3" marker-end="url(#a)"/>
+<circle cx="426" cy="128" r="7" fill="#2f8f83"/>
+<circle cx="446" cy="118" r="7" fill="#2f8f83"/>
+<circle cx="470" cy="126" r="7" fill="#2f8f83"/>
+<circle cx="456" cy="138" r="7" fill="#2f8f83"/>
+<path d="M715 340V128" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/><path d="M765 150V345" stroke="#1f6fb2" stroke-width="3" marker-end="url(#b)"/>
+<text x="700" y="118" font-size="15" fill="#c0392b" text-anchor="end" font-weight="700">나트륨 3개</text>
+<text x="780" y="140" font-size="15" fill="#1f6fb2" text-anchor="start" font-weight="700">칼륨 2개</text>
+<path d="M645 320l12-20 2 14 14 0-14 22-1-15z" fill="#f1b50e" stroke="#a87b00"/>
+<text x="638" y="328" font-size="15" fill="#8a6500" text-anchor="end" font-weight="700">ATP 1개</text>
+<text x="170" y="470" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">그냥 통과</text>
+<text x="170" y="496" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">산소, 이산화탄소처럼</text>
+<text x="170" y="518" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">작고 기름에 잘 섞이는 물질</text>
+<text x="450" y="470" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">전용 통로</text>
+<text x="450" y="496" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">물에 녹는 물질은</text>
+<text x="450" y="518" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">단백질 문을 이용</text>
+<text x="740" y="470" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">펌프</text>
+<text x="740" y="496" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">농도를 거슬러 옮기므로</text>
+<text x="740" y="518" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">에너지(ATP)가 필요</text>
+
+</svg>

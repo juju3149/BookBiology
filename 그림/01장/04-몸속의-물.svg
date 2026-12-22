@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">몸속 물의 분포</title><desc id="d">세포 안 약 55퍼센트, 세포 사이 약 30퍼센트, 혈장 약 15퍼센트</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#33475b"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6fb2"/></marker></defs>
+<rect width="900" height="380" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">성인 몸속의 물은 어디에 있을까</text>
+<rect x="50" y="80" width="437" height="110" fill="#f4c27a"/>
+<text x="270.0" y="130" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">세포 안의 물</text>
+<text x="270.0" y="160" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">약 55%</text>
+<rect x="490" y="80" width="237" height="110" fill="#8fc7e8"/>
+<text x="610.0" y="130" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">세포 사이의 물</text>
+<text x="610.0" y="160" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">약 30%</text>
+<rect x="730" y="80" width="117" height="110" fill="#ef9a8d"/>
+<text x="790.0" y="130" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">혈장</text>
+<text x="790.0" y="160" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">약 15%</text>
+<path d="M50 205v12h437v-12M493 205v12h354v-12" fill="none" stroke="#33475b" stroke-width="2"/>
+<text x="268" y="245" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">세포내액: 칼륨이 많다</text>
+<text x="670" y="245" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">세포외액: 나트륨이 많다</text>
+<text x="670" y="270" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">베르나르가 말한 "내부 환경"</text>
+<rect x="50" y="295" width="800" height="62" rx="10" fill="#f3f5f7"/>
+<text x="450" y="320" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">몸무게에서 물이 차지하는 비율</text>
+<text x="450" y="345" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">아기 약 75%   ·   성인 약 50~60%   ·   노년 약 45%까지</text>
+
+</svg>

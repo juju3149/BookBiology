@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 525" width="900" height="525" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">체온을 지키는 음성 되먹임</title><desc id="d">자극, 감지기, 시상하부, 효과기가 고리를 이루어 체온 변화를 되돌린다</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#33475b"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6fb2"/></marker></defs>
+<rect width="900" height="525" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">체온을 지키는 음성 되먹임</text>
+<rect x="335" y="70" width="230" height="84" rx="14" fill="#fde3dd" stroke="#c0492f" stroke-width="2.5"/>
+<text x="450.0" y="100" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">자극: 체온이 오른다</text>
+<text x="450.0" y="126" font-size="15" fill="#3f4d5a" text-anchor="middle" font-weight="400">더운 날씨, 운동</text>
+<rect x="630" y="195" width="235" height="106" rx="14" fill="#e3f0fa" stroke="#1f6fb2" stroke-width="2.5"/>
+<text x="747.5" y="225" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">감지기</text>
+<text x="747.5" y="251" font-size="15" fill="#3f4d5a" text-anchor="middle" font-weight="400">피부와 뇌의</text>
+<text x="747.5" y="273" font-size="15" fill="#3f4d5a" text-anchor="middle" font-weight="400">온도 감지 신경</text>
+<rect x="335" y="335" width="230" height="106" rx="14" fill="#ece7fa" stroke="#6b55b0" stroke-width="2.5"/>
+<text x="450.0" y="365" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">조절 중추: 시상하부</text>
+<text x="450.0" y="391" font-size="15" fill="#3f4d5a" text-anchor="middle" font-weight="400">기준점(약 37℃)과</text>
+<text x="450.0" y="413" font-size="15" fill="#3f4d5a" text-anchor="middle" font-weight="400">비교한다</text>
+<rect x="35" y="195" width="235" height="106" rx="14" fill="#e2f3ef" stroke="#2f8f83" stroke-width="2.5"/>
+<text x="152.5" y="225" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">효과기</text>
+<text x="152.5" y="251" font-size="15" fill="#3f4d5a" text-anchor="middle" font-weight="400">피부 혈관이 넓어지고</text>
+<text x="152.5" y="273" font-size="15" fill="#3f4d5a" text-anchor="middle" font-weight="400">땀샘이 땀을 낸다</text>
+<path d="M570 112Q747 112 747 180" fill="none" stroke="#33475b" stroke-width="3"/><path d="M747 306Q747 388 584 388" fill="none" stroke="#33475b" stroke-width="3"/><path d="M330 388Q152 388 152 316" fill="none" stroke="#33475b" stroke-width="3"/><path d="M152 190Q152 112 316 112" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M738 176h18l-9 16z" fill="#33475b"/><path d="M586 379v18l-16 -9z" fill="#33475b"/><path d="M143 320h18l-9 -16z" fill="#33475b"/><path d="M314 103v18l16 -9z" fill="#c0392b"/>
+<text x="450" y="232" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">결과가 처음 변화를</text>
+<text x="450" y="258" font-size="18" fill="#c0392b" text-anchor="middle" font-weight="700">되돌린다(음성)</text>
+<text x="190" y="92" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">체온이 내려간다</text>
+<rect x="35" y="465" width="830" height="44" rx="10" fill="#f3f5f7"/>
+<text x="450" y="493" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">추울 때는 반대로: 피부 혈관이 좁아지고, 그래도 부족하면 근육이 떨어 열을 만든다</text>
+
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 488" width="900" height="488" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">발열과 열사병의 차이</title><desc id="d">발열은 기준점이 올라가고 열사병은 기준점은 그대로인데 체온이 통제를 벗어난다</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#33475b"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6fb2"/></marker></defs>
+<rect width="900" height="488" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">똑같은 고열, 다른 원리</text>
+<rect x="30" y="62" width="400" height="372" rx="12" fill="#f8fafb" stroke="#d5dce2"/>
+<text x="230" y="92" font-size="20" fill="#d9731a" text-anchor="middle" font-weight="700">감염으로 나는 열</text>
+<text x="230" y="116" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">기준점이 먼저 올라간다</text>
+<line x1="90" y1="135" x2="90" y2="340" stroke="#33475b" stroke-width="1.5"/>
+<line x1="90" y1="340" x2="405" y2="340" stroke="#33475b" stroke-width="1.5"/>
+<line x1="90" y1="298" x2="405" y2="298" stroke="#e1e6ea" stroke-width="1"/>
+<text x="82" y="303" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">37℃</text>
+<line x1="90" y1="234" x2="405" y2="234" stroke="#e1e6ea" stroke-width="1"/>
+<text x="82" y="239" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">39℃</text>
+<line x1="90" y1="170" x2="405" y2="170" stroke="#e1e6ea" stroke-width="1"/>
+<text x="82" y="175" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">41℃</text>
+<text x="405" y="360" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">시간</text>
+<polyline points="90,295 160,295 162,231 405,231" fill="none" stroke="#6b55b0" stroke-width="3" stroke-dasharray="9 6"/>
+<polyline points="90,298 170,298 210,276 260,247 300,236 405,234" fill="none" stroke="#d9731a" stroke-width="4" stroke-linejoin="round"/>
+<text x="230" y="392" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">몸은 "춥다"고 느껴 떨면서</text>
+<text x="230" y="417" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">스스로 새 기준점까지 올린다</text>
+<rect x="470" y="62" width="400" height="372" rx="12" fill="#f8fafb" stroke="#d5dce2"/>
+<text x="670" y="92" font-size="20" fill="#c0392b" text-anchor="middle" font-weight="700">열사병</text>
+<text x="670" y="116" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">기준점은 그대로, 식히기가 실패한다</text>
+<line x1="530" y1="135" x2="530" y2="340" stroke="#33475b" stroke-width="1.5"/>
+<line x1="530" y1="340" x2="845" y2="340" stroke="#33475b" stroke-width="1.5"/>
+<line x1="530" y1="298" x2="845" y2="298" stroke="#e1e6ea" stroke-width="1"/>
+<text x="522" y="303" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">37℃</text>
+<line x1="530" y1="234" x2="845" y2="234" stroke="#e1e6ea" stroke-width="1"/>
+<text x="522" y="239" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">39℃</text>
+<line x1="530" y1="170" x2="845" y2="170" stroke="#e1e6ea" stroke-width="1"/>
+<text x="522" y="175" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">41℃</text>
+<text x="845" y="360" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">시간</text>
+<polyline points="530,295 845,295" fill="none" stroke="#6b55b0" stroke-width="3" stroke-dasharray="9 6"/>
+<polyline points="530,300 610,288 680,253 740,205 790,170 845,157" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round"/>
+<text x="670" y="392" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">식히는 장치가 감당하지 못해</text>
+<text x="670" y="417" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">체온이 통제를 벗어난다</text>
+<line x1="225" y1="463" x2="270" y2="463" stroke="#6b55b0" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="280" y="469" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">뇌가 정한 기준점</text>
+<line x1="470" y1="463" x2="492" y2="463" stroke="#d9731a" stroke-width="4"/>
+<line x1="494" y1="463" x2="516" y2="463" stroke="#c0392b" stroke-width="4"/>
+<text x="526" y="469" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">실제 체온(개념도)</text>
+
+</svg>

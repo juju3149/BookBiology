@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 570" width="950" height="570" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">세포 속 지도</title><desc id="d">핵, 리보솜과 소포체, 리소좀, 세포막, 미토콘드리아, 골지체, 세포질의 역할</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#33475b"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f6fb2"/></marker></defs>
+<rect width="950" height="570" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">세포는 부서가 나뉜 작은 도시</text>
+<ellipse cx="450" cy="310" rx="235" ry="205" fill="#fff4df" stroke="#d98e2b" stroke-width="7"/>
+<circle cx="420" cy="290" r="78" fill="#d9d2f0" stroke="#6b55b0" stroke-width="4"/>
+<circle cx="438" cy="300" r="22" fill="#9b86d6"/>
+<path d="M385 262c14-14 26 14 40 0s26 12 36 0" fill="none" stroke="#6b55b0" stroke-width="3"/>
+<path d="M387 378A94 94 0 0 1 326 280" fill="none" stroke="#2f8f83" stroke-width="5"/>
+<path d="M382 392A108 108 0 0 1 312 280" fill="none" stroke="#2f8f83" stroke-width="5"/>
+<path d="M377 405A122 122 0 0 1 298 280" fill="none" stroke="#2f8f83" stroke-width="5"/>
+<circle cx="356" cy="402" r="4" fill="#1d5c54"/>
+<circle cx="339" cy="390" r="4" fill="#1d5c54"/>
+<circle cx="324" cy="376" r="4" fill="#1d5c54"/>
+<circle cx="312" cy="360" r="4" fill="#1d5c54"/>
+<circle cx="302" cy="342" r="4" fill="#1d5c54"/>
+<circle cx="295" cy="323" r="4" fill="#1d5c54"/>
+<circle cx="292" cy="303" r="4" fill="#1d5c54"/>
+<circle cx="291" cy="283" r="4" fill="#1d5c54"/>
+<g transform="translate(580 235) rotate(-20)"><ellipse rx="42" ry="21" fill="#f6b7a8" stroke="#c0492f" stroke-width="3"/><path d="M-28 -9v18M-14 -14v20M0 -8v22M14 -14v20M28 -9v16" stroke="#c0492f" stroke-width="3" fill="none"/></g>
+<g transform="translate(480 450) rotate(8)"><ellipse rx="42" ry="21" fill="#f6b7a8" stroke="#c0492f" stroke-width="3"/><path d="M-28 -9v18M-14 -14v20M0 -8v22M14 -14v20M28 -9v16" stroke="#c0492f" stroke-width="3" fill="none"/></g>
+<path d="M560 330q40 14 76 0" fill="none" stroke="#c99a1c" stroke-width="7" stroke-linecap="round"/>
+<path d="M560 343q40 12 76 0" fill="none" stroke="#c99a1c" stroke-width="7" stroke-linecap="round"/>
+<path d="M560 356q40 10 76 0" fill="none" stroke="#c99a1c" stroke-width="7" stroke-linecap="round"/>
+<path d="M560 369q40 8 76 0" fill="none" stroke="#c99a1c" stroke-width="7" stroke-linecap="round"/>
+<circle cx="370" cy="455" r="20" fill="#a9d4ef" stroke="#1f6fb2" stroke-width="3"/>
+<circle cx="364" cy="450" r="3" fill="#1f6fb2"/><circle cx="377" cy="458" r="3" fill="#1f6fb2"/><circle cx="368" cy="463" r="3" fill="#1f6fb2"/>
+<line x1="205" y1="140" x2="362" y2="238" stroke="#7b8a99" stroke-width="1.5"/>
+<text x="20" y="120" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">핵</text>
+<text x="20" y="143" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">DNA를 보관하는 설계도실</text>
+<line x1="178" y1="265" x2="288" y2="285" stroke="#7b8a99" stroke-width="1.5"/>
+<text x="20" y="255" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">리보솜과 소포체</text>
+<text x="20" y="278" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">단백질을 만드는 공장</text>
+<line x1="150" y1="437" x2="350" y2="455" stroke="#7b8a99" stroke-width="1.5"/>
+<text x="20" y="430" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">리소좀</text>
+<text x="20" y="453" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">망가진 부품을 분해</text>
+<line x1="712" y1="128" x2="640" y2="185" stroke="#7b8a99" stroke-width="1.5"/>
+<text x="720" y="120" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">세포막</text>
+<text x="720" y="143" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">드나듦을 고르는 문지기</text>
+<line x1="712" y1="238" x2="622" y2="228" stroke="#7b8a99" stroke-width="1.5"/>
+<text x="720" y="235" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">미토콘드리아</text>
+<text x="720" y="258" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">ATP를 만드는 발전소</text>
+<line x1="712" y1="352" x2="642" y2="348" stroke="#7b8a99" stroke-width="1.5"/>
+<text x="720" y="350" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">골지체</text>
+<text x="720" y="373" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">포장하고 보내는 물류센터</text>
+<line x1="712" y1="452" x2="600" y2="430" stroke="#7b8a99" stroke-width="1.5"/>
+<text x="720" y="455" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">세포질</text>
+<text x="720" y="478" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">일이 벌어지는 안쪽 공간</text>
+<text x="450" y="550" font-size="14" fill="#6b7885" text-anchor="middle" font-weight="400">크기와 개수는 이해를 돕기 위해 단순하게 그렸습니다.</text>
+
+</svg>
