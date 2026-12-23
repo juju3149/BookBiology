@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">시험 날 배에 무슨 일이</title><desc id="d">뇌의 스트레스 신호가 위의 비우기는 늦추고 큰창자의 움직임은 재촉한다</desc>
+<rect width="900" height="600" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">시험 날 배에 무슨 일이</text>
+<rect x="300" y="76" width="300" height="86" rx="16" fill="#e6e0f7" stroke="#6b55b0" stroke-width="3"/>
+<text x="450" y="112" font-size="22" fill="#6b55b0" text-anchor="middle" font-weight="700">뇌</text>
+<text x="450" y="142" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">"급하다!"는 신호를 낸다</text>
+<path d="M380 168C340 200 240 200 225 238" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="219.9,259.8 214.8,237.0 232.5,240.1" fill="#1f6fb2"/>
+<path d="M520 168C560 200 660 200 675 238" fill="none" stroke="#c0392b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="680.1,259.8 667.5,240.1 685.2,237.0" fill="#c0392b"/>
+<rect x="60" y="262" width="340" height="170" rx="16" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="230" y="300" font-size="21" fill="#1f6fb2" text-anchor="middle" font-weight="700">위: 천천히</text>
+<text x="230" y="336" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">비우는 일을 미룬다</text>
+<text x="230" y="370" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">얹힌 듯 더부룩하다</text>
+<text x="230" y="404" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">소화할 때가 아니라고 본다</text>
+<rect x="500" y="262" width="340" height="170" rx="16" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="670" y="300" font-size="21" fill="#c0392b" text-anchor="middle" font-weight="700">큰창자: 빨리빨리</text>
+<text x="670" y="336" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">더 세게 움직인다</text>
+<text x="670" y="370" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">화장실이 급하다</text>
+<text x="670" y="404" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">예민한 장은 더 세게 반응한다</text>
+<rect x="60" y="456" width="780" height="120" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="492" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">"신경성"은 꾀병이 아니라 뇌와 장을 잇는 줄의 이야기</text>
+<text x="450" y="524" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">사람에게서 확인: 위는 늦어지고 큰창자는 더 움직인다</text>
+<text x="450" y="550" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">주로 동물에서 확인: 뇌 속에서 두 명령이 갈라지는 자세한 길</text>
+</svg>

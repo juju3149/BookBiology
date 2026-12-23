@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">작은 몸집, 큰 살림</title><desc id="d">뇌는 몸무게의 약 2퍼센트인데 에너지의 약 20퍼센트를 쓰고, 집중해도 약 5퍼센트만 더 쓴다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">작은 몸집, 큰 살림</text>
+<text x="50" y="116" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">몸무게 가운데</text>
+<rect x="230" y="80" width="620" height="56" rx="8" fill="#eef3f7" stroke="none" stroke-width="2"/>
+<rect x="230" y="80" width="12.4" height="56" rx="6" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="256.4" y="116" font-size="20" fill="#1f6fb2" text-anchor="start" font-weight="700">약 2%</text>
+<text x="50" y="192" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">쓰는 에너지 가운데</text>
+<rect x="230" y="156" width="620" height="56" rx="8" fill="#eef3f7" stroke="none" stroke-width="2"/>
+<rect x="230" y="156" width="124.0" height="56" rx="6" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="368.0" y="192" font-size="20" fill="#d9731a" text-anchor="start" font-weight="700">약 20%</text>
+<rect x="50" y="246" width="800" height="150" rx="10" fill="#f8fafb" stroke="#d5dce2" stroke-width="2"/>
+<text x="70" y="280" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">어려운 일에 집중하면 뇌가 쓰는 에너지는?</text>
+<text x="70" y="322" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">쉴 때</text>
+<rect x="150" y="302" width="500" height="30" rx="5" fill="#9fb2c1" stroke="none" stroke-width="2"/>
+<text x="70" y="366" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">집중할 때</text>
+<rect x="150" y="346" width="500" height="30" rx="5" fill="#9fb2c1" stroke="none" stroke-width="2"/>
+<rect x="650" y="346" width="25" height="30" rx="4" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="690" y="368" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">약 5%만 더</text>
+<rect x="50" y="416" width="800" height="60" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="453" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">놀고 있는 90%는 없다. 쉴 때도 뇌는 거의 다 켜져 있다.</text>
+</svg>

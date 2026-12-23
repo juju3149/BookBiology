@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">발가락에서 뇌까지, 세 신호의 경주</title><desc id="d">닿은 느낌은 0.03초, 따끔한 아픔은 0.1초, 욱신거리는 아픔은 1.7초쯤 걸린다</desc>
+<rect width="900" height="480" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">발가락에서 뇌까지, 세 신호의 경주</text>
+<text x="220" y="84" font-size="16" fill="#51606e" text-anchor="middle" font-weight="700">발가락</text>
+<text x="690" y="84" font-size="16" fill="#51606e" text-anchor="middle" font-weight="700">뇌</text>
+<text x="40" y="136" font-size="18" fill="#1f6fb2" text-anchor="start" font-weight="700">닿은 느낌</text>
+<text x="40" y="160" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">1초에 약 50m</text>
+<rect x="220" y="120" width="470" height="38" rx="19" fill="#eef3f7" stroke="none" stroke-width="2"/>
+<rect x="220" y="120" width="470" height="38" rx="19" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="230" y="180" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">굵고 말이집이 있다</text>
+<text x="716" y="146" font-size="21" fill="#1f6fb2" text-anchor="start" font-weight="700">약 0.03초</text>
+<text x="40" y="232" font-size="18" fill="#d9731a" text-anchor="start" font-weight="700">따끔한 아픔</text>
+<text x="40" y="256" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">1초에 약 15m</text>
+<rect x="220" y="216" width="470" height="38" rx="19" fill="#eef3f7" stroke="none" stroke-width="2"/>
+<rect x="220" y="216" width="413.6" height="38" rx="19" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="230" y="276" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">가늘고 말이집이 있다</text>
+<text x="716" y="242" font-size="21" fill="#d9731a" text-anchor="start" font-weight="700">약 0.1초</text>
+<text x="40" y="328" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">욱신거리는 아픔</text>
+<text x="40" y="352" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">1초에 약 1m</text>
+<rect x="220" y="312" width="470" height="38" rx="19" fill="#eef3f7" stroke="none" stroke-width="2"/>
+<rect x="220" y="312" width="28.2" height="38" rx="19" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="230" y="372" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">가장 가늘고 말이집이 없다</text>
+<text x="716" y="338" font-size="21" fill="#c0392b" text-anchor="start" font-weight="700">약 1.7초</text>
+<text x="610" y="382" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">막대는 출발하고 0.1초 뒤에 간 거리(1.7m 길)</text>
+<rect x="50" y="416" width="800" height="48" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="447" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">그래서 먼저 "부딪혔다"를 알고, 욱신거림은 한숨 뒤에 온다</text>
+</svg>

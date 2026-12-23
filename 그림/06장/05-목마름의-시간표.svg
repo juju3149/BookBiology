@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">마신 물보다 뇌가 먼저 안다</title><desc id="d">물을 마시면 목마름 세포는 1분 안에 조용해지고 물이 피에 들어오는 데는 수십 분이 걸린다</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">마신 물보다 뇌가 먼저 안다</text>
+<text x="60" y="96" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">목마름을 켜는 신경세포</text>
+<path d="M120 130H300C320 130 320 210 345 212H840" fill="none" stroke="#c0392b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="130" y="122" font-size="15" fill="#c0392b" text-anchor="start" font-weight="400">켜짐</text>
+<text x="840" y="200" font-size="15" fill="#c0392b" text-anchor="end" font-weight="400">조용해짐</text>
+<text x="60" y="262" font-size="18" fill="#1f6fb2" text-anchor="start" font-weight="700">피의 농도</text>
+<path d="M120 292H400C520 292 600 366 840 370" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="130" y="284" font-size="15" fill="#1f6fb2" text-anchor="start" font-weight="400">진함</text>
+<text x="840" y="358" font-size="15" fill="#1f6fb2" text-anchor="end" font-weight="400">묽어짐</text>
+<path d="M300 78V400" fill="none" stroke="#22313f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="306" y="92" font-size="15" fill="#22313f" text-anchor="start" font-weight="700">첫 모금</text>
+<path d="M345 226V400" fill="none" stroke="#51606e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<path d="M100 404H850" fill="none" stroke="#9fb2c1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="300" y="428" font-size="15" fill="#51606e" text-anchor="middle" font-weight="700">0분</text>
+<text x="352" y="428" font-size="15" fill="#c0392b" text-anchor="start" font-weight="700">1분 안</text>
+<text x="640" y="428" font-size="15" fill="#1f6fb2" text-anchor="middle" font-weight="700">수십 분 뒤</text>
+<rect x="50" y="448" width="800" height="54" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="482" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">뇌는 지금의 피만 보지 않고, 곧 어떻게 될지 미리 셈한다</text>
+</svg>
