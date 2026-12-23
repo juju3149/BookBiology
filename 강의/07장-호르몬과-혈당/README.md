@@ -198,7 +198,7 @@
 아래 자료는 모두 2026년 12월 23일에서 24일 사이에 직접 열어 보았습니다. 긴 논문은 인용한 부분을 중심으로 읽었습니다. 논문 전체가 아니라 초록이나 소개 글, 기사만 읽은 자료는 그 항목에 따로 적었습니다.
 
 1. OpenStax, *Anatomy and Physiology 2e*, [17.1 An Overview of the Endocrine System](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system)
-2. PBS NewsHour, [세크레틴과 호르몬이라는 말의 생일을 다룬 기사](https://www.pbs.org/newshour/health/a-hormonal-birthday)
+2. PBS NewsHour, [세크레틴과 호르몬이라는 말의 생일을 다룬 기사](https://www.pbs.org/newshour/health/a-hormonal-birthday). 원래 강연록이 아니라 기사로 읽었습니다.
 3. Rehfeld (2018), [The Origin and Understanding of the Incretin Concept](https://pmc.ncbi.nlm.nih.gov/articles/PMC6054964/), *Frontiers in Endocrinology* (종설)
 4. MSD 매뉴얼 일반인용, [갑상선 개요](https://www.msdmanuals.com/ko/home/호르몬-및-대사-장애/갑상선-장애/갑상선-개요)
 5. 머니투데이 (2025년 11월), [갑상선기능저하증 환자 수와 증상을 다룬 기사](https://www.mt.co.kr/thebio/2025/11/03/2025110313335880527). 원래 통계가 아니라 기사로 읽었습니다.
@@ -207,7 +207,7 @@
 8. 뉴욕대 의대, [탄수화물 대사 강의 자료](https://education.med.nyu.edu/mbm/carbohydrates/introduction.shtml)
 9. Stanford, Goodyear (2014), [Exercise and type 2 diabetes: molecular mechanisms regulating glucose uptake in skeletal muscle](https://pmc.ncbi.nlm.nih.gov/articles/PMC4315445), *Advances in Physiology Education* (종설)
 10. Holst, Gasbjerg, Rosenkilde (2021), [The Role of Incretins on Insulin Function and Glucose Homeostasis](https://pmc.ncbi.nlm.nih.gov/articles/PMC8168943), *Endocrinology* (종설)
-11. 미국 과학사연구소, [당뇨병의 역사를 다룬 글](https://www.sciencehistory.org/stories/magazine/sickening-sweet/)
+11. 미국 과학사연구소, [당뇨병의 역사를 다룬 글](https://www.sciencehistory.org/stories/magazine/sickening-sweet/). 옛 문헌이 아니라 연구소의 잡지 글로 읽었습니다.
 12. Lewis, Brubaker (2021), [The discovery of insulin revisited: lessons for the modern era](https://pmc.ncbi.nlm.nih.gov/articles/PMC7773348), *Journal of Clinical Investigation* (종설)
 13. Riggs (2020), [Making, Cloning, and the Expression of Human Insulin Genes in Bacteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC8152450), *Endocrine Reviews*. 만든 사람이 직접 쓴 회고입니다
 14. 질병관리청, 대한민국 정책브리핑 게재 (2024년 11월), [Q&A로 알아보는 당뇨병](https://www.korea.kr/news/healthView.do?newsId=148936400)
