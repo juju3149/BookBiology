@@ -216,7 +216,7 @@
 
 ## 출처
 
-모두 2026년 12월 23일(한국 시간)에 내용을 열어 확인했습니다. 긴 논문은 인용한 부분을 중심으로 읽었습니다.
+아래 자료는 모두 2026년 12월 23일(한국 시간)에 직접 열어 보았습니다. 긴 논문은 인용한 부분을 중심으로 읽었습니다. 논문 전체가 아니라 초록이나 소개 글, 기사만 읽은 자료는 그 항목에 따로 적었습니다.
 
 1. OpenStax, *Anatomy and Physiology 2e*, [19.1 Heart Anatomy](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy)
 2. OpenStax, *Anatomy and Physiology 2e*, [19.2 Cardiac Muscle and Electrical Activity](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity)

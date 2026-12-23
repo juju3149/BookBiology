@@ -212,7 +212,7 @@
 
 ## 출처
 
-모두 2026년 12월 23일에 내용을 열어 확인했습니다. 긴 논문은 인용한 부분을 중심으로 읽었습니다.
+아래 자료는 모두 2026년 12월 23일에 직접 열어 보았습니다. 긴 논문은 인용한 부분을 중심으로 읽었습니다. 논문 전체가 아니라 초록이나 소개 글, 기사만 읽은 자료는 그 항목에 따로 적었습니다.
 
 1. OpenStax, *Anatomy and Physiology*, [25.5 Physiology of Urine Formation](https://openstax.org/books/anatomy-and-physiology/pages/25-5-physiology-of-urine-formation)
 2. 질병관리청 국가건강정보포털, [만성콩팥병 예방과 관리 10가지 생활수칙](https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=46)

@@ -207,7 +207,7 @@
 
 ## 출처
 
-모두 2026년 12월 23일에 내용을 열어 확인했습니다. 긴 논문은 인용한 부분을 중심으로 읽었습니다.
+아래 자료는 모두 2026년 12월 23일에 직접 열어 보았습니다. 긴 논문은 인용한 부분을 중심으로 읽었습니다. 논문 전체가 아니라 초록이나 소개 글, 기사만 읽은 자료는 그 항목에 따로 적었습니다.
 
 1. Sender, Fuchs, Milo (2016), [Revised Estimates for the Number of Human and Bacteria Cells in the Body](https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/), *PLOS Biology*
 2. Novotny, Gebauer, Baer (2012), [Discrepancy between the Atwater factor predicted and empirically measured energy values of almonds in human diets](https://pmc.ncbi.nlm.nih.gov/articles/PMC3396444), *American Journal of Clinical Nutrition*

@@ -202,7 +202,7 @@
 
 ## 출처
 
-모두 2026년 12월 23일에서 24일 사이에 내용을 열어 확인했습니다. 긴 논문은 인용한 부분을 중심으로 읽었습니다.
+아래 자료는 모두 2026년 12월 23일에서 24일 사이에 직접 열어 보았습니다. 긴 논문은 인용한 부분을 중심으로 읽었습니다. 논문 전체가 아니라 초록이나 소개 글, 기사만 읽은 자료는 그 항목에 따로 적었습니다.
 
 1. Herculano-Houzel (2012), [The remarkable, yet not extraordinary, human brain as a scaled-up primate brain and its associated cost](https://pmc.ncbi.nlm.nih.gov/articles/PMC3386878), *PNAS*
 2. Raichle (2015), [The restless brain: how intrinsic activity organizes brain function](https://pmc.ncbi.nlm.nih.gov/articles/PMC4387513), *Philosophical Transactions of the Royal Society B* (종설)

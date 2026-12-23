@@ -192,7 +192,7 @@
 
 ## 출처
 
-모두 2026년 12월 23일에 내용을 열어 확인했습니다. 긴 논문은 인용한 부분을 중심으로 읽었습니다.
+아래 자료는 모두 2026년 12월 23일에 직접 열어 보았습니다. 긴 논문은 인용한 부분을 중심으로 읽었습니다. 논문 전체가 아니라 초록이나 소개 글, 기사만 읽은 자료는 그 항목에 따로 적었습니다.
 
 1. OpenStax, *Anatomy and Physiology 2e*, [22.1 Organs and Structures of the Respiratory System](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system)
 2. Tsuda, Butler, Henry (2008), [Gas and Aerosol Mixing in the Acinus](https://pmc.ncbi.nlm.nih.gov/articles/PMC3386788), *Respiratory Physiology & Neurobiology*. 폐포 수와 넓이는 이 글이 인용한 연구들의 값입니다.
