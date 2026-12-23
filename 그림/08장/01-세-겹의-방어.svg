@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">몸을 지키는 세 겹</title><desc id="d">성벽인 살갗과 점액, 순찰대인 선천 면역, 특수부대인 후천 면역이 차례로 막는다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">몸을 지키는 세 겹</text>
+<rect x="50" y="70" width="250" height="330" rx="14" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<text x="175" y="108" font-size="24" fill="#d9731a" text-anchor="middle" font-weight="700">성벽</text>
+<text x="175" y="136" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">늘 서 있다</text>
+<rect x="75" y="156" width="200" height="40" rx="10" fill="#ffffff" stroke="#d9731a" stroke-width="2"/>
+<text x="175" y="182" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">살갗</text>
+<rect x="75" y="208" width="200" height="40" rx="10" fill="#ffffff" stroke="#d9731a" stroke-width="2"/>
+<text x="175" y="234" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">점액과 솜털</text>
+<rect x="75" y="260" width="200" height="40" rx="10" fill="#ffffff" stroke="#d9731a" stroke-width="2"/>
+<text x="175" y="286" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">침과 위산</text>
+<text x="175" y="352" font-size="16.5" fill="#d9731a" text-anchor="middle" font-weight="700">누구든 막는다</text>
+<polygon points="326.0,235.0 311.6,241.0 311.6,229.0" fill="#9fb2c1"/>
+<rect x="325" y="70" width="250" height="330" rx="14" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="450" y="108" font-size="24" fill="#1f6fb2" text-anchor="middle" font-weight="700">순찰대</text>
+<text x="450" y="136" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">몇 분에서 몇 시간</text>
+<rect x="350" y="156" width="200" height="40" rx="10" fill="#ffffff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="450" y="182" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">대식세포</text>
+<rect x="350" y="208" width="200" height="40" rx="10" fill="#ffffff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="450" y="234" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">호중구</text>
+<rect x="350" y="260" width="200" height="40" rx="10" fill="#ffffff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="450" y="286" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">자연살해세포</text>
+<text x="450" y="352" font-size="16.5" fill="#1f6fb2" text-anchor="middle" font-weight="700">"수상하다"만 안다</text>
+<polygon points="601.0,235.0 586.6,241.0 586.6,229.0" fill="#9fb2c1"/>
+<rect x="600" y="70" width="250" height="330" rx="14" fill="#efeafa" stroke="#6b55b0" stroke-width="3"/>
+<text x="725" y="108" font-size="24" fill="#6b55b0" text-anchor="middle" font-weight="700">특수부대</text>
+<text x="725" y="136" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">며칠 (두 번째는 빠르다)</text>
+<rect x="625" y="156" width="200" height="40" rx="10" fill="#ffffff" stroke="#6b55b0" stroke-width="2"/>
+<text x="725" y="182" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">B세포와 항체</text>
+<rect x="625" y="208" width="200" height="40" rx="10" fill="#ffffff" stroke="#6b55b0" stroke-width="2"/>
+<text x="725" y="234" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">T세포</text>
+<rect x="625" y="260" width="200" height="40" rx="10" fill="#ffffff" stroke="#6b55b0" stroke-width="2"/>
+<text x="725" y="286" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">기억세포</text>
+<text x="725" y="352" font-size="16.5" fill="#6b55b0" text-anchor="middle" font-weight="700">한 가지 모양만 안다</text>
+<text x="175" y="384" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">타고난 방어</text>
+<text x="450" y="384" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">선천 면역</text>
+<text x="725" y="384" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">후천 면역</text>
+<rect x="50" y="424" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="456" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">안쪽으로 갈수록 느리지만 정확하고, 기억까지 남긴다</text>
+</svg>

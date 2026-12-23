@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">흉선 학교와 조절 T세포</title><desc id="d">흉선에서 어린 T세포 100개 가운데 약 2개만 졸업하고 빠져나온 말썽꾼은 조절 T세포가 말린다</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">흉선 학교와 조절 T세포</text>
+<rect x="50" y="64" width="800" height="206" rx="14" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="74" y="96" font-size="20" fill="#1f6fb2" text-anchor="start" font-weight="700">흉선 학교: 어린 T세포의 시험</text>
+<rect x="74" y="116" width="274" height="80" rx="12" fill="#ffffff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="211" y="146" font-size="17" fill="#1f6fb2" text-anchor="middle" font-weight="700">시험 1</text>
+<text x="211" y="174" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">내 신분증을 알아보나?</text>
+<text x="211" y="226" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="400">못 알아보면</text>
+<text x="211" y="250" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="700">떨어진다</text>
+<rect x="374" y="116" width="274" height="80" rx="12" fill="#ffffff" stroke="#1f6fb2" stroke-width="2"/>
+<text x="511" y="146" font-size="17" fill="#1f6fb2" text-anchor="middle" font-weight="700">시험 2</text>
+<text x="511" y="174" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">내 몸을 공격하지 않나?</text>
+<text x="511" y="226" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="400">너무 세게 붙잡으면</text>
+<text x="511" y="250" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="700">떨어진다</text>
+<polygon points="375.0,156.0 360.6,162.0 360.6,150.0" fill="#1f6fb2"/>
+<path d="M650 156H666" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="687.0,156.0 669.0,163.5 669.0,148.5" fill="#1f6fb2"/>
+<rect x="692" y="112" width="142" height="140" rx="12" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="763" y="146" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">졸업</text>
+<text x="763" y="186" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="400">100개 중</text>
+<text x="763" y="222" font-size="25" fill="#ffffff" text-anchor="middle" font-weight="700">약 2개</text>
+<path d="M763 254V282" fill="none" stroke="#9fb2c1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="763.0,302.0 756.2,285.8 769.8,285.8" fill="#9fb2c1"/>
+<text x="744" y="292" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">그래도 빠져나온 말썽꾼이 있다</text>
+<rect x="50" y="304" width="800" height="162" rx="14" fill="#f8fafb" stroke="#9fb2c1" stroke-width="2"/>
+<text x="74" y="336" font-size="20" fill="#22313f" text-anchor="start" font-weight="700">몸속 거리</text>
+<circle cx="250" cy="392" r="38" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="250" y="397" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">말썽꾼</text>
+<circle cx="470" cy="392" r="44" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="470" y="397" font-size="17" fill="#2f8f83" text-anchor="middle" font-weight="700">조절 T</text>
+<rect x="624" y="358" width="196" height="68" rx="12" fill="#fdf3ea" stroke="#d9731a" stroke-width="2"/>
+<text x="722" y="388" font-size="17" fill="#d9731a" text-anchor="middle" font-weight="700">내 몸의 세포</text>
+<text x="722" y="412" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">베타세포, 말이집</text>
+<path d="M422 392H306" fill="none" stroke="#2f8f83" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="284.0,392.0 305.6,383.0 305.6,401.0" fill="#2f8f83"/>
+<text x="360" y="376" font-size="16" fill="#2f8f83" text-anchor="middle" font-weight="700">말린다</text>
+<path d="M250 432V450H722V434" fill="none" stroke="#c0392b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7"/>
+<polygon points="722.0,421.0 728.8,437.2 715.2,437.2" fill="#c0392b"/>
+<text x="486" y="454" font-size="14" fill="#22313f" text-anchor="start" font-weight="400"></text>
+<rect x="50" y="488" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="520" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">말리는 경찰이 모자라면 점선의 길이 열린다</text>
+</svg>

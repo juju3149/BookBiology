@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">염증의 네 가지 표시</title><desc id="d">다친 자리의 비만세포가 히스타민을 뿌리면 혈관이 넓어지고 성글어져 붉고 뜨겁고 붓고 아프다</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">염증의 네 가지 표시</text>
+<rect x="50" y="64" width="800" height="64" rx="12" fill="#fdf3ea" stroke="#d9731a" stroke-width="2"/>
+<text x="450" y="92" font-size="19" fill="#d9731a" text-anchor="middle" font-weight="700">살갗이 뚫리고 세포가 다친다</text>
+<text x="450" y="116" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">새어 나온 내용물이 신호가 된다</text>
+<path d="M450 130V146" fill="none" stroke="#9fb2c1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450.0,166.0 443.2,149.8 456.8,149.8" fill="#9fb2c1"/>
+<rect x="250" y="164" width="400" height="64" rx="12" fill="#efeafa" stroke="#6b55b0" stroke-width="3"/>
+<text x="450" y="192" font-size="19" fill="#6b55b0" text-anchor="middle" font-weight="700">비만세포가 히스타민을 뿌린다</text>
+<text x="450" y="216" font-size="14.5" fill="#51606e" text-anchor="middle" font-weight="400">프로스타글란딘 같은 다른 물질도 함께 나온다</text>
+<path d="M300 230L175 258" fill="none" stroke="#9fb2c1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="175.0,274.0 169.0,259.6 181.0,259.6" fill="#9fb2c1"/>
+<path d="M450 230L450 258" fill="none" stroke="#9fb2c1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450.0,274.0 444.0,259.6 456.0,259.6" fill="#9fb2c1"/>
+<path d="M600 230L725 258" fill="none" stroke="#9fb2c1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="725.0,274.0 719.0,259.6 731.0,259.6" fill="#9fb2c1"/>
+<rect x="50" y="274" width="250" height="186" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="175" y="308" font-size="18.5" fill="#c0392b" text-anchor="middle" font-weight="700">혈관이 넓어진다</text>
+<text x="175" y="334" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">피가 몰린다</text>
+<rect x="70.0" y="364" width="98" height="58" rx="12" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="119.0" y="401" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">붉다</text>
+<rect x="182.0" y="364" width="98" height="58" rx="12" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="231.0" y="401" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">뜨겁다</text>
+<rect x="325" y="274" width="250" height="186" rx="14" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="450" y="308" font-size="18.5" fill="#1f6fb2" text-anchor="middle" font-weight="700">벽이 성글어진다</text>
+<text x="450" y="334" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">물과 면역세포가 나온다</text>
+<rect x="401.0" y="364" width="98" height="58" rx="12" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="450.0" y="401" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">붓는다</text>
+<rect x="600" y="274" width="250" height="186" rx="14" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<text x="725" y="308" font-size="18.5" fill="#d9731a" text-anchor="middle" font-weight="700">신경을 건드린다</text>
+<text x="725" y="334" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">쉬게 만든다</text>
+<rect x="676.0" y="364" width="98" height="58" rx="12" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="725.0" y="401" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">아프다</text>
+<rect x="50" y="484" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="516" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">네 가지 표시는 고장이 아니라 순찰대를 부르는 공사다</text>
+</svg>

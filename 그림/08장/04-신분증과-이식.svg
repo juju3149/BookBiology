@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">신분증과 이식</title><desc id="d">일란성 쌍둥이의 콩팥은 신분증이 같아 통과하고 남의 콩팥은 신분증이 달라 공격받는다</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">신분증과 이식</text>
+<rect x="50" y="66" width="250" height="350" rx="14" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="175" y="102" font-size="21" fill="#2f8f83" text-anchor="middle" font-weight="700">일란성 쌍둥이</text>
+<text x="175" y="128" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">신분증이 똑같다</text>
+<path d="M96 162C176 142 196 314 100 294C70 286 80 254 104 240C116 232 116 222 104 214C78 198 68 170 96 162Z" fill="#ffffff" stroke="#2f8f83" stroke-width="4"/>
+<circle cx="126" cy="178" r="8" fill="#2f8f83"/>
+<circle cx="148" cy="210" r="8" fill="#2f8f83"/>
+<rect x="142" y="238" width="16" height="16" fill="#2f8f83"/>
+<path d="M126 267L135 284H117Z" fill="#2f8f83"/>
+<circle cx="246" cy="228" r="34" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="246" y="233" font-size="15" fill="#1f6fb2" text-anchor="middle" font-weight="700">T세포</text>
+<text x="175" y="336" font-size="22" fill="#2f8f83" text-anchor="middle" font-weight="700">통과</text>
+<text x="175" y="386" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">그냥 지나간다</text>
+<rect x="325" y="66" width="250" height="350" rx="14" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<text x="450" y="102" font-size="21" fill="#d9731a" text-anchor="middle" font-weight="700">형제나 부모</text>
+<text x="450" y="128" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">비슷한 편이다</text>
+<path d="M371 162C451 142 471 314 375 294C345 286 355 254 379 240C391 232 391 222 379 214C353 198 343 170 371 162Z" fill="#ffffff" stroke="#d9731a" stroke-width="4"/>
+<circle cx="401" cy="178" r="8" fill="#d9731a"/>
+<path d="M423 201L432 218H414Z" fill="#d9731a"/>
+<rect x="417" y="238" width="16" height="16" fill="#d9731a"/>
+<path d="M401 266L411 276L401 286L391 276Z" fill="#d9731a"/>
+<circle cx="521" cy="228" r="34" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="521" y="233" font-size="15" fill="#1f6fb2" text-anchor="middle" font-weight="700">T세포</text>
+<path d="M483 228H471" fill="none" stroke="#d9731a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="452.0,228.0 468.2,221.2 468.2,234.8" fill="#d9731a"/>
+<text x="450" y="336" font-size="17" fill="#d9731a" text-anchor="middle" font-weight="700">면역억제제가 필요</text>
+<text x="450" y="386" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">덜 세게 공격한다</text>
+<rect x="600" y="66" width="250" height="350" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="725" y="102" font-size="21" fill="#c0392b" text-anchor="middle" font-weight="700">남</text>
+<text x="725" y="128" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">대부분 다르다</text>
+<path d="M646 162C726 142 746 314 650 294C620 286 630 254 654 240C666 232 666 222 654 214C628 198 618 170 646 162Z" fill="#ffffff" stroke="#c0392b" stroke-width="4"/>
+<path d="M676 168L686 178L676 188L666 178Z" fill="#c0392b"/>
+<path d="M698 200L708 210L698 220L688 210Z" fill="#c0392b"/>
+<path d="M700 236L710 246L700 256L690 246Z" fill="#c0392b"/>
+<path d="M676 267L685 284H667Z" fill="#c0392b"/>
+<circle cx="796" cy="228" r="34" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="796" y="233" font-size="15" fill="#1f6fb2" text-anchor="middle" font-weight="700">T세포</text>
+<path d="M758 228H746" fill="none" stroke="#c0392b" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="723.0,228.0 746.4,218.2 746.4,237.8" fill="#c0392b"/>
+<text x="725" y="336" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">면역억제제가 필요</text>
+<text x="725" y="386" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">거세게 공격한다</text>
+<rect x="50" y="442" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="474" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">T세포는 콩팥이 온 뜻이 아니라 신분증(HLA)을 본다</text>
+</svg>

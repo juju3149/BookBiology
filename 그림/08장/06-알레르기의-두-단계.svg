@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">알레르기의 두 단계</title><desc id="d">첫 만남에서 IgE가 비만세포에 꽂히고 두 번째 만남에서 히스타민이 쏟아진다</desc>
+<rect width="900" height="540" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">알레르기의 두 단계</text>
+<rect x="50" y="64" width="390" height="384" rx="14" fill="#e6f5f2" stroke="#2f8f83" stroke-width="2"/>
+<text x="74" y="98" font-size="20" fill="#2f8f83" text-anchor="start" font-weight="700">첫 만남: 조용하다</text>
+<circle cx="245" cy="222" r="58" fill="#efeafa" stroke="#6b55b0" stroke-width="4"/>
+<path d="M295 251L313 261" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="313" cy="261" r="6" fill="#2f8f83"/>
+<path d="M245 280L245 300" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="245" cy="300" r="6" fill="#2f8f83"/>
+<path d="M195 251L177 261" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="177" cy="261" r="6" fill="#2f8f83"/>
+<path d="M195 193L177 183" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="177" cy="183" r="6" fill="#2f8f83"/>
+<path d="M245 164L245 144" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="245" cy="144" r="6" fill="#2f8f83"/>
+<path d="M295 193L313 183" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="313" cy="183" r="6" fill="#2f8f83"/>
+<circle cx="221" cy="196" r="6" fill="#c0392b"/>
+<circle cx="263" cy="190" r="6" fill="#c0392b"/>
+<circle cx="215" cy="244" r="6" fill="#c0392b"/>
+<circle cx="271" cy="246" r="6" fill="#c0392b"/>
+<circle cx="245" cy="260" r="6" fill="#c0392b"/>
+<text x="245" y="228" font-size="15" fill="#6b55b0" text-anchor="middle" font-weight="700">비만세포</text>
+<text x="245" y="346" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">IgE가 비만세포 겉에 꽂힌다</text>
+<text x="245" y="374" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">안에는 히스타민 알갱이가 가득하다</text>
+<text x="245" y="418" font-size="18" fill="#2f8f83" text-anchor="middle" font-weight="700">증상은 없다</text>
+<rect x="460" y="64" width="390" height="384" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="2"/>
+<text x="484" y="98" font-size="20" fill="#c0392b" text-anchor="start" font-weight="700">다시 만남: 몇 분 만에 터진다</text>
+<circle cx="600" cy="222" r="58" fill="#efeafa" stroke="#6b55b0" stroke-width="4"/>
+<path d="M650 251L668 261" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="668" cy="261" r="6" fill="#2f8f83"/>
+<path d="M681.4063879557373 259.0L691.4063879557373 269.0L681.4063879557373 279.0L671.4063879557373 269.0Z" fill="#d9731a"/>
+<path d="M600 280L600 300" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600" cy="300" r="6" fill="#2f8f83"/>
+<path d="M600.0 306.0L610.0 316.0L600.0 326.0L590.0 316.0Z" fill="#d9731a"/>
+<path d="M550 251L532 261" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="532" cy="261" r="6" fill="#2f8f83"/>
+<path d="M518.5936120442627 259.0L528.5936120442627 269.0L518.5936120442627 279.0L508.5936120442627 269.0Z" fill="#d9731a"/>
+<path d="M550 193L532 183" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="532" cy="183" r="6" fill="#2f8f83"/>
+<path d="M518.5936120442627 165.0L528.5936120442627 175.0L518.5936120442627 185.0L508.5936120442627 175.0Z" fill="#d9731a"/>
+<path d="M600 164L600 144" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600" cy="144" r="6" fill="#2f8f83"/>
+<path d="M600.0 118.0L610.0 128.0L600.0 138.0L590.0 128.0Z" fill="#d9731a"/>
+<path d="M650 193L668 183" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="668" cy="183" r="6" fill="#2f8f83"/>
+<path d="M681.4063879557372 164.99999999999994L691.4063879557372 174.99999999999994L681.4063879557372 184.99999999999994L671.4063879557372 174.99999999999994Z" fill="#d9731a"/>
+<text x="600" y="228" font-size="15" fill="#6b55b0" text-anchor="middle" font-weight="700">비만세포</text>
+<circle cx="732" cy="186" r="7" fill="#c0392b"/>
+<circle cx="760" cy="186" r="7" fill="#c0392b"/>
+<circle cx="788" cy="186" r="7" fill="#c0392b"/>
+<circle cx="732" cy="214" r="7" fill="#c0392b"/>
+<circle cx="760" cy="214" r="7" fill="#c0392b"/>
+<circle cx="788" cy="214" r="7" fill="#c0392b"/>
+<circle cx="732" cy="242" r="7" fill="#c0392b"/>
+<circle cx="760" cy="242" r="7" fill="#c0392b"/>
+<circle cx="788" cy="242" r="7" fill="#c0392b"/>
+<path d="M682 222H694" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="715.0,222.0 698.8,228.8 698.8,215.2" fill="#c0392b"/>
+<text x="760" y="290" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">히스타민</text>
+<text x="655" y="346" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="700">꽃가루나 땅콩이 IgE를 건드린다</text>
+<text x="655" y="374" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">콧물, 두드러기, 숨참</text>
+<text x="655" y="418" font-size="18" fill="#c0392b" text-anchor="middle" font-weight="700">심하면 아나필락시스</text>
+<path d="M700 129L711 140L700 151L689 140Z" fill="#d9731a"/>
+<text x="718" y="146" font-size="15" fill="#d9731a" text-anchor="start" font-weight="400">꽃가루, 땅콩</text>
+<rect x="50" y="466" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="498" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">"전에는 먹어도 괜찮았다"는 안심할 까닭이 못 된다</text>
+</svg>
