@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">포도당을 마시면 무엇이 인슐린을 부를까</title><desc id="d">건강한 사람에서 GIP 45퍼센트 GLP-1 29퍼센트 포도당 자체 26퍼센트</desc>
+<rect width="900" height="430" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">포도당을 마시면 무엇이 인슐린을 부를까</text>
+<rect x="60" y="130" width="348.0" height="96" rx="6" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="235.5" y="172" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">GIP</text>
+<text x="235.5" y="204" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">45%</text>
+<rect x="411.0" y="130" width="223.2" height="96" rx="6" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="524.1" y="172" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">GLP-1</text>
+<text x="524.1" y="204" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">29%</text>
+<rect x="637.2" y="130" width="199.8" height="96" rx="6" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="738.6" y="172" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">포도당 자체</text>
+<text x="738.6" y="204" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">26%</text>
+<path d="M62 112V100H634V112" fill="none" stroke="#22313f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="348" y="90" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">창자가 미리 보낸 두 편지, 약 74%</text>
+<text x="450" y="266" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">혈관에 바로 넣으면 창자의 편지가 빠져 인슐린이 훨씬 적게 나온다</text>
+<text x="450" y="294" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="400">2형 당뇨병에서는 이 두 편지의 덕이 크게 줄거나 사라진다</text>
+<rect x="50" y="336" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="368" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">입과 창자는 "곧 당이 들어간다"고 미리 알린다</text>
+</svg>

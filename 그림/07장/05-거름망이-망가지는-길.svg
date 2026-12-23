@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">넘친 당이 콩팥을 속이는 길</title><desc id="d">당이 넘치면 관이 나트륨을 더 거두고 감시원이 덜 걸러졌다고 속아 들어오는 혈관을 넓혀 거름망 압력이 오른다</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">넘친 당이 콩팥을 속이는 길</text>
+<rect x="60" y="68" width="440" height="74" rx="12" fill="#f8fafb" stroke="#d9731a" stroke-width="3"/>
+<circle cx="90" cy="105" r="15" fill="#d9731a"/>
+<text x="90" y="111" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="120" y="100" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">피에 당이 넘친다</text>
+<text x="120" y="125" font-size="14.5" fill="#51606e" text-anchor="start" font-weight="400">거름망으로 당이 쏟아진다</text>
+<path d="M280 144V152" fill="none" stroke="#9fb2c1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280.0,162.0 274.8,149.4 285.2,149.4" fill="#9fb2c1"/>
+<rect x="60" y="160" width="440" height="74" rx="12" fill="#f8fafb" stroke="#1f6fb2" stroke-width="3"/>
+<circle cx="90" cy="197" r="15" fill="#1f6fb2"/>
+<text x="90" y="203" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="120" y="192" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">관의 문이 더 바빠진다</text>
+<text x="120" y="217" font-size="14.5" fill="#51606e" text-anchor="start" font-weight="400">당과 함께 나트륨도 더 거둔다</text>
+<path d="M280 236V244" fill="none" stroke="#9fb2c1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280.0,254.0 274.8,241.4 285.2,241.4" fill="#9fb2c1"/>
+<rect x="60" y="252" width="440" height="74" rx="12" fill="#f8fafb" stroke="#6b55b0" stroke-width="3"/>
+<circle cx="90" cy="289" r="15" fill="#6b55b0"/>
+<text x="90" y="295" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="120" y="284" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">감시원이 속는다</text>
+<text x="120" y="309" font-size="14.5" fill="#51606e" text-anchor="start" font-weight="400">나트륨이 적게 와서 "덜 걸러졌다"고 본다</text>
+<path d="M280 328V336" fill="none" stroke="#9fb2c1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="280.0,346.0 274.8,333.4 285.2,333.4" fill="#9fb2c1"/>
+<rect x="60" y="344" width="440" height="74" rx="12" fill="#f8fafb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="90" cy="381" r="15" fill="#c0392b"/>
+<text x="90" y="387" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="120" y="376" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">들어오는 혈관을 넓힌다</text>
+<text x="120" y="401" font-size="14.5" fill="#51606e" text-anchor="start" font-weight="400">거름망의 압력이 오른다</text>
+<rect x="560" y="68" width="280" height="350" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="2"/>
+<text x="700" y="104" font-size="18" fill="#c0392b" text-anchor="middle" font-weight="700">거름망에 생기는 일</text>
+<text x="584" y="142" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">처음</text>
+<text x="584" y="167" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">너무 많이 거른다</text>
+<path d="M584 184H816" fill="none" stroke="#e3b9b3" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="584" y="212" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">여러 해</text>
+<text x="584" y="237" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">틈을 지키는 세포가 붓고 떨어진다</text>
+<path d="M584 254H816" fill="none" stroke="#e3b9b3" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="584" y="282" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">그 뒤</text>
+<text x="584" y="307" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">단백질이 샌다(단백뇨)</text>
+<path d="M584 324H816" fill="none" stroke="#e3b9b3" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="584" y="352" font-size="16" fill="#c0392b" text-anchor="start" font-weight="700">마지막</text>
+<text x="584" y="377" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">거르는 힘이 줄어든다</text>
+<text x="450" y="460" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">자세한 단계는 쥐와 세포 실험에서 밝혀진 것이 많다</text>
+<rect x="50" y="482" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="514" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">아프지 않게 진행된다. 그래서 소변 단백질을 잰다</text>
+</svg>

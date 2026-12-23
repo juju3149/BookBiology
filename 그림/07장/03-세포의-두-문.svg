@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">근육세포의 문을 여는 두 가지 방법</title><desc id="d">인슐린이 붙거나 근육이 움직이면 안쪽 창고의 문이 벽으로 올라와 포도당을 들인다</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">근육세포의 문을 여는 두 가지 방법</text>
+<rect x="120" y="180" width="660" height="260" rx="30" fill="#fdf3ea" stroke="#d9731a" stroke-width="5"/>
+<text x="450" y="424" font-size="17" fill="#d9731a" text-anchor="middle" font-weight="700">근육세포 안</text>
+<rect x="360" y="280" width="180" height="90" rx="14" fill="#ffffff" stroke="#d9731a" stroke-width="2"/>
+<text x="450" y="305" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">문 창고</text>
+<rect x="383" y="320" width="18" height="34" rx="4" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<rect x="421" y="320" width="18" height="34" rx="4" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<rect x="461" y="320" width="18" height="34" rx="4" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<rect x="499" y="320" width="18" height="34" rx="4" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<rect x="409" y="160" width="22" height="42" rx="4" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<rect x="469" y="160" width="22" height="42" rx="4" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<path d="M450 276V222" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450.0,203.0 458.2,222.8 441.8,222.8" fill="#2f8f83"/>
+<text x="464" y="250" font-size="14" fill="#2f8f83" text-anchor="start" font-weight="400">벽으로 올라온다</text>
+<circle cx="420" cy="98" r="8" fill="#6b55b0"/>
+<circle cx="480" cy="98" r="8" fill="#6b55b0"/>
+<circle cx="400" cy="122" r="8" fill="#6b55b0"/>
+<circle cx="500" cy="122" r="8" fill="#6b55b0"/>
+<circle cx="420" cy="140" r="8" fill="#6b55b0"/>
+<circle cx="480" cy="140" r="8" fill="#6b55b0"/>
+<text x="540" y="104" font-size="16" fill="#6b55b0" text-anchor="start" font-weight="700">포도당</text>
+<rect x="60" y="76" width="250" height="64" rx="12" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="185" y="104" font-size="18" fill="#1f6fb2" text-anchor="middle" font-weight="700">인슐린의 길</text>
+<text x="185" y="128" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">받는 자리에 붙는다</text>
+<path d="M186 142V166" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174 168V184H198V168" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M186 200C190 300 260 324 340 326" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="361.0,326.0 341.2,334.2 341.2,317.8" fill="#1f6fb2"/>
+<rect x="640" y="76" width="210" height="64" rx="12" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="745" y="104" font-size="18" fill="#2f8f83" text-anchor="middle" font-weight="700">움직임의 길</text>
+<text x="745" y="128" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">근육이 오므라든다</text>
+<path d="M730 142C726 280 660 324 560 326" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="539.0,326.0 558.8,317.8 558.8,334.2" fill="#2f8f83"/>
+<text x="236" y="262" font-size="14" fill="#1f6fb2" text-anchor="start" font-weight="700">2형 당뇨병:</text>
+<text x="236" y="284" font-size="14" fill="#1f6fb2" text-anchor="start" font-weight="400">잘 안 듣는다</text>
+<text x="590" y="262" font-size="14" fill="#2f8f83" text-anchor="start" font-weight="700">2형 당뇨병:</text>
+<text x="590" y="284" font-size="14" fill="#2f8f83" text-anchor="start" font-weight="400">거의 정상</text>
+<rect x="50" y="476" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="508" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">앞문이 뻑뻑해도 옆문은 열린다. 그래서 밥 먹고 걷는다</text>
+</svg>

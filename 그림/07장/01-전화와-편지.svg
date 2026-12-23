@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">신경은 전화, 호르몬은 편지</title><desc id="d">신경은 정해진 한 세포에 빠르게 전하고 호르몬은 피를 타고 퍼져 받는 자리가 있는 세포만 읽는다</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">신경은 전화, 호르몬은 편지</text>
+<rect x="50" y="64" width="800" height="150" rx="14" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="2"/>
+<text x="74" y="98" font-size="20" fill="#1f6fb2" text-anchor="start" font-weight="700">신경: 전화</text>
+<circle cx="150" cy="150" r="26" fill="#ffffff" stroke="#1f6fb2" stroke-width="3"/>
+<path d="M178 150H560" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="584.0,150.0 562.4,159.0 562.4,141.0" fill="#1f6fb2"/>
+<circle cx="616" cy="150" r="26" fill="#ffffff" stroke="#1f6fb2" stroke-width="3"/>
+<text x="370" y="136" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">정해진 한 곳으로</text>
+<text x="745" y="142" font-size="17" fill="#1f6fb2" text-anchor="middle" font-weight="700">1000분의</text>
+<text x="745" y="166" font-size="17" fill="#1f6fb2" text-anchor="middle" font-weight="700">몇 초</text>
+<text x="370" y="184" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">끊으면 바로 끝난다</text>
+<rect x="50" y="230" width="800" height="200" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="2"/>
+<text x="74" y="264" font-size="20" fill="#c0392b" text-anchor="start" font-weight="700">호르몬: 편지</text>
+<rect x="90" y="308" width="70" height="56" rx="10" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<text x="125" y="342" font-size="18" fill="#c0392b" text-anchor="middle" font-weight="700">샘</text>
+<rect x="190" y="318" width="400" height="36" rx="18" fill="#f3c9c3" stroke="none" stroke-width="2"/>
+<text x="390" y="343" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">피를 타고 온몸으로</text>
+<circle cx="215" cy="336" r="6" fill="#c0392b"/>
+<circle cx="265" cy="336" r="6" fill="#c0392b"/>
+<circle cx="515" cy="336" r="6" fill="#c0392b"/>
+<circle cx="560" cy="336" r="6" fill="#c0392b"/>
+<circle cx="270" cy="396" r="26" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<path d="M262 364V376H278V364" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="390" cy="396" r="26" fill="#ffffff" stroke="#9fb2c1" stroke-width="3"/>
+<circle cx="510" cy="396" r="26" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<path d="M502 364V376H518V364" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="270" y="402" font-size="13" fill="#c0392b" text-anchor="middle" font-weight="700">읽음</text>
+<text x="390" y="402" font-size="13" fill="#51606e" text-anchor="middle" font-weight="400">모름</text>
+<text x="510" y="402" font-size="13" fill="#c0392b" text-anchor="middle" font-weight="700">읽음</text>
+<text x="716" y="300" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">몇 초에서</text>
+<text x="716" y="324" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">몇 시간, 며칠</text>
+<text x="716" y="366" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">받는 자리가 있는</text>
+<text x="716" y="388" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">세포만 알아듣는다</text>
+<rect x="50" y="448" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="480" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">급할 때는 전화가 먼저 가서 부신의 편지(아드레날린)를 부른다</text>
+</svg>

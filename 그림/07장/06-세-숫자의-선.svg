@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">당뇨병을 가르는 세 숫자</title><desc id="d">공복혈당 100과 126 두 시간 혈당 140과 200 당화혈색소 5.7과 6.5</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">당뇨병을 가르는 세 숫자</text>
+<text x="330" y="84" font-size="17" fill="#2f8f83" text-anchor="middle" font-weight="700">정상</text>
+<text x="560" y="84" font-size="17" fill="#d9731a" text-anchor="middle" font-weight="700">문턱(전단계)</text>
+<text x="760" y="84" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">당뇨병</text>
+<text x="40" y="130" font-size="19" fill="#22313f" text-anchor="start" font-weight="700">공복혈당</text>
+<text x="40" y="154" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">오늘 아침의 사진</text>
+<rect x="210" y="104" width="240" height="44" rx="8" fill="#cfe9e4" stroke="none" stroke-width="2"/>
+<rect x="453" y="104" width="214" height="44" rx="8" fill="#f9dfb8" stroke="none" stroke-width="2"/>
+<rect x="670" y="104" width="180" height="44" rx="8" fill="#f2b8b0" stroke="none" stroke-width="2"/>
+<text x="451" y="172" font-size="19" fill="#d9731a" text-anchor="middle" font-weight="700">100</text>
+<text x="668" y="172" font-size="19" fill="#c0392b" text-anchor="middle" font-weight="700">126</text>
+<text x="850" y="172" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">mg/dL</text>
+<text x="40" y="228" font-size="19" fill="#22313f" text-anchor="start" font-weight="700">두 시간 혈당</text>
+<text x="40" y="252" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">시험을 치른 성적</text>
+<rect x="210" y="202" width="240" height="44" rx="8" fill="#cfe9e4" stroke="none" stroke-width="2"/>
+<rect x="453" y="202" width="214" height="44" rx="8" fill="#f9dfb8" stroke="none" stroke-width="2"/>
+<rect x="670" y="202" width="180" height="44" rx="8" fill="#f2b8b0" stroke="none" stroke-width="2"/>
+<text x="451" y="270" font-size="19" fill="#d9731a" text-anchor="middle" font-weight="700">140</text>
+<text x="668" y="270" font-size="19" fill="#c0392b" text-anchor="middle" font-weight="700">200</text>
+<text x="850" y="270" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">mg/dL</text>
+<text x="40" y="326" font-size="19" fill="#22313f" text-anchor="start" font-weight="700">당화혈색소</text>
+<text x="40" y="350" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">석 달의 평균 점수</text>
+<rect x="210" y="300" width="240" height="44" rx="8" fill="#cfe9e4" stroke="none" stroke-width="2"/>
+<rect x="453" y="300" width="214" height="44" rx="8" fill="#f9dfb8" stroke="none" stroke-width="2"/>
+<rect x="670" y="300" width="180" height="44" rx="8" fill="#f2b8b0" stroke="none" stroke-width="2"/>
+<text x="451" y="368" font-size="19" fill="#d9731a" text-anchor="middle" font-weight="700">5.7</text>
+<text x="668" y="368" font-size="19" fill="#c0392b" text-anchor="middle" font-weight="700">6.5</text>
+<text x="850" y="368" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">%</text>
+<text x="450" y="410" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">증상이 뚜렷하지 않으면 다른 날 다시 재거나 두 가지가 함께 넘는지 본다</text>
+<rect x="50" y="430" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="462" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">당화혈색소는 피를 흘리거나 철이 모자라면 틀어질 수 있다</text>
+</svg>
