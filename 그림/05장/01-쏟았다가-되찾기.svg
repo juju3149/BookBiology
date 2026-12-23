@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">하루에 쏟는 것, 결국 버리는 것</title><desc id="d">콩팥이 하루에 거르는 물 180리터, 소금 약 1.5킬로그램, 포도당 약 180그램, 중탄산염과 소변으로 나가는 양을 견준 그림</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">하루에 쏟는 것, 결국 버리는 것</text>
+<text x="230" y="84" font-size="17" fill="#1f6fb2" text-anchor="start" font-weight="700">거름망에서 쏟는 양</text>
+<text x="850" y="84" font-size="17" fill="#d9731a" text-anchor="end" font-weight="700">소변으로 나가는 양</text>
+<text x="50" y="146" font-size="20" fill="#22313f" text-anchor="start" font-weight="700">물</text>
+<rect x="170" y="108" width="680" height="62" rx="10" fill="#ffffff" stroke="#1f6fb2" stroke-width="2"/>
+<rect x="172" y="110" width="669.2" height="58" rx="8" fill="#cfe3f4" stroke="none" stroke-width="2"/>
+<rect x="842" y="110" width="6" height="58" rx="2" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="190" y="147" font-size="19" fill="#1f6fb2" text-anchor="start" font-weight="700">180L</text>
+<text x="828" y="147" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">1~2L</text>
+<text x="50" y="238" font-size="20" fill="#22313f" text-anchor="start" font-weight="700">소금</text>
+<rect x="170" y="200" width="680" height="62" rx="10" fill="#ffffff" stroke="#2f8f83" stroke-width="2"/>
+<rect x="172" y="202" width="671.2" height="58" rx="8" fill="#d8efea" stroke="none" stroke-width="2"/>
+<rect x="842" y="202" width="6" height="58" rx="2" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="190" y="239" font-size="19" fill="#2f8f83" text-anchor="start" font-weight="700">약 1.5kg</text>
+<text x="828" y="239" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">먹은 만큼(약 10g)</text>
+<text x="50" y="330" font-size="20" fill="#22313f" text-anchor="start" font-weight="700">포도당</text>
+<rect x="170" y="292" width="680" height="62" rx="10" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+<rect x="172" y="294" width="676" height="58" rx="8" fill="#fbdcd7" stroke="none" stroke-width="2"/>
+<text x="190" y="331" font-size="19" fill="#c0392b" text-anchor="start" font-weight="700">약 180g</text>
+<text x="828" y="331" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">거의 0</text>
+<text x="50" y="422" font-size="20" fill="#22313f" text-anchor="start" font-weight="700">중탄산염</text>
+<rect x="170" y="384" width="680" height="62" rx="10" fill="#ffffff" stroke="#6b55b0" stroke-width="2"/>
+<rect x="172" y="386" width="676" height="58" rx="8" fill="#e6e0f7" stroke="none" stroke-width="2"/>
+<text x="190" y="423" font-size="19" fill="#6b55b0" text-anchor="start" font-weight="700">베이킹소다 약 360g</text>
+<text x="828" y="423" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">거의 0</text>
+<rect x="50" y="484" width="800" height="56" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="519" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">색칠한 칸은 도로 담는 몫이다. 버리는 몫은 오른쪽 끝의 얇은 주황 줄뿐이다.</text>
+</svg>

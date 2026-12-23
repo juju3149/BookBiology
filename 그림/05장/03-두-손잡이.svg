@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">손잡이 두 개, 지키는 것이 다르다</title><desc id="d">물 손잡이는 피의 농도를, 소금 손잡이는 피의 양을 지킨다</desc>
+<rect width="900" height="600" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">손잡이 두 개, 지키는 것이 다르다</text>
+<rect x="40" y="72" width="400" height="330" rx="18" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<circle cx="112" cy="136" r="38" fill="#ffffff" stroke="#1f6fb2" stroke-width="6"/>
+<path d="M112 136L132 112" fill="none" stroke="#1f6fb2" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170" y="130" font-size="22" fill="#1f6fb2" text-anchor="start" font-weight="700">물 손잡이</text>
+<text x="170" y="160" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">농도를 지킨다</text>
+<rect x="60" y="200" width="360" height="82" rx="10" fill="#ffffff" stroke="#d5dce2" stroke-width="2"/>
+<text x="80" y="234" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">피가 진해지면</text>
+<text x="80" y="262" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">항이뇨 호르몬이 늘어 물을 붙잡는다</text>
+<rect x="60" y="300" width="360" height="82" rx="10" fill="#ffffff" stroke="#d5dce2" stroke-width="2"/>
+<text x="80" y="334" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">피가 묽어지면</text>
+<text x="80" y="362" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">호르몬이 줄어 묽은 소변을 버린다</text>
+<rect x="460" y="72" width="400" height="330" rx="18" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<circle cx="532" cy="136" r="38" fill="#ffffff" stroke="#2f8f83" stroke-width="6"/>
+<path d="M532 136L552 112" fill="none" stroke="#2f8f83" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590" y="130" font-size="22" fill="#2f8f83" text-anchor="start" font-weight="700">소금 손잡이</text>
+<text x="590" y="160" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">양을 지킨다</text>
+<rect x="480" y="200" width="360" height="82" rx="10" fill="#ffffff" stroke="#d5dce2" stroke-width="2"/>
+<text x="500" y="234" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">피가 모자라면</text>
+<text x="500" y="262" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">알도스테론이 소금을, 소금이 물을 붙잡는다</text>
+<rect x="480" y="300" width="360" height="82" rx="10" fill="#ffffff" stroke="#d5dce2" stroke-width="2"/>
+<text x="500" y="334" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">피가 넘치면</text>
+<text x="500" y="362" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">심방 호르몬이 소금과 물을 버리게 한다</text>
+<rect x="40" y="424" width="820" height="152" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="64" y="458" font-size="17" fill="#1f6fb2" text-anchor="start" font-weight="700">물 1L를 벌컥 마시면</text>
+<text x="260" y="458" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">농도가 먼저 틀어진다. 물 손잡이를 풀면 끝난다.</text>
+<text x="64" y="500" font-size="17" fill="#2f8f83" text-anchor="start" font-weight="700">짠 국물을 다 마시면</text>
+<text x="260" y="500" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">목이 말라 물을 더 마신다. 농도는 맞지만 양이 늘어 붓는다.</text>
+<text x="260" y="528" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">소금 손잡이까지 풀려야 끝난다.</text>
+<text x="64" y="560" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">실제 몸에서는 두 손잡이가 서로 영향을 준다. 이해를 돕기 위해 나누어 그렸다.</text>
+</svg>
