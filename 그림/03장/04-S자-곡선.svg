@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">산소와 헤모글로빈의 S자 곡선</title><desc id="d">산소 분압이 100에서 70으로 떨어져도 포화도는 거의 그대로지만 40 아래에서는 급하게 떨어진다</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">산소와 헤모글로빈의 S자 곡선</text>
+<rect x="524.0" y="100.0" width="310.5" height="350" rx="0" fill="#e3f3f0" stroke="none" stroke-width="2"/>
+<rect x="110.0" y="100.0" width="310.5" height="350" rx="0" fill="#fdeedd" stroke="none" stroke-width="2"/>
+<path d="M110.0 450.0H834.5" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="455.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">0%</text>
+<path d="M110.0 380.0H834.5" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="385.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">20%</text>
+<path d="M110.0 310.0H834.5" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="315.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">40%</text>
+<path d="M110.0 240.0H834.5" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="245.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">60%</text>
+<path d="M110.0 170.0H834.5" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="175.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">80%</text>
+<path d="M110.0 100.0H834.5" fill="none" stroke="#dfe5ea" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="100" y="105.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">100%</text>
+<text x="110.0" y="474" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">0</text>
+<text x="248.0" y="474" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">20</text>
+<text x="386.0" y="474" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">40</text>
+<text x="524.0" y="474" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">60</text>
+<text x="662.0" y="474" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">80</text>
+<text x="800.0" y="474" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">100</text>
+<path d="M110.0 450.0 L113.5 448.9 L116.9 447.8 L120.3 446.6 L123.8 445.5 L127.2 444.3 L130.7 443.0 L134.2 441.7 L137.6 440.3 L141.1 438.9 L144.5 437.4 L147.9 435.8 L151.4 434.1 L154.8 432.3 L158.3 430.3 L161.8 428.3 L165.2 426.1 L168.7 423.9 L172.1 421.4 L175.6 418.9 L179.0 416.2 L182.4 413.4 L185.9 410.5 L189.4 407.4 L192.8 404.1 L196.2 400.8 L199.7 397.3 L203.2 393.7 L206.6 390.0 L210.1 386.1 L213.5 382.2 L216.9 378.1 L220.4 373.9 L223.9 369.7 L227.3 365.4 L230.8 361.0 L234.2 356.5 L237.7 351.9 L241.1 347.4 L244.6 342.7 L248.0 338.1 L251.5 333.4 L254.9 328.7 L258.4 324.0 L261.8 319.3 L265.2 314.6 L268.7 309.9 L272.1 305.2 L275.6 300.6 L279.1 296.0 L282.5 291.5 L286.0 287.0 L289.4 282.5 L292.9 278.1 L296.3 273.8 L299.8 269.5 L303.2 265.3 L306.6 261.1 L310.1 257.1 L313.6 253.1 L317.0 249.2 L320.5 245.3 L323.9 241.6 L327.4 237.9 L330.8 234.3 L334.2 230.8 L337.7 227.4 L341.1 224.1 L344.6 220.8 L348.1 217.6 L351.5 214.5 L355.0 211.5 L358.4 208.5 L361.9 205.7 L365.3 202.9 L368.8 200.2 L372.2 197.5 L375.7 195.0 L379.1 192.5 L382.6 190.0 L386.0 187.7 L389.4 185.4 L392.9 183.2 L396.4 181.0 L399.8 178.9 L403.2 176.9 L406.7 174.9 L410.2 173.0 L413.6 171.1 L417.1 169.3 L420.5 167.5 L423.9 165.8 L427.4 164.2 L430.9 162.6 L434.3 161.0 L437.8 159.5 L441.2 158.0 L444.7 156.6 L448.1 155.2 L451.6 153.8 L455.0 152.5 L458.5 151.3 L461.9 150.0 L465.4 148.8 L468.8 147.7 L472.2 146.5 L475.7 145.4 L479.2 144.4 L482.6 143.3 L486.1 142.3 L489.5 141.4 L493.0 140.4 L496.4 139.5 L499.9 138.6 L503.3 137.7 L506.8 136.9 L510.2 136.0 L513.7 135.2 L517.1 134.5 L520.5 133.7 L524.0 133.0 L527.5 132.3 L530.9 131.6 L534.4 130.9 L537.8 130.2 L541.2 129.6 L544.7 129.0 L548.2 128.3 L551.6 127.7 L555.0 127.2 L558.5 126.6 L562.0 126.1 L565.4 125.5 L568.9 125.0 L572.3 124.5 L575.8 124.0 L579.2 123.5 L582.7 123.1 L586.1 122.6 L589.5 122.2 L593.0 121.7 L596.5 121.3 L599.9 120.9 L603.4 120.5 L606.8 120.1 L610.2 119.7 L613.7 119.3 L617.2 119.0 L620.6 118.6 L624.1 118.3 L627.5 117.9 L631.0 117.6 L634.4 117.3 L637.9 117.0 L641.3 116.7 L644.8 116.4 L648.2 116.1 L651.6 115.8 L655.1 115.5 L658.6 115.2 L662.0 115.0 L665.5 114.7 L668.9 114.4 L672.4 114.2 L675.8 114.0 L679.2 113.7 L682.7 113.5 L686.1 113.3 L689.6 113.0 L693.1 112.8 L696.5 112.6 L700.0 112.4 L703.4 112.2 L706.9 112.0 L710.3 111.8 L713.8 111.6 L717.2 111.4 L720.6 111.2 L724.1 111.0 L727.6 110.9 L731.0 110.7 L734.5 110.5 L737.9 110.4 L741.4 110.2 L744.8 110.0 L748.2 109.9 L751.7 109.7 L755.1 109.6 L758.6 109.4 L762.1 109.3 L765.5 109.2 L769.0 109.0 L772.4 108.9 L775.9 108.7 L779.3 108.6 L782.8 108.5 L786.2 108.4 L789.7 108.2 L793.1 108.1 L796.6 108.0 L800.0 107.9 L803.5 107.8 L806.9 107.7 L810.4 107.6 L813.8 107.4 L817.2 107.3 L820.7 107.2 L824.2 107.1 L827.6 107.0 L831.1 106.9 L834.5 106.8" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="468.8" y="500" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">산소 분압(mmHg)</text>
+<text x="40" y="84" font-size="15" fill="#22313f" text-anchor="start" font-weight="700">산소포화도(버스의 승차율)</text>
+<circle cx="800.0" cy="107.9" r="8" fill="#ffffff" stroke="#c0392b" stroke-width="4"/>
+<text x="794.0" y="141.88713405238826" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">폐: 거의 꽉 참</text>
+<circle cx="524.0" cy="133.0" r="8" fill="#ffffff" stroke="#c0392b" stroke-width="4"/>
+<text x="540.0" y="172.97101449275362" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">60에서도 약 90%</text>
+<circle cx="386.0" cy="187.7" r="8" fill="#ffffff" stroke="#c0392b" stroke-width="4"/>
+<text x="404.0" y="211.68736616702358" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">쉬는 조직: 약 75%</text>
+<circle cx="248.0" cy="338.1" r="8" fill="#ffffff" stroke="#c0392b" stroke-width="4"/>
+<text x="266.0" y="356.0813953488372" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">일하는 근육: 약 3분의 1</text>
+<text x="675.8000000000001" y="420" font-size="16" fill="#2f8f83" text-anchor="middle" font-weight="700">평평한 곳: 안전 여유</text>
+<text x="137.6" y="118" font-size="16" fill="#d9731a" text-anchor="start" font-weight="700">가파른 곳: 산소를 확 내려 준다</text>
+<text x="450" y="535" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">산소가 조금 줄어도 폐에서는 거의 다 태우고, 산소가 적은 조직에서는 많이 내린다</text>
+</svg>

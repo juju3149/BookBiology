@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" width="900" height="530" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">숨은 횡격막이 쉰다</title><desc id="d">들숨에는 횡격막이 내려가 가슴이 넓어지고, 날숨에는 힘을 빼면 폐가 돌아온다</desc>
+<rect width="900" height="530" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">숨은 횡격막이 쉰다</text>
+<text x="230" y="82" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">들숨</text>
+<text x="230" y="107" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">근육이 힘을 쓴다</text>
+<rect x="80" y="170" width="300" height="248" rx="40" fill="#f3f6f8" stroke="#9fb2c1" stroke-width="4"/>
+<path d="M214 200C145 180 108 250 108 366C145 378 190 374 210 360Z" fill="#fbdcd7" stroke="#d9a19b" stroke-width="3"/>
+<path d="M246 200C315 180 352 250 352 366C315 378 270 374 250 360Z" fill="#fbdcd7" stroke="#d9a19b" stroke-width="3"/>
+<path d="M230 140V205" fill="none" stroke="#1f6fb2" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230 140V205" fill="none" stroke="#e8f2fb" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230 205L200 235M230 205L260 235" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 418C150 398 310 398 380 418" fill="none" stroke="#c0392b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230 420V446" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="230.0,464.0 221.0,442.4 239.0,442.4" fill="#c0392b"/>
+<path d="M275 125V168" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="275.0,185.0 266.8,165.2 283.2,165.2" fill="#1f6fb2"/>
+<text x="292" y="152" font-size="14" fill="#1f6fb2" text-anchor="start" font-weight="700">공기가 밀려 들어옴</text>
+<path d="M72 290H52" fill="none" stroke="#51606e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="37.0,290.0 55.0,282.5 55.0,297.5" fill="#51606e"/>
+<path d="M388 290H408" fill="none" stroke="#51606e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="423.0,290.0 405.0,297.5 405.0,282.5" fill="#51606e"/>
+<text x="230" y="478" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="700">횡격막이 내려가 가슴이 넓어진다</text>
+<text x="230" y="504" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">안의 압력이 바깥보다 낮아진다</text>
+<text x="670" y="82" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">날숨(편히 쉴 때)</text>
+<text x="670" y="107" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">힘을 빼면 저절로 돌아온다</text>
+<rect x="546" y="170" width="248" height="196" rx="40" fill="#f3f6f8" stroke="#9fb2c1" stroke-width="4"/>
+<path d="M654 200C603 180 574 250 574 332C603 344 630 340 650 326Z" fill="#fbdcd7" stroke="#d9a19b" stroke-width="3"/>
+<path d="M686 200C737 180 766 250 766 332C737 344 710 340 690 326Z" fill="#fbdcd7" stroke="#d9a19b" stroke-width="3"/>
+<path d="M670 140V205" fill="none" stroke="#1f6fb2" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670 140V205" fill="none" stroke="#e8f2fb" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670 205L640 235M670 205L700 235" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M546 400C590 336 750 336 794 400" fill="none" stroke="#c0392b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670 440V388" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="670.0,368.0 679.0,389.6 661.0,389.6" fill="#c0392b"/>
+<path d="M715 174V132" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="715.0,115.0 723.2,134.8 706.8,134.8" fill="#1f6fb2"/>
+<text x="732" y="152" font-size="14" fill="#1f6fb2" text-anchor="start" font-weight="700">공기가 밀려 나감</text>
+<text x="670" y="478" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="700">횡격막이 올라오고 폐가 줄어든다</text>
+<text x="670" y="504" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">안의 압력이 바깥보다 높아진다</text>
+</svg>

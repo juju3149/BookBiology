@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">높이 올라가도 산소는 21%, 압력만 줄어든다</title><desc id="d">바닷가 159, 한라산 약 126, 비행기 객실 최대 기준 118, 에베레스트 54</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">높이 올라가도 산소는 21%, 압력만 줄어든다</text>
+<path d="M40 470H860" fill="none" stroke="#22313f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="83" y="144.05" width="124" height="325.95" rx="6" fill="#ffffff" stroke="#1f6fb2" stroke-width="3"/>
+<rect x="83" y="144.05" width="124" height="325.95" rx="6" fill="#d6e6f5" stroke="#1f6fb2" stroke-width="3"/>
+<text x="145" y="310.025" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">산소의 몫</text>
+<text x="145" y="335.025" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">21%</text>
+<text x="145" y="130.05" font-size="24" fill="#1f6fb2" text-anchor="middle" font-weight="700">159</text>
+<text x="145" y="496" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">바닷가</text>
+<text x="145" y="518" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">0m</text>
+<rect x="287" y="211.70000000000005" width="124" height="258.29999999999995" rx="6" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<rect x="287" y="211.70000000000005" width="124" height="258.29999999999995" rx="6" fill="#d8efea" stroke="#2f8f83" stroke-width="3"/>
+<text x="349" y="343.85" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">산소의 몫</text>
+<text x="349" y="368.85" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">21%</text>
+<text x="349" y="197.70000000000005" font-size="24" fill="#2f8f83" text-anchor="middle" font-weight="700">약 126</text>
+<text x="349" y="496" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">한라산 꼭대기</text>
+<text x="349" y="518" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1,947m</text>
+<rect x="491" y="228.10000000000002" width="124" height="241.89999999999998" rx="6" fill="#ffffff" stroke="#6b55b0" stroke-width="3"/>
+<rect x="491" y="228.10000000000002" width="124" height="241.89999999999998" rx="6" fill="#e6e0f7" stroke="#6b55b0" stroke-width="3"/>
+<text x="553" y="352.05" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">산소의 몫</text>
+<text x="553" y="377.05" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">21%</text>
+<text x="553" y="214.10000000000002" font-size="24" fill="#6b55b0" text-anchor="middle" font-weight="700">118</text>
+<text x="553" y="496" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">비행기 객실</text>
+<text x="553" y="518" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">최대 약 2,400m</text>
+<rect x="695" y="359.3" width="124" height="110.69999999999999" rx="6" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<rect x="695" y="359.3" width="124" height="110.69999999999999" rx="6" fill="#fbdcd7" stroke="#c0392b" stroke-width="3"/>
+<text x="757" y="417.65" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">산소의 몫</text>
+<text x="757" y="442.65" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">21%</text>
+<text x="757" y="345.3" font-size="24" fill="#c0392b" text-anchor="middle" font-weight="700">54</text>
+<text x="757" y="496" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">에베레스트 꼭대기</text>
+<text x="757" y="518" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">약 8,850m</text>
+<text x="450" y="72" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">막대의 높이는 공기 속 산소의 분압(mmHg)</text>
+<text x="450" y="548" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">객실 기압은 비행기마다 다르며 보통 1,500~2,300m 높이에 맞춘다</text>
+</svg>

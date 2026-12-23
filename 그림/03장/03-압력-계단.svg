@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">산소는 압력의 계단을 내려간다</title><desc id="d">산소 분압 159, 104, 100, 40과 이산화탄소 분압 45, 40, 0.3</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">산소는 압력의 계단을 내려간다</text>
+<text x="450" y="68" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">분압(mmHg): 섞인 기체 가운데 그 기체가 맡은 몫의 압력</text>
+<rect x="70" y="107.65000000000003" width="176" height="262.34999999999997" rx="4" fill="#a9cdea" stroke="#1f6fb2" stroke-width="2"/>
+<text x="158" y="95.65000000000003" font-size="21" fill="#1f6fb2" text-anchor="middle" font-weight="700">159</text>
+<text x="158" y="396" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">바깥 공기</text>
+<rect x="265" y="198.4" width="176" height="171.6" rx="4" fill="#a9cdea" stroke="#1f6fb2" stroke-width="2"/>
+<text x="353" y="186.4" font-size="21" fill="#1f6fb2" text-anchor="middle" font-weight="700">약 104</text>
+<text x="353" y="396" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">폐포</text>
+<rect x="460" y="205.0" width="176" height="165.0" rx="4" fill="#a9cdea" stroke="#1f6fb2" stroke-width="2"/>
+<text x="548" y="193.0" font-size="21" fill="#1f6fb2" text-anchor="middle" font-weight="700">약 100</text>
+<text x="548" y="396" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">폐를 나온 피</text>
+<rect x="655" y="304.0" width="176" height="66.0" rx="4" fill="#a9cdea" stroke="#1f6fb2" stroke-width="2"/>
+<text x="743" y="292.0" font-size="21" fill="#1f6fb2" text-anchor="middle" font-weight="700">약 40</text>
+<text x="743" y="396" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">쉬는 조직</text>
+<text x="842" y="110" font-size="17" fill="#1f6fb2" text-anchor="end" font-weight="700">산소: 내려가는 계단</text>
+<polygon points="265.0,350.0 248.8,356.8 248.8,343.2" fill="#1f6fb2"/>
+<polygon points="460.0,350.0 443.8,356.8 443.8,343.2" fill="#1f6fb2"/>
+<polygon points="655.0,350.0 638.8,356.8 638.8,343.2" fill="#1f6fb2"/>
+<path d="M60 415H850" fill="none" stroke="#d5dce2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="842" y="440" font-size="17" fill="#d9731a" text-anchor="end" font-weight="700">이산화탄소: 거꾸로 나오는 아주 낮은 계단</text>
+<rect x="70" y="528.2" width="176" height="3" rx="3" fill="#f8d9b8" stroke="#d9731a" stroke-width="2"/>
+<text x="158" y="520.2" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">약 0.3</text>
+<polygon points="247.0,518.0 263.2,511.2 263.2,524.8" fill="#d9731a"/>
+<rect x="265" y="470.6" width="176" height="59.4" rx="3" fill="#f8d9b8" stroke="#d9731a" stroke-width="2"/>
+<text x="353" y="506.3" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">약 40</text>
+<polygon points="442.0,518.0 458.2,511.2 458.2,524.8" fill="#d9731a"/>
+<rect x="460" y="470.6" width="176" height="59.4" rx="3" fill="#f8d9b8" stroke="#d9731a" stroke-width="2"/>
+<text x="548" y="506.3" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">약 40</text>
+<polygon points="637.0,518.0 653.2,511.2 653.2,524.8" fill="#d9731a"/>
+<rect x="655" y="463.4" width="176" height="66.60000000000001" rx="3" fill="#f8d9b8" stroke="#d9731a" stroke-width="2"/>
+<text x="743" y="502.7" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">약 45</text>
+</svg>
