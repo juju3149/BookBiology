@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">세 연료, 쪼개져서 두 갈래로</title><desc id="d">탄수화물과 단백질은 피를 타고 간으로, 지방은 림프관을 돌아 심장 근처의 피로 들어간다</desc>
+<rect width="900" height="600" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">세 연료, 쪼개져서 두 갈래로</text>
+<rect x="40" y="90" width="170" height="90" rx="10" fill="#fdeedd" stroke="#d9731a" stroke-width="2"/>
+<text x="125" y="128" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">탄수화물</text>
+<text x="125" y="156" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">밥, 빵, 과일</text>
+<path d="M218 135H282" fill="none" stroke="#d9731a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300.0,135.0 282.0,142.5 282.0,127.5" fill="#d9731a"/>
+<text x="252" y="124" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">효소</text>
+<rect x="302" y="90" width="180" height="90" rx="10" fill="#ffffff" stroke="#d9731a" stroke-width="2"/>
+<text x="392" y="130" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">포도당 같은</text>
+<text x="392" y="156" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">작은 당</text>
+<rect x="40" y="208" width="170" height="90" rx="10" fill="#fbdcd7" stroke="#c0392b" stroke-width="2"/>
+<text x="125" y="246" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">단백질</text>
+<text x="125" y="274" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">고기, 콩, 달걀</text>
+<path d="M218 253H282" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300.0,253.0 282.0,260.5 282.0,245.5" fill="#c0392b"/>
+<text x="252" y="242" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">효소</text>
+<rect x="302" y="208" width="180" height="90" rx="10" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+<text x="392" y="260" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">아미노산</text>
+<rect x="40" y="326" width="170" height="90" rx="10" fill="#fff0c9" stroke="#b8860b" stroke-width="2"/>
+<text x="125" y="364" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">지방</text>
+<text x="125" y="392" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">기름, 비계</text>
+<path d="M218 371H282" fill="none" stroke="#b8860b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="300.0,371.0 282.0,378.5 282.0,363.5" fill="#b8860b"/>
+<text x="252" y="360" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">효소</text>
+<rect x="302" y="326" width="180" height="90" rx="10" fill="#ffffff" stroke="#b8860b" stroke-width="2"/>
+<text x="392" y="366" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">지방산과</text>
+<text x="392" y="392" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">모노글리세라이드</text>
+<path d="M488 135H620V146" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="620.0,161.0 613.2,144.8 626.8,144.8" fill="#c0392b"/>
+<path d="M488 253H620V242" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="620.0,227.0 626.8,243.2 613.2,243.2" fill="#c0392b"/>
+<rect x="510" y="78" width="34" height="350" rx="6" fill="#d8efea" stroke="#2f8f83" stroke-width="2"/>
+<text x="527" y="174" font-size="16" fill="#2f8f83" text-anchor="middle" font-weight="700">창</text>
+<text x="527" y="198" font-size="16" fill="#2f8f83" text-anchor="middle" font-weight="700">자</text>
+<text x="527" y="222" font-size="16" fill="#2f8f83" text-anchor="middle" font-weight="700">벽</text>
+<rect x="560" y="160" width="120" height="68" rx="10" fill="#fbeceb" stroke="#c0392b" stroke-width="2"/>
+<text x="620" y="190" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">모세혈관</text>
+<text x="620" y="213" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">피를 타고</text>
+<path d="M684 194H728" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="749.0,194.0 729.2,202.2 729.2,185.8" fill="#c0392b"/>
+<rect x="750" y="150" width="115" height="88" rx="10" fill="#f0c9b8" stroke="#a8583a" stroke-width="2"/>
+<text x="807" y="190" font-size="21" fill="#22313f" text-anchor="middle" font-weight="700">간</text>
+<text x="807" y="216" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">먼저 검사</text>
+<path d="M488 371H508M546 371H552" fill="none" stroke="#b8860b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="560" y="326" width="150" height="90" rx="10" fill="#fff0c9" stroke="#b8860b" stroke-width="2"/>
+<text x="635" y="362" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">림프관</text>
+<text x="635" y="390" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">다시 뭉쳐 포장</text>
+<path d="M714 371H738" fill="none" stroke="#b8860b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="757.0,371.0 737.2,379.2 737.2,362.8" fill="#b8860b"/>
+<rect x="758" y="326" width="107" height="90" rx="10" fill="#fbdcd7" stroke="#c0392b" stroke-width="2"/>
+<text x="811" y="362" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">심장 근처</text>
+<text x="811" y="390" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">큰 정맥</text>
+<rect x="40" y="458" width="825" height="112" rx="10" fill="#f8fafb" stroke="#d5dce2" stroke-width="2"/>
+<text x="62" y="494" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">쓸개즙은 가위가 아니라 세제다. 큰 기름방울을 잘게 흩어 효소가 닿을 면을 넓힌다.</text>
+<text x="62" y="526" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">지방 꾸러미는 너무 커서 모세혈관으로 못 들어가고, 틈이 넓은 림프관으로 간다.</text>
+<text x="62" y="554" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">식이섬유는 자를 효소가 없어 큰창자까지 그대로 간다.</text>
+</svg>

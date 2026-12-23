@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">하루 9리터의 강, 거의 다 거두어들인다</title><desc id="d">먹고 마신 2.3리터와 소화액 6.7리터가 들어오고 작은창자와 큰창자가 거의 모두 거두어 0.1리터쯤 나간다</desc>
+<rect width="900" height="540" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">하루 9리터의 강, 거의 다 거두어들인다</text>
+<rect x="60" y="201" width="130" height="199" rx="4" fill="#d8efea" stroke="#2f8f83" stroke-width="3"/>
+<rect x="60" y="133" width="130" height="68" rx="4" fill="#a9cdea" stroke="#1f6fb2" stroke-width="3"/>
+<text x="125" y="172.855" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">먹고 마심 2.3L</text>
+<text x="125" y="294.505" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">침, 위액,</text>
+<text x="125" y="318.505" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">소화액 6.7L</text>
+<text x="125" y="118.69999999999999" font-size="22" fill="#22313f" text-anchor="middle" font-weight="700">약 9L</text>
+<text x="125" y="428" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">창자로 흘러듦</text>
+<rect x="385" y="133" width="130" height="241" rx="4" fill="#d8efea" stroke="#2f8f83" stroke-width="3"/>
+<text x="450" y="248.985" font-size="21" fill="#2f8f83" text-anchor="middle" font-weight="700">약 8.1L</text>
+<text x="450" y="276.985" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">(약 90%)</text>
+<text x="450" y="428" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">작은창자가 거둠</text>
+<rect x="560" y="373" width="130" height="24" rx="4" fill="#e6e0f7" stroke="#6b55b0" stroke-width="3"/>
+<text x="625" y="359.27" font-size="20" fill="#6b55b0" text-anchor="middle" font-weight="700">약 0.8L</text>
+<text x="625" y="428" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">큰창자가 거둠</text>
+<rect x="735" y="396" width="130" height="4" rx="1" fill="#d9731a" stroke="#d9731a" stroke-width="1"/>
+<text x="800" y="380" font-size="20" fill="#d9731a" text-anchor="middle" font-weight="700">약 0.1L</text>
+<text x="800" y="428" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">대변으로 나감</text>
+<path d="M205 250H350" fill="none" stroke="#51606e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="374.0,250.0 352.4,259.0 352.4,241.0" fill="#51606e"/>
+<text x="280" y="236" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">벽을 넘어 되돌아감</text>
+<path d="M50 400H870" fill="none" stroke="#22313f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="452" width="820" height="66" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="460" y="492" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">설사는 이 재활용이 흐트러진 것이다. 1~2%만 덜 거두어도 나가는 물이 두세 배가 된다.</text>
+</svg>

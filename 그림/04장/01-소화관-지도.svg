@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">입에서 항문까지, 몸속을 지나는 바깥 길</title><desc id="d">입, 식도, 위, 작은창자, 큰창자를 지나는 길과 각 구간에서 머무는 시간</desc>
+<rect width="900" height="640" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">입에서 항문까지, 몸속을 지나는 바깥 길</text>
+<path d="M210 95V175" fill="none" stroke="#d9731a" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210 95V175" fill="none" stroke="#fdeedd" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220 172C260 175 280 215 260 255C240 295 170 300 145 262C158 250 185 255 194 232C202 214 194 190 200 172Z" fill="#fbdcd7" stroke="#c0392b" stroke-width="4"/>
+<path d="M150 446C108 452 84 440 84 405V345C84 318 100 306 130 306H300C334 306 350 322 350 352V430C350 474 310 480 262 486C228 492 215 508 215 552" fill="none" stroke="#6b55b0" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 446C108 452 84 440 84 405V345C84 318 100 306 130 306H300C334 306 350 322 350 352V430C350 474 310 480 262 486C228 492 215 508 215 552" fill="none" stroke="#e6e0f7" stroke-width="25" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146 266C112 266 100 318 135 338C145 344 160 345 172 345H262C292 347 292 374 262 374H172C142 376 142 402 172 402H262C292 404 292 432 262 432H190C170 432 172 448 150 448" fill="none" stroke="#2f8f83" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146 266C112 266 100 318 135 338C145 344 160 345 172 345H262C292 347 292 374 262 374H172C142 376 142 402 172 402H262C292 404 292 432 262 432H190C170 432 172 448 150 448" fill="none" stroke="#d8efea" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="430" y="86" width="430" height="84" rx="10" fill="#f8fafb" stroke="#d5dce2" stroke-width="2"/>
+<rect x="430" y="86" width="8" height="84" rx="3" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="456" y="120" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">입과 식도</text>
+<text x="456" y="148" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">씹고, 적시고, 밀어 내린다</text>
+<text x="842" y="120" font-size="18" fill="#d9731a" text-anchor="end" font-weight="700">삼킨 뒤 몇 초</text>
+<rect x="430" y="186" width="430" height="84" rx="10" fill="#f8fafb" stroke="#d5dce2" stroke-width="2"/>
+<rect x="430" y="186" width="8" height="84" rx="3" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="456" y="220" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">위</text>
+<text x="456" y="248" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">산으로 풀고 단백질을 자르기 시작한다</text>
+<text x="842" y="220" font-size="18" fill="#c0392b" text-anchor="end" font-weight="700">2~5시간</text>
+<rect x="430" y="296" width="430" height="84" rx="10" fill="#f8fafb" stroke="#d5dce2" stroke-width="2"/>
+<rect x="430" y="296" width="8" height="84" rx="3" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="456" y="330" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">작은창자(약 3m)</text>
+<text x="456" y="358" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">거의 모든 영양소가 벽을 넘는다</text>
+<text x="842" y="330" font-size="18" fill="#2f8f83" text-anchor="end" font-weight="700">2~6시간</text>
+<rect x="430" y="406" width="430" height="84" rx="10" fill="#f8fafb" stroke="#d5dce2" stroke-width="2"/>
+<rect x="430" y="406" width="8" height="84" rx="3" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="456" y="440" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">큰창자(약 1.5m)</text>
+<text x="456" y="468" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">물을 거두고, 세균이 섬유를 분해한다</text>
+<text x="842" y="440" font-size="18" fill="#6b55b0" text-anchor="end" font-weight="700">10~59시간</text>
+<text x="210" y="78" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">입</text>
+<text x="230" y="240" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">위</text>
+<text x="215" y="592" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">항문</text>
+<rect x="430" y="515" width="430" height="84" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="645" y="549" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">이 길의 안쪽은 아직 몸 밖이다</text>
+<text x="645" y="577" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">벽을 넘어 피나 림프로 들어가야 몸 안이다</text>
+</svg>
