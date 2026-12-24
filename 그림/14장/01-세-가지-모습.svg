@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">세 가지 모습</title><desc id="d">건망증은 귀띔에 떠오르고, 경도인지장애는 떨어졌지만 혼자 살고, 치매는 늘 하던 일을 혼자 하기 어렵다</desc>
+<rect width="900" height="470" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">세 가지 모습</text>
+<rect x="30" y="82" width="270" height="290" rx="16" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="165" y="120" font-size="22" fill="#2f8f83" text-anchor="middle" font-weight="700">건망증</text>
+<rect x="105" y="140" width="120" height="96" rx="6" fill="#ffffff" stroke="#22313f" stroke-width="2.5"/>
+<path d="M105 172H225" fill="none" stroke="#22313f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105 204H225" fill="none" stroke="#22313f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="165" cy="156" r="4" fill="#22313f"/>
+<circle cx="165" cy="188" r="4" fill="#22313f"/>
+<circle cx="165" cy="220" r="4" fill="#22313f"/>
+<circle cx="133" cy="156" r="8" fill="#e4c878"/>
+<circle cx="133" cy="188" r="8" fill="#e4c878"/>
+<circle cx="133" cy="220" r="8" fill="#e4c878"/>
+<text x="165" y="272" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">물건은 서랍 안에 있다</text>
+<text x="165" y="300" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">귀띔하면 "아, 맞다"</text>
+<rect x="48" y="320" width="234" height="38" rx="10" fill="#ffffff" stroke="#2f8f83" stroke-width="2"/>
+<text x="165" y="345" font-size="16.5" fill="#2f8f83" text-anchor="middle" font-weight="700">생활은 그대로</text>
+<rect x="315" y="82" width="270" height="290" rx="16" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<text x="450" y="120" font-size="22" fill="#d9731a" text-anchor="middle" font-weight="700">경도인지장애</text>
+<rect x="390" y="140" width="120" height="96" rx="6" fill="#ffffff" stroke="#22313f" stroke-width="2.5"/>
+<path d="M390 172H510" fill="none" stroke="#22313f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M390 204H510" fill="none" stroke="#22313f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="450" cy="156" r="4" fill="#22313f"/>
+<circle cx="450" cy="188" r="4" fill="#22313f"/>
+<circle cx="450" cy="220" r="4" fill="#22313f"/>
+<circle cx="418" cy="156" r="8" fill="#e4c878"/>
+<circle cx="418" cy="188" r="8" fill="#e4c878"/>
+<text x="450" y="272" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">검사하면 떨어져 있다</text>
+<text x="450" y="300" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">느리지만 해낸다</text>
+<rect x="333" y="320" width="234" height="38" rx="10" fill="#ffffff" stroke="#d9731a" stroke-width="2"/>
+<text x="450" y="345" font-size="16.5" fill="#d9731a" text-anchor="middle" font-weight="700">혼자 살 수 있다</text>
+<rect x="600" y="82" width="270" height="290" rx="16" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="735" y="120" font-size="22" fill="#c0392b" text-anchor="middle" font-weight="700">치매</text>
+<rect x="675" y="140" width="120" height="96" rx="6" fill="#ffffff" stroke="#22313f" stroke-width="2.5"/>
+<path d="M675 172H795" fill="none" stroke="#22313f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M675 204H795" fill="none" stroke="#22313f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="735" cy="156" r="4" fill="#22313f"/>
+<circle cx="735" cy="188" r="4" fill="#22313f"/>
+<circle cx="735" cy="220" r="4" fill="#22313f"/>
+<circle cx="649" cy="226" r="8" fill="#e4c878"/>
+<circle cx="821" cy="226" r="8" fill="#e4c878"/>
+<text x="735" y="272" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">새 물건이 안 들어간다</text>
+<text x="735" y="300" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">귀띔해도 없다</text>
+<rect x="618" y="320" width="234" height="38" rx="10" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+<text x="735" y="345" font-size="16.5" fill="#c0392b" text-anchor="middle" font-weight="700">늘 하던 일이 흔들린다</text>
+<rect x="50" y="394" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="426" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">가르는 자는 기억보다 생활이다. 진단은 검사로 한다</text>
+</svg>

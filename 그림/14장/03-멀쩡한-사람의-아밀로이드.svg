@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">멀쩡한 사람의 뇌에도 쌓인다</title><desc id="d">인지 기능이 정상인 사람 가운데 아밀로이드 양성 비율: 50세 10.4, 60세 15.8, 70세 23.1, 80세 32.6, 90세 43.8퍼센트</desc>
+<rect width="900" height="480" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">멀쩡한 사람의 뇌에도 쌓인다</text>
+<text x="60" y="100" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">기억력이 정상인 사람 가운데 아밀로이드가 쌓인 비율</text>
+<rect x="110" y="313.76" width="96" height="58.239999999999995" rx="6" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="158" y="301.76" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">10.4%</text>
+<text x="158" y="398" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">50세</text>
+<rect x="256" y="283.52" width="96" height="88.48" rx="6" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="304" y="271.52" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">15.8%</text>
+<text x="304" y="398" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">60세</text>
+<rect x="402" y="242.64" width="96" height="129.36" rx="6" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="450" y="230.64" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">23.1%</text>
+<text x="450" y="398" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">70세</text>
+<rect x="548" y="189.44" width="96" height="182.56" rx="6" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="596" y="177.44" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">32.6%</text>
+<text x="596" y="398" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">80세</text>
+<rect x="694" y="126.72000000000003" width="96" height="245.27999999999997" rx="6" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="742" y="114.72000000000003" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">43.8%</text>
+<text x="742" y="398" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">90세</text>
+<path d="M80 372H840" fill="none" stroke="#51606e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="416" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="448" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">치매보다 스무 해에서 서른 해 먼저 시작하는 것으로 보인다</text>
+</svg>

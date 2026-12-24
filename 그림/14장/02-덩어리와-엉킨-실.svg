@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">덩어리와 엉킨 실</title><desc id="d">신경세포 바깥에는 아밀로이드 덩어리가, 세포 안에는 타우가 엉킨 실이 쌓인다(개념도)</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">덩어리와 엉킨 실</text>
+<path d="M190 240Q142 191 95 170" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 240Q135 247 80 250" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 240Q148 296 105 320" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 240Q180 166 170 135" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 240Q210 170 230 140" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230 250C280 265 300 300 355 310" fill="none" stroke="#6b55b0" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="190" cy="240" r="56" fill="#efeafa" stroke="#6b55b0" stroke-width="5"/>
+<circle cx="176" cy="228" r="17" fill="#ffffff" stroke="#6b55b0" stroke-width="3"/>
+<path d="M620 240Q572 191 525 170" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620 240Q565 247 510 250" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620 240Q578 296 535 320" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620 240Q610 166 600 135" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620 240Q640 170 660 140" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M660 250C710 265 730 300 785 310" fill="none" stroke="#6b55b0" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="620" cy="240" r="56" fill="#efeafa" stroke="#6b55b0" stroke-width="5"/>
+<circle cx="606" cy="228" r="17" fill="#ffffff" stroke="#6b55b0" stroke-width="3"/>
+<text x="190" y="100" font-size="19" fill="#6b55b0" text-anchor="middle" font-weight="700">건강한 세포</text>
+<text x="640" y="100" font-size="19" fill="#c0392b" text-anchor="middle" font-weight="700">알츠하이머병의 세포</text>
+<path d="M604 262C616 250 630 282 640 262S628 246 616 268S644 288 652 264" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M668 268C690 262 700 290 720 286S740 304 752 298" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="488" cy="202" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="494" cy="204" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="506" cy="184" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="479" cy="212" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="489" cy="190" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="522" cy="199" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="515" cy="199" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="506" cy="187" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="506" cy="213" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="501" cy="209" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="508" cy="184" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="511" cy="203" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="491" cy="183" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="761" cy="194" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="755" cy="209" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="754" cy="210" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="740" cy="206" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="743" cy="211" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="762" cy="181" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="729" cy="185" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="765" cy="193" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="751" cy="188" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="745" cy="191" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="738" cy="198" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="749" cy="210" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="753" cy="210" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="576" cy="378" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="568" cy="348" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="576" cy="377" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="578" cy="362" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="569" cy="350" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="575" cy="363" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="551" cy="344" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="576" cy="378" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="542" cy="371" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="556" cy="347" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="551" cy="370" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="576" cy="344" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="565" cy="344" r="9" fill="#d9731a" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="690" y="330" width="190" height="64" rx="12" fill="#fbeceb" stroke="#c0392b" stroke-width="2.5"/>
+<text x="785" y="356" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">안: 타우</text>
+<text x="785" y="381" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">엉킨 실</text>
+<path d="M700 330L655 285" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<rect x="350" y="392" width="250" height="40" rx="12" fill="#fdf3ea" stroke="#d9731a" stroke-width="2.5"/>
+<text x="475" y="418" font-size="16.5" fill="#8a4a08" text-anchor="middle" font-weight="700">밖: 아밀로이드 덩어리</text>
+<text x="190" y="390" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">부스러기를 만들고 치운다</text>
+<rect x="50" y="444" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="476" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">먼저 쌓이는 것은 밖의 덩어리, 증상과 더 맞는 것은 안의 실이다</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">말 대신 보는 다섯 가지</title><desc id="d">숨소리, 신음, 얼굴, 몸짓, 달래지는지를 본다</desc>
+<rect width="900" height="440" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">말 대신 보는 다섯 가지</text>
+<rect x="24" y="84" width="164" height="240" rx="14" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<circle cx="106" cy="140" r="36" fill="#ffffff" stroke="#1f6fb2" stroke-width="3"/>
+<path d="M86 132q10 -9 20 0t20 0" fill="none" stroke="#1f6fb2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M86 148q10 -9 20 0t20 0" fill="none" stroke="#1f6fb2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="106" y="212" font-size="21" fill="#1f6fb2" text-anchor="middle" font-weight="700">숨</text>
+<text x="106" y="254" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">가쁘거나</text>
+<text x="106" y="280" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">거칠다</text>
+<rect x="196" y="84" width="164" height="240" rx="14" fill="#efeafa" stroke="#6b55b0" stroke-width="3"/>
+<circle cx="278" cy="140" r="36" fill="#ffffff" stroke="#6b55b0" stroke-width="3"/>
+<ellipse cx="278" cy="142" rx="11" ry="15" fill="#6b55b0"/>
+<text x="278" y="212" font-size="21" fill="#6b55b0" text-anchor="middle" font-weight="700">소리</text>
+<text x="278" y="254" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">끙끙대거나</text>
+<text x="278" y="280" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">외친다</text>
+<rect x="368" y="84" width="164" height="240" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="450" cy="140" r="36" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<path d="M430 126L444 132" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470 126L456 132" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M437 158q13 -12 26 0" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="212" font-size="21" fill="#c0392b" text-anchor="middle" font-weight="700">얼굴</text>
+<text x="450" y="254" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">찡그리고</text>
+<text x="450" y="280" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">눈을 꽉 감는다</text>
+<rect x="540" y="84" width="164" height="240" rx="14" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<circle cx="622" cy="140" r="36" fill="#ffffff" stroke="#d9731a" stroke-width="3"/>
+<rect x="608" y="126" width="28" height="26" rx="8" fill="#d9731a" stroke="none" stroke-width="2"/>
+<path d="M622 152V166" fill="none" stroke="#d9731a" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="622" y="212" font-size="21" fill="#d9731a" text-anchor="middle" font-weight="700">몸</text>
+<text x="622" y="254" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">움켜쥐거나</text>
+<text x="622" y="280" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">뿌리친다</text>
+<rect x="712" y="84" width="164" height="240" rx="14" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<circle cx="794" cy="140" r="36" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<path d="M794 162C764 142 772 118 794 130C816 118 824 142 794 162Z" fill="#2f8f83"/>
+<text x="794" y="212" font-size="21" fill="#2f8f83" text-anchor="middle" font-weight="700">달램</text>
+<text x="794" y="254" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">만지고 말해도</text>
+<text x="794" y="280" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">가라앉지 않는다</text>
+<rect x="50" y="354" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="386" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">점수보다 "평소와 다르다"를 적어 진료 때 보여 준다</text>
+</svg>
