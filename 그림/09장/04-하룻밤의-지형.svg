@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">하룻밤의 지형</title><desc id="d">앞쪽 밤에는 깊은 잠이 많고 새벽에는 렘수면이 길어 잠을 줄이면 렘수면부터 잘리기 쉽다. 개념도</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">하룻밤의 지형</text>
+<text x="140" y="105" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">깸</text>
+<path d="M156 100H850" fill="none" stroke="#e3e8ee" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="155" font-size="16" fill="#c0392b" text-anchor="end" font-weight="700">렘수면</text>
+<path d="M156 150H850" fill="none" stroke="#e3e8ee" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="215" font-size="16" fill="#1f6fb2" text-anchor="end" font-weight="700">얕은 잠</text>
+<path d="M156 210H850" fill="none" stroke="#e3e8ee" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="140" y="315" font-size="16" fill="#2b3a63" text-anchor="end" font-weight="700">깊은 잠</text>
+<path d="M156 310H850" fill="none" stroke="#e3e8ee" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M156 100L176 210L206 310L276 310L286 210L302 150L316 150L330 210L356 310L410 310L422 210L456 150L486 150L500 210L528 270L556 270L568 210L600 150L650 150L664 210L724 210L738 150L816 150L826 100L850 100" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M302 150H316" fill="none" stroke="#c0392b" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M456 150H486" fill="none" stroke="#c0392b" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M600 150H650" fill="none" stroke="#c0392b" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M738 150H816" fill="none" stroke="#c0392b" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M206 310H276" fill="none" stroke="#2b3a63" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M356 310H410" fill="none" stroke="#2b3a63" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="241" y="344" font-size="15" fill="#2b3a63" text-anchor="middle" font-weight="700">되감기와 회복</text>
+<text x="777" y="134" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="700">꿈이 길다</text>
+<path d="M156 366H850" fill="none" stroke="#22313f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="867.0,366.0 850.8,372.8 850.8,359.2" fill="#22313f"/>
+<text x="156" y="390" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">잠듦</text>
+<text x="309" y="390" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">90분쯤</text>
+<text x="850" y="390" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">아침</text>
+<text x="560" y="390" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">개념도</text>
+<path d="M309 158V356" fill="none" stroke="#9fb2c1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<rect x="50" y="408" width="390" height="42" rx="10" fill="#e4e9f4" stroke="#2b3a63" stroke-width="2"/>
+<text x="245" y="435" font-size="16" fill="#2b3a63" text-anchor="middle" font-weight="700">깊은 잠은 모래시계가 부른다</text>
+<rect x="460" y="408" width="390" height="42" rx="10" fill="#fbeceb" stroke="#c0392b" stroke-width="2"/>
+<text x="655" y="435" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">렘수면은 새벽에 몰려 있다</text>
+<rect x="50" y="460" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="492" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">잠을 줄이면 뒤쪽의 렘수면부터 잘려 나가기 쉽다</text>
+</svg>

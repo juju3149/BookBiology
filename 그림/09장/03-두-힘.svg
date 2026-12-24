@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">두 힘이 만드는 졸음</title><desc id="d">깨어 있는 동안 졸음 압력이 쌓이고 자는 동안 줄며 하루의 시계는 낮에 깨우고 밤에 놓아준다. 개념도</desc>
+<rect width="900" height="540" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">두 힘이 만드는 졸음</text>
+<rect x="70" y="80" width="470" height="290" rx="0" fill="#fff8e2" stroke="none" stroke-width="2"/>
+<rect x="540" y="80" width="240" height="290" rx="0" fill="#dfe5f2" stroke="none" stroke-width="2"/>
+<rect x="780" y="80" width="50" height="290" rx="0" fill="#fff8e2" stroke="none" stroke-width="2"/>
+<text x="305" y="106" font-size="16" fill="#d9731a" text-anchor="middle" font-weight="700">깨어 있음(16시간)</text>
+<text x="660" y="106" font-size="16" fill="#2b3a63" text-anchor="middle" font-weight="700">잠(8시간)</text>
+<path d="M70 340H830" fill="none" stroke="#22313f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 316C200 250 380 160 540 134C590 200 680 300 780 314L830 290" fill="none" stroke="#c0392b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 350L80 349L90 347L100 345L110 342L120 340L130 336L140 333L150 329L160 325L170 321L180 317L190 312L200 308L210 303L220 299L230 294L240 289L250 285L260 281L270 276L280 272L290 268L300 265L310 262L320 259L330 256L340 254L350 252L360 250L370 249L380 248L390 248L400 248L410 249L420 249L430 251L440 252L450 255L460 257L470 260L480 263L490 266L500 270L510 274L520 278L530 282L540 287L550 291L560 296L570 300L580 305L590 310L600 314L610 318L620 323L630 327L640 331L650 334L660 338L670 341L680 343L690 346L700 348L710 349L720 351L730 351L740 352L750 352L760 352L770 351L780 350L790 348L800 346L810 344L820 341L830 338" fill="none" stroke="#1f6fb2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="236" y="172" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">졸음의 모래시계</text>
+<text x="250" y="238" font-size="14" fill="#22313f" text-anchor="start" font-weight="400"></text>
+<text x="376" y="284" font-size="16" fill="#1f6fb2" text-anchor="middle" font-weight="700">하루의 시계(깨우는 힘)</text>
+<path d="M540 150V270" fill="none" stroke="#6b55b0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<polygon points="540.0,138.0 546.0,152.4 534.0,152.4" fill="#6b55b0"/>
+<polygon points="540.0,284.0 534.0,269.6 546.0,269.6" fill="#6b55b0"/>
+<text x="528" y="204" font-size="15" fill="#6b55b0" text-anchor="end" font-weight="700">많이 벌어지면</text>
+<text x="528" y="226" font-size="15" fill="#6b55b0" text-anchor="end" font-weight="700">깊이 잠든다</text>
+<text x="74" y="366" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">아침</text>
+<text x="540" y="366" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">잠자리</text>
+<text x="826" y="366" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">다음 아침</text>
+<rect x="70" y="388" width="760" height="62" rx="12" fill="#f8fafb" stroke="#9fb2c1" stroke-width="2"/>
+<text x="450" y="414" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">밤을 새우면 모래는 계속 쌓이는데 아침에 시계가 다시 깨운다</text>
+<text x="450" y="438" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">그래서 잠깐 멀쩡하다고 속는다(개념도)</text>
+<rect x="50" y="468" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="500" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">커피는 모래를 비우지 않는다. 모래가 쌓인 것을 가릴 뿐이다</text>
+</svg>

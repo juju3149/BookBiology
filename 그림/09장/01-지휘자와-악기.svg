@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">지휘자와 악기</title><desc id="d">눈으로 들어온 빛이 뇌의 시교차상핵을 맞추고 시교차상핵이 온몸 조직의 시계를 맞춘다</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">지휘자와 악기</text>
+<circle cx="120" cy="140" r="22" fill="#f2b632"/>
+<path d="M149 140L158 140" fill="none" stroke="#f2b632" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M141 161L147 167" fill="none" stroke="#f2b632" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 169L120 178" fill="none" stroke="#f2b632" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M99 161L93 167" fill="none" stroke="#f2b632" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M91 140L82 140" fill="none" stroke="#f2b632" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M99 119L93 113" fill="none" stroke="#f2b632" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 111L120 102" fill="none" stroke="#f2b632" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M141 119L147 113" fill="none" stroke="#f2b632" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="204" font-size="18" fill="#d9731a" text-anchor="middle" font-weight="700">빛</text>
+<path d="M172 140H262" fill="none" stroke="#d9731a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="286.0,140.0 264.4,149.0 264.4,131.0" fill="#d9731a"/>
+<rect x="292" y="76" width="316" height="128" rx="16" fill="#efeafa" stroke="#6b55b0" stroke-width="4"/>
+<circle cx="346" cy="140" r="34" fill="#ffffff" stroke="#6b55b0" stroke-width="4"/>
+<path d="M346 119V140L361 150" fill="none" stroke="#6b55b0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="394" y="118" font-size="21" fill="#6b55b0" text-anchor="start" font-weight="700">뇌의 지휘자</text>
+<text x="394" y="146" font-size="17" fill="#22313f" text-anchor="start" font-weight="400">시교차상핵</text>
+<text x="394" y="174" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">지금이 몇 시인지 안다</text>
+<rect x="660" y="96" width="190" height="88" rx="12" fill="#f8fafb" stroke="#9fb2c1" stroke-width="2"/>
+<text x="755" y="130" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">저녁에는</text>
+<text x="755" y="158" font-size="17" fill="#6b55b0" text-anchor="middle" font-weight="700">멜라토닌 방송</text>
+<path d="M612 140H640" fill="none" stroke="#6b55b0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="660.0,140.0 642.0,147.5 642.0,132.5" fill="#6b55b0"/>
+<path d="M375 208L141 268" fill="none" stroke="#9fb2c1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="141.0,284.0 135.0,269.6 147.0,269.6" fill="#9fb2c1"/>
+<rect x="50" y="286" width="182" height="132" rx="14" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<circle cx="92" cy="330" r="24" fill="#ffffff" stroke="#d9731a" stroke-width="4"/>
+<path d="M92 315V330L103 337" fill="none" stroke="#d9731a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="132" y="337" font-size="21" fill="#d9731a" text-anchor="start" font-weight="700">간</text>
+<text x="141" y="394" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">밥때를 준비한다</text>
+<path d="M425 208L347 268" fill="none" stroke="#9fb2c1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="347.0,284.0 341.0,269.6 353.0,269.6" fill="#9fb2c1"/>
+<rect x="256" y="286" width="182" height="132" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="298" cy="330" r="24" fill="#ffffff" stroke="#c0392b" stroke-width="4"/>
+<path d="M298 315V330L309 337" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="338" y="337" font-size="21" fill="#c0392b" text-anchor="start" font-weight="700">심장</text>
+<text x="347" y="394" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">아침에 빨라진다</text>
+<path d="M475 208L553 268" fill="none" stroke="#9fb2c1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="553.0,284.0 547.0,269.6 559.0,269.6" fill="#9fb2c1"/>
+<rect x="462" y="286" width="182" height="132" rx="14" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<circle cx="504" cy="330" r="24" fill="#ffffff" stroke="#2f8f83" stroke-width="4"/>
+<path d="M504 315V330L515 337" fill="none" stroke="#2f8f83" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="544" y="337" font-size="21" fill="#2f8f83" text-anchor="start" font-weight="700">근육</text>
+<text x="553" y="394" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">낮에 힘을 낸다</text>
+<path d="M525 208L759 268" fill="none" stroke="#9fb2c1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="759.0,284.0 753.0,269.6 765.0,269.6" fill="#9fb2c1"/>
+<rect x="668" y="286" width="182" height="132" rx="14" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<circle cx="710" cy="330" r="24" fill="#ffffff" stroke="#1f6fb2" stroke-width="4"/>
+<path d="M710 315V330L721 337" fill="none" stroke="#1f6fb2" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="750" y="337" font-size="21" fill="#1f6fb2" text-anchor="start" font-weight="700">지방</text>
+<text x="759" y="394" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">저장과 꺼내기</text>
+<rect x="50" y="444" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="476" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">시계는 거의 모든 조직에 있다. 지휘자는 박자를 맞출 뿐이다</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">막히고 깨고 다시 막힌다</title><desc id="d">잠들면 목이 풀려 길이 막히고 산소가 떨어지고 뇌가 깨우며 혈압이 치솟고 다시 잠든다</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">막히고 깨고 다시 막힌다</text>
+<rect x="90" y="84" width="320" height="104" rx="14" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<circle cx="122" cy="120" r="15" fill="#1f6fb2"/>
+<text x="122" y="126" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="148" y="127" font-size="19" fill="#1f6fb2" text-anchor="start" font-weight="700">목이 풀려 길이 막힌다</text>
+<text x="148" y="162" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">10초 이상 숨이 멎는다</text>
+<rect x="490" y="84" width="320" height="104" rx="14" fill="#efeafa" stroke="#6b55b0" stroke-width="3"/>
+<circle cx="522" cy="120" r="15" fill="#6b55b0"/>
+<text x="522" y="126" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="548" y="127" font-size="19" fill="#6b55b0" text-anchor="start" font-weight="700">산소가 떨어진다</text>
+<text x="548" y="162" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">이산화탄소가 쌓인다</text>
+<rect x="490" y="300" width="320" height="104" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="522" cy="336" r="15" fill="#c0392b"/>
+<text x="522" y="342" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="548" y="343" font-size="19" fill="#c0392b" text-anchor="start" font-weight="700">뇌가 몸을 깨운다</text>
+<text x="548" y="378" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">"컥" 하고 숨이 트인다</text>
+<rect x="90" y="300" width="320" height="104" rx="14" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<circle cx="122" cy="336" r="15" fill="#2f8f83"/>
+<text x="122" y="342" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="148" y="343" font-size="19" fill="#2f8f83" text-anchor="start" font-weight="700">다시 잠든다</text>
+<text x="148" y="378" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">본인은 깬 줄 모른다</text>
+<path d="M418 136H468" fill="none" stroke="#9fb2c1" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="492.0,136.0 470.4,145.0 470.4,127.0" fill="#9fb2c1"/>
+<path d="M650 194V278" fill="none" stroke="#9fb2c1" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="650.0,302.0 641.0,280.4 659.0,280.4" fill="#9fb2c1"/>
+<path d="M482 352H432" fill="none" stroke="#9fb2c1" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="408.0,352.0 429.6,343.0 429.6,361.0" fill="#9fb2c1"/>
+<path d="M250 294V210" fill="none" stroke="#9fb2c1" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="250.0,186.0 259.0,207.6 241.0,207.6" fill="#9fb2c1"/>
+<text x="450" y="240" font-size="17" fill="#51606e" text-anchor="middle" font-weight="400">하룻밤에</text>
+<text x="450" y="266" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">수십 번에서 수백 번</text>
+<rect x="490" y="414" width="320" height="44" rx="10" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+<text x="650" y="442" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">이때 혈압이 평균 35mmHg 치솟는다</text>
+<rect x="50" y="480" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="512" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">코골이가 멎는 것은 조용해진 것이 아니라 막힌 것일 수 있다</text>
+</svg>
