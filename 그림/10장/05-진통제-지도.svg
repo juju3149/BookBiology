@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">진통제는 어디에서 듣나</title><desc id="d">소염진통제는 다친 자리에서, 아세트아미노펜과 마약성 진통제와 신경을 가라앉히는 약은 주로 척수와 뇌에서 듣는다</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">진통제는 어디에서 듣나</text>
+<rect x="50" y="80" width="200" height="96" rx="14" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<text x="150" y="118" font-size="22" fill="#d9731a" text-anchor="middle" font-weight="700">다친 자리</text>
+<text x="150" y="150" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">붓고 열난다</text>
+<rect x="350" y="80" width="200" height="96" rx="14" fill="#efeafa" stroke="#6b55b0" stroke-width="3"/>
+<text x="450" y="118" font-size="22" fill="#6b55b0" text-anchor="middle" font-weight="700">척수</text>
+<text x="450" y="150" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">문이 있는 곳</text>
+<rect x="650" y="80" width="200" height="96" rx="14" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="750" y="118" font-size="22" fill="#1f6fb2" text-anchor="middle" font-weight="700">뇌</text>
+<text x="750" y="150" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">판단하는 곳</text>
+<path d="M260 128H324" fill="none" stroke="#9fb2c1" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="346.0,128.0 324.4,137.0 324.4,119.0" fill="#9fb2c1"/>
+<path d="M560 128H624" fill="none" stroke="#9fb2c1" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="646.0,128.0 624.4,137.0 624.4,119.0" fill="#9fb2c1"/>
+<rect x="50" y="210" width="270" height="232" rx="12" fill="#ffffff" stroke="#d9731a" stroke-width="3"/>
+<text x="185" y="256" font-size="20" fill="#d9731a" text-anchor="middle" font-weight="700">소염진통제</text>
+<text x="185" y="296" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">염증 물질을</text>
+<text x="185" y="320" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">덜 만들게 한다</text>
+<text x="185" y="368" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="400">위, 콩팥, 심장을</text>
+<text x="185" y="392" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="400">살핀다</text>
+<rect x="350" y="210" width="500" height="72" rx="12" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<text x="372" y="240" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">아세트아미노펜</text>
+<text x="372" y="266" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="400">염증은 거의 못 줄인다. 원리는 아직 다 모른다</text>
+<rect x="350" y="290" width="500" height="72" rx="12" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<text x="372" y="320" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">마약성 진통제</text>
+<text x="372" y="346" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="400">문을 세게 닫는다. 처방대로만</text>
+<rect x="350" y="370" width="500" height="72" rx="12" fill="#ffffff" stroke="#6b55b0" stroke-width="3"/>
+<text x="372" y="400" font-size="18" fill="#6b55b0" text-anchor="start" font-weight="700">신경을 가라앉히는 약</text>
+<text x="372" y="426" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="400">경련약, 우울증약에서 온 것</text>
+<rect x="50" y="470" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="502" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">센 약이 아니라 맞는 약. 겹쳐 먹지 않고 너무 자주 먹지 않는다</text>
+</svg>

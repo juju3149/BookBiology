@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">아픔은 두 번 온다</title><desc id="d">발끝을 찧으면 빠른 줄이 찌르는 첫 아픔을, 느린 줄이 욱신거리는 둘째 아픔을 나중에 나른다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">아픔은 두 번 온다</text>
+<rect x="50" y="84" width="170" height="250" rx="14" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<text x="135" y="120" font-size="20" fill="#d9731a" text-anchor="middle" font-weight="700">발끝</text>
+<path d="M112 176L158 222M158 176L112 222" fill="none" stroke="#c0392b" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="135" y="268" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">위험을 알리는</text>
+<text x="135" y="292" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">신경 끝</text>
+<rect x="680" y="84" width="170" height="250" rx="14" fill="#efeafa" stroke="#6b55b0" stroke-width="3"/>
+<text x="765" y="120" font-size="20" fill="#6b55b0" text-anchor="middle" font-weight="700">척수와 뇌</text>
+<text x="765" y="172" font-size="22" fill="#c0392b" text-anchor="middle" font-weight="700">찌릿!</text>
+<text x="765" y="196" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">발을 빼라</text>
+<text x="765" y="266" font-size="22" fill="#1f6fb2" text-anchor="middle" font-weight="700">욱신...</text>
+<text x="765" y="290" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">가만히 쉬어라</text>
+<path d="M226 164H650" fill="none" stroke="#c0392b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="677.0,164.0 653.6,173.8 653.6,154.2" fill="#c0392b"/>
+<text x="445" y="146" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">빠른 줄(A섬유) 1초에 5~30m</text>
+<text x="445" y="192" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">껍질을 입어 빠르다</text>
+<path d="M226 268H650" fill="none" stroke="#1f6fb2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="14 10"/>
+<polygon points="676.0,268.0 654.4,277.0 654.4,259.0" fill="#1f6fb2"/>
+<text x="445" y="250" font-size="17" fill="#1f6fb2" text-anchor="middle" font-weight="700">느린 줄(C섬유) 1초에 0.4~1.4m</text>
+<text x="445" y="296" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">껍질이 없어 느리다</text>
+<rect x="50" y="352" width="800" height="50" rx="12" fill="#f8fafb" stroke="#9fb2c1" stroke-width="2"/>
+<text x="450" y="384" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">1m를 가는 시간: 빠른 줄은 0.2초 안쪽, 느린 줄은 1초 가까이에서 2초 넘게</text>
+<rect x="50" y="422" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="454" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">같은 상처의 소식이 두 번 배달된다</text>
+</svg>

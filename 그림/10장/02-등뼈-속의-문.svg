@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">등뼈 속의 문</title><desc id="d">아픔 신호가 척수에서 문을 만나고 문지르기와 뇌의 명령이 문을 좁힌다. 개념도</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">등뼈 속의 문</text>
+<rect x="50" y="220" width="190" height="84" rx="12" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="145" y="254" font-size="18" fill="#c0392b" text-anchor="middle" font-weight="700">아픔의 가는 줄</text>
+<text x="145" y="282" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">문을 연다</text>
+<rect x="50" y="350" width="190" height="84" rx="12" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="145" y="384" font-size="18" fill="#2f8f83" text-anchor="middle" font-weight="700">만지는 굵은 줄</text>
+<text x="145" y="412" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">문지르면 바빠진다</text>
+<rect x="350" y="180" width="200" height="270" rx="16" fill="#fff6df" stroke="#e4c878" stroke-width="3"/>
+<text x="450" y="212" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">척수의 문</text>
+<rect x="392" y="232" width="14" height="122" rx="3" fill="#c8b48a" stroke="#a08a58" stroke-width="2"/>
+<rect x="494" y="232" width="14" height="122" rx="3" fill="#c8b48a" stroke="#a08a58" stroke-width="2"/>
+<rect x="410" y="232" width="30" height="122" rx="2" fill="#e9dcc0" stroke="#a08a58" stroke-width="2"/>
+<rect x="460" y="232" width="30" height="122" rx="2" fill="#e9dcc0" stroke="#a08a58" stroke-width="2"/>
+<text x="450" y="392" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">좁아지면</text>
+<text x="450" y="416" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">신호가 덜 올라간다</text>
+<path d="M250 262H324" fill="none" stroke="#c0392b" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="344.0,262.0 322.4,271.0 322.4,253.0" fill="#c0392b"/>
+<path d="M250 392H324" fill="none" stroke="#2f8f83" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="344.0,392.0 322.4,401.0 322.4,383.0" fill="#2f8f83"/>
+<rect x="660" y="220" width="190" height="84" rx="12" fill="#efeafa" stroke="#6b55b0" stroke-width="3"/>
+<text x="755" y="254" font-size="20" fill="#6b55b0" text-anchor="middle" font-weight="700">뇌</text>
+<text x="755" y="282" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">아픔을 판단한다</text>
+<path d="M562 262H634" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="652.0,262.0 634.0,269.5 634.0,254.5" fill="#c0392b"/>
+<path d="M755 214V120H450V160" fill="none" stroke="#6b55b0" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450.0,181.0 441.8,161.2 458.2,161.2" fill="#6b55b0"/>
+<rect x="500" y="84" width="206" height="30" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="602" y="106" font-size="16" fill="#6b55b0" text-anchor="middle" font-weight="700">내려오는 명령: 닫아라, 열어라</text>
+<rect x="600" y="340" width="250" height="94" rx="12" fill="#f8fafb" stroke="#9fb2c1" stroke-width="2"/>
+<text x="725" y="370" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">명령을 바꾸는 것</text>
+<text x="725" y="396" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">잠, 기대, 두려움,</text>
+<text x="725" y="420" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">하고 있는 일</text>
+<rect x="50" y="484" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="516" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">뇌는 아픔을 받기만 하지 않고 얼마나 받을지도 정한다(개념도)</text>
+</svg>

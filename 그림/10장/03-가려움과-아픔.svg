@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">가려움과 아픔</title><desc id="d">가려움은 손을 가져가게 하고 아픔은 손을 빼게 하며 아픔은 가려움을 누른다</desc>
+<rect width="900" height="550" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">가려움과 아픔</text>
+<rect x="50" y="80" width="370" height="150" rx="16" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="235" y="118" font-size="24" fill="#2f8f83" text-anchor="middle" font-weight="700">가려움</text>
+<text x="235" y="156" font-size="18" fill="#22313f" text-anchor="middle" font-weight="400">손을 가져간다: "털어 내라"</text>
+<text x="235" y="194" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">벌레, 가시, 히스타민</text>
+<rect x="480" y="80" width="370" height="150" rx="16" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="665" y="118" font-size="24" fill="#c0392b" text-anchor="middle" font-weight="700">아픔</text>
+<text x="665" y="156" font-size="18" fill="#22313f" text-anchor="middle" font-weight="400">손을 뺀다: "피하라"</text>
+<text x="665" y="194" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">뜨거움, 찔림, 눌림</text>
+<path d="M170 350L730 290" fill="none" stroke="#22313f" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450.0,318.0 468.0,361.2 432.0,361.2" fill="#22313f"/>
+<path d="M410 382H490" fill="none" stroke="#22313f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450 350V380" fill="none" stroke="#22313f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="190" cy="320" r="25" fill="#2f8f83"/>
+<circle cx="710" cy="264" r="25" fill="#c0392b"/>
+<text x="190" y="394" font-size="16" fill="#2f8f83" text-anchor="middle" font-weight="700">가려움이 내려간다</text>
+<text x="710" y="336" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">작은 아픔이 올라간다</text>
+<text x="450" y="278" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">긁을 때</text>
+<rect x="50" y="416" width="800" height="44" rx="12" fill="#f8fafb" stroke="#9fb2c1" stroke-width="2"/>
+<text x="450" y="444" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">모르핀 종류로 아픔을 누르면 거꾸로 가려움이 올라오기도 한다</text>
+<rect x="50" y="478" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="510" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">가려움은 약한 아픔이 아니라 다른 일을 시키는 다른 신호다</text>
+</svg>
