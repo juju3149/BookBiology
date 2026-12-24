@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">뇌로 가는 길이 막히는 세 가지 방법</title><desc id="d">큰 동맥의 기름때, 심장에서 날아온 덩어리, 뇌 깊은 곳 가는 동맥의 막힘</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">뇌로 가는 길이 막히는 세 가지 방법</text>
+<path d="M330 200C330 110 420 80 480 84C570 84 620 140 612 205C606 262 560 280 520 280H400C355 280 330 250 330 200Z" fill="#efeafa" stroke="#6b55b0" stroke-width="4"/>
+<text x="476" y="72" font-size="10" fill="#22313f" text-anchor="start" font-weight="400"></text>
+<path d="M470 440V300" fill="none" stroke="#c0392b" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470 300V215" fill="none" stroke="#c0392b" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470 215C450 170 420 160 385 165" fill="none" stroke="#c0392b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470 215C500 165 540 158 575 172" fill="none" stroke="#c0392b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470 240C500 240 520 225 540 232" fill="none" stroke="#c0392b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470 240C440 244 425 232 402 238" fill="none" stroke="#c0392b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470 520C410 486 396 452 418 432C438 416 462 428 470 446C478 428 502 416 522 432C544 452 530 486 470 520Z" fill="#e58a86" stroke="#c0392b" stroke-width="4"/>
+<ellipse cx="479" cy="345" rx="8" ry="26" fill="#fff6df"/>
+<circle cx="445" cy="452" r="11" fill="#7a1f1a" stroke="#ffffff" stroke-width="3"/>
+<circle cx="540" cy="232" r="8" fill="#7a1f1a" stroke="#ffffff" stroke-width="3"/>
+<rect x="645" y="310" width="235" height="96" rx="14" fill="#ffffff" stroke="#d9731a" stroke-width="3"/>
+<circle cx="673" cy="342" r="16" fill="#d9731a"/>
+<text x="673" y="348" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="699" y="348" font-size="18" fill="#d9731a" text-anchor="start" font-weight="700">큰길의 기름때</text>
+<text x="665" y="384" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="400">목과 머릿속 큰 동맥</text>
+<path d="M645 350L492 346" fill="none" stroke="#d9731a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<rect x="30" y="400" width="235" height="96" rx="14" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="58" cy="432" r="16" fill="#c0392b"/>
+<text x="58" y="438" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="84" y="438" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">심장의 덩어리</text>
+<text x="50" y="474" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="400">심방세동이 피를 고이게</text>
+<path d="M265 450L432 452" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<rect x="645" y="170" width="235" height="96" rx="14" fill="#ffffff" stroke="#6b55b0" stroke-width="3"/>
+<circle cx="673" cy="202" r="16" fill="#6b55b0"/>
+<text x="673" y="208" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="699" y="208" font-size="18" fill="#6b55b0" text-anchor="start" font-weight="700">골목길의 막힘</text>
+<text x="665" y="244" font-size="15.5" fill="#22313f" text-anchor="start" font-weight="400">오랜 고혈압이 두껍게</text>
+<path d="M645 226L550 232" fill="none" stroke="#6b55b0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="476" y="120" font-size="18" fill="#6b55b0" text-anchor="middle" font-weight="700">뇌</text>
+<text x="147" y="150" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="700">터지는 뇌출혈은</text>
+<text x="147" y="174" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">따로 있다. 겉으로는</text>
+<text x="147" y="198" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">가릴 수 없다</text>
+</svg>

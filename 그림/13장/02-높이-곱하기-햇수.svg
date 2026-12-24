@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">같은 높이, 다른 햇수</title><desc id="d">LDL이 39mg/dL 낮을 때 심장병 위험은 1년 10퍼센트, 3년 20퍼센트, 5년쯤 22퍼센트, 40년 54퍼센트 줄어든다</desc>
+<rect width="900" height="440" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">같은 높이, 다른 햇수</text>
+<text x="60" y="104" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">LDL이 39mg/dL 낮을 때 줄어드는 심장병 위험</text>
+<text x="250" y="154" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">1년</text>
+<rect x="266" y="124" width="96.0" height="42" rx="6" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="374.0" y="154" font-size="20" fill="#6b55b0" text-anchor="start" font-weight="700">10%</text>
+<text x="250" y="212" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">3년</text>
+<rect x="266" y="182" width="192.0" height="42" rx="6" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="470.0" y="212" font-size="20" fill="#6b55b0" text-anchor="start" font-weight="700">20%</text>
+<text x="250" y="270" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">5년쯤(약 시험)</text>
+<rect x="266" y="240" width="211.2" height="42" rx="6" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="489.2" y="270" font-size="20" fill="#6b55b0" text-anchor="start" font-weight="700">22%</text>
+<text x="250" y="328" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">40년(유전자 연구)</text>
+<rect x="266" y="298" width="518.4" height="42" rx="6" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="796.4" y="328" font-size="20" fill="#2f8f83" text-anchor="start" font-weight="700">54%</text>
+<path d="M266 116V352" fill="none" stroke="#51606e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="378" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="410" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">벽에 쌓이는 것은 높이가 아니라 높이에 햇수를 곱한 넓이다</text>
+</svg>

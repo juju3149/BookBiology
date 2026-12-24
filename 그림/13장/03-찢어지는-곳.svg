@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">좁은 곳과 찢어지는 곳</title><desc id="d">많이 좁지만 뚜껑이 두꺼운 곳과, 덜 좁지만 뚜껑이 얇아 찢어져 피가 엉기는 곳</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">좁은 곳과 찢어지는 곳</text>
+<rect x="30" y="80" width="400" height="330" rx="16" fill="#ffffff" stroke="#6b55b0" stroke-width="3"/>
+<text x="230" y="114" font-size="20" fill="#6b55b0" text-anchor="middle" font-weight="700">많이 좁고 뚜껑이 두껍다</text>
+<rect x="50" y="140" width="360" height="190" fill="#f4dcca" stroke="#b9866a" stroke-width="2"/>
+<path d="M50 170H410V290C330 290 320 198 230 198S130 290 50 290Z" fill="#fbe3e1"/>
+<path d="M140 306C160 210 200 206 230 206S300 210 320 306C290 322 170 322 140 306Z" fill="#fff6df"/>
+<path d="M50 290C130 290 140 198 230 198S330 290 410 290" fill="none" stroke="#d9731a" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="470" y="80" width="400" height="330" rx="16" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<text x="670" y="114" font-size="20" fill="#c0392b" text-anchor="middle" font-weight="700">덜 좁고 뚜껑이 얇다</text>
+<rect x="490" y="140" width="360" height="190" fill="#f4dcca" stroke="#b9866a" stroke-width="2"/>
+<path d="M490 170H850V290C770 290 760 240 670 240S570 290 490 290Z" fill="#fbe3e1"/>
+<path d="M580 306C600 252 640 248 670 248S740 252 760 306C730 322 610 322 580 306Z" fill="#fff6df"/>
+<path d="M490 290C570 290 580 240 670 240S770 290 850 290" fill="none" stroke="#e09a7a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M640 238C640 205 665 188 690 200C715 182 745 200 735 226C730 242 705 246 690 243C670 248 650 248 640 238Z" fill="#c0392b"/>
+<text x="690" y="224" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">피떡</text>
+<text x="230" y="356" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">계단에서 가슴이 조인다</text>
+<text x="230" y="384" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">신호를 보낸다</text>
+<text x="670" y="356" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">어제까지 멀쩡했다</text>
+<text x="670" y="384" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">찢어지면 순식간에 막힌다</text>
+<rect x="50" y="432" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="464" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">넓힌 곳은 하나지만 뚜껑은 온몸에 있다</text>
+</svg>

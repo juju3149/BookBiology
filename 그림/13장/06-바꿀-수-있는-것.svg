@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">뇌졸중과 이어진 것들</title><desc id="d">고혈압 47.9, 운동 부족 35.8, 핏속 기름 26.8, 식사 23.2, 비만 18.6, 담배 12.4, 심장 문제 9.1, 술 5.8, 스트레스 5.8, 당뇨병 3.9퍼센트</desc>
+<rect width="900" height="640" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">뇌졸중과 이어진 것들</text>
+<text x="60" y="100" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">그 요인이 없었다면 줄었을 몫(추정, 32개 나라)</text>
+<text x="190" y="141" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">고혈압</text>
+<rect x="206" y="116" width="555.64" height="34" rx="5" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="771.64" y="141" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">47.9%</text>
+<text x="190" y="185" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">운동 부족</text>
+<rect x="206" y="160" width="415.28" height="34" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="631.28" y="185" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">35.8%</text>
+<text x="190" y="229" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">핏속 기름</text>
+<rect x="206" y="204" width="310.88" height="34" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="526.88" y="229" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">26.8%</text>
+<text x="190" y="273" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">나쁜 식사</text>
+<rect x="206" y="248" width="269.12" height="34" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="485.12" y="273" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">23.2%</text>
+<text x="190" y="317" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">비만</text>
+<rect x="206" y="292" width="215.76000000000002" height="34" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="431.76" y="317" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">18.6%</text>
+<text x="190" y="361" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">담배</text>
+<rect x="206" y="336" width="143.84" height="34" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="359.84000000000003" y="361" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">12.4%</text>
+<text x="190" y="405" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">심장 문제</text>
+<rect x="206" y="380" width="105.55999999999999" height="34" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="321.56" y="405" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">9.1%</text>
+<text x="190" y="449" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">술</text>
+<rect x="206" y="424" width="67.28" height="34" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="283.28" y="449" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">5.8%</text>
+<text x="190" y="493" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">스트레스</text>
+<rect x="206" y="468" width="67.28" height="34" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="283.28" y="493" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">5.8%</text>
+<text x="190" y="537" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">당뇨병</text>
+<rect x="206" y="512" width="45.239999999999995" height="34" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="261.24" y="537" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">3.9%</text>
+<path d="M206 110V556" fill="none" stroke="#51606e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="576" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="608" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">서로 겹치므로 더하지 않는다. 으뜸은 혈압이다</text>
+</svg>
