@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">전이의 여행</title><desc id="d">암세포가 혹을 떠나 핏줄을 지나 낯선 땅에서 자라기까지 단계마다 대부분이 떨어져 나간다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">전이의 여행</text>
+<path d="M210 150L350 178V292L210 320Z" fill="#fbeceb"/>
+<path d="M350 196L560 222V248L350 274Z" fill="#fdf3ea"/>
+<path d="M560 228L720 233V238L560 243Z" fill="#d9731a"/>
+<circle cx="100" cy="190" r="21" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="100" cy="190" r="8.0" fill="#c0392b"/>
+<circle cx="140" cy="176" r="21" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="140" cy="176" r="8.0" fill="#c0392b"/>
+<circle cx="180" cy="192" r="21" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="180" cy="192" r="8.0" fill="#c0392b"/>
+<circle cx="88" cy="232" r="21" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="88" cy="232" r="8.0" fill="#c0392b"/>
+<circle cx="128" cy="222" r="21" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="128" cy="222" r="8.0" fill="#c0392b"/>
+<circle cx="168" cy="232" r="21" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="168" cy="232" r="8.0" fill="#c0392b"/>
+<circle cx="100" cy="272" r="21" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="100" cy="272" r="8.0" fill="#c0392b"/>
+<circle cx="142" cy="264" r="21" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="142" cy="264" r="8.0" fill="#c0392b"/>
+<circle cx="182" cy="274" r="21" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="182" cy="274" r="8.0" fill="#c0392b"/>
+<circle cx="132" cy="304" r="21" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="132" cy="304" r="8.0" fill="#c0392b"/>
+<text x="135" y="136" font-size="18" fill="#c0392b" text-anchor="middle" font-weight="700">처음의 혹</text>
+<circle cx="240" cy="190" r="14" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="240" cy="190" r="5.3" fill="#c0392b"/>
+<circle cx="290" cy="205" r="14" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="290" cy="205" r="5.3" fill="#c0392b"/>
+<circle cx="250" cy="240" r="14" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="250" cy="240" r="5.3" fill="#c0392b"/>
+<circle cx="310" cy="240" r="14" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="310" cy="240" r="5.3" fill="#c0392b"/>
+<circle cx="245" cy="285" r="14" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="245" cy="285" r="5.3" fill="#c0392b"/>
+<circle cx="300" cy="268" r="14" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="300" cy="268" r="5.3" fill="#c0392b"/>
+<circle cx="385" cy="220" r="12" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="385" cy="220" r="4.6" fill="#c0392b"/>
+<circle cx="425" cy="245" r="12" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="425" cy="245" r="4.6" fill="#c0392b"/>
+<circle cx="470" cy="232" r="12" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="470" cy="232" r="4.6" fill="#c0392b"/>
+<circle cx="520" cy="236" r="12" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="520" cy="236" r="4.6" fill="#c0392b"/>
+<circle cx="640" cy="235" r="12" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<circle cx="640" cy="235" r="4.6" fill="#c0392b"/>
+<path d="M700 285H850V320H700Z" fill="#c9a27c"/>
+<path d="M700 285H850" fill="none" stroke="#22313f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="752" cy="266" r="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="752" cy="266" r="5.3" fill="#c0392b"/>
+<circle cx="780" cy="266" r="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="780" cy="266" r="5.3" fill="#c0392b"/>
+<circle cx="808" cy="266" r="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="808" cy="266" r="5.3" fill="#c0392b"/>
+<circle cx="766" cy="242" r="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="766" cy="242" r="5.3" fill="#c0392b"/>
+<circle cx="794" cy="242" r="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<circle cx="794" cy="242" r="5.3" fill="#c0392b"/>
+<text x="775" y="136" font-size="18" fill="#c0392b" text-anchor="middle" font-weight="700">새 혹</text>
+<text x="775" y="308" font-size="15.5" fill="#ffffff" text-anchor="middle" font-weight="700">맞는 흙</text>
+<text x="280" y="364" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">벽을 뚫고</text>
+<text x="280" y="386" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">핏줄로 들어간다</text>
+<text x="455" y="364" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">거센 물살을</text>
+<text x="455" y="386" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">견디고 걸린다</text>
+<text x="620" y="364" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">낯선 땅에</text>
+<text x="620" y="386" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">내려 자란다</text>
+<text x="450" y="110" font-size="16.5" fill="#6b55b0" text-anchor="middle" font-weight="700">핏속 암세포 가운데 새 혹이 되는 것은 만에 하나가 안 된다</text>
+<rect x="50" y="428" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="460" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">거의 모두 실패한다. 다만 떠나는 세포가 워낙 많다</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">망가진 세포가 스스로 죽는 비율</title><desc id="d">방사선을 쬔 림프구가 스스로 죽은 비율은 코끼리가 가장 높고 TP53이 고장 난 사람이 가장 낮다</desc>
+<rect width="900" height="440" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">망가진 세포가 스스로 죽는 비율</text>
+<text x="60" y="104" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">괄호 안은 TP53 유전자의 수</text>
+<text x="300" y="150" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">코끼리</text>
+<text x="300" y="172" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">(적어도 40벌)</text>
+<rect x="320" y="126" width="453.84000000000003" height="52" rx="6" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="785.84" y="160" font-size="20" fill="#2f8f83" text-anchor="start" font-weight="700">14.64%</text>
+<text x="300" y="230" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">보통 사람</text>
+<text x="300" y="252" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">(2벌)</text>
+<rect x="320" y="206" width="222.27" height="52" rx="6" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="554.27" y="240" font-size="20" fill="#6b55b0" text-anchor="start" font-weight="700">7.17%</text>
+<text x="300" y="310" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">리-프라우메니 증후군</text>
+<text x="300" y="332" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">(1벌만 제대로 일한다)</text>
+<rect x="320" y="286" width="84.01" height="52" rx="6" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="416.01" y="320" font-size="20" fill="#d9731a" text-anchor="start" font-weight="700">2.71%</text>
+<path d="M320 116V354" fill="none" stroke="#51606e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="382" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="414" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">브레이크가 많을수록 망가진 세포를 미련 없이 버렸다</text>
+</svg>

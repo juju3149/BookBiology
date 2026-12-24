@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">언제 움직일까</title><desc id="d">증상이 없으면 나이에 맞는 검진, 증상이 이어지면 진료, 항암 치료 중의 열과 새 등 아픔은 바로</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">언제 움직일까</text>
+<rect x="40" y="82" width="246" height="330" rx="16" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="163" y="122" font-size="20" fill="#2f8f83" text-anchor="middle" font-weight="700">증상이 없다</text>
+<text x="163" y="172" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">나이에 맞는</text>
+<text x="163" y="208" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">국가암검진</text>
+<text x="163" y="280" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">담배를 끊고</text>
+<text x="163" y="316" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">백신을 맞는다</text>
+<rect x="63" y="352" width="200" height="42" rx="10" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="163" y="379" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">차례대로</text>
+<rect x="327" y="82" width="246" height="330" rx="16" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<text x="450" y="122" font-size="20" fill="#d9731a" text-anchor="middle" font-weight="700">증상이 이어진다</text>
+<text x="450" y="172" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">덩어리, 피</text>
+<text x="450" y="208" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">까닭 없는 체중 감소</text>
+<text x="450" y="244" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">바뀐 배변 습관</text>
+<text x="450" y="316" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">대부분은 암이 아니다</text>
+<rect x="350" y="352" width="200" height="42" rx="10" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="450" y="379" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">진료를 잡는다</text>
+<rect x="614" y="82" width="246" height="330" rx="16" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="737" y="122" font-size="20" fill="#c0392b" text-anchor="middle" font-weight="700">암 치료 중이다</text>
+<text x="737" y="172" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">38도 넘는 열</text>
+<text x="737" y="208" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">새로 생긴 등 아픔</text>
+<text x="737" y="244" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">다리 힘이 빠진다</text>
+<text x="737" y="280" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">얼굴이 붓고 숨차다</text>
+<text x="737" y="316" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">정신이 흐리다</text>
+<rect x="637" y="352" width="200" height="42" rx="10" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="737" y="379" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">바로 병원, 119</text>
+<rect x="50" y="434" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="466" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">검진은 증상이 없는 사람의 일이다. 증상이 있으면 기다리지 않는다</text>
+</svg>

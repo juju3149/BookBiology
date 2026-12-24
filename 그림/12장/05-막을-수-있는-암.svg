@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">막을 수 있는 원인</title><desc id="d">새로 생긴 암 가운데 흡연 15.1퍼센트, 감염 10.2퍼센트, 술 3.2퍼센트가 원인이고 모두 합쳐 여자 29.7, 남자 45.4, 동아시아 남자 57.2퍼센트</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">막을 수 있는 원인</text>
+<text x="60" y="104" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">원인마다의 몫(온 세계, 2022년)</text>
+<text x="210" y="145" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">담배</text>
+<rect x="226" y="120" width="151.0" height="36" rx="5" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="387.0" y="145" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">15.1%</text>
+<text x="210" y="191" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">감염</text>
+<rect x="226" y="166" width="102.0" height="36" rx="5" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="338.0" y="191" font-size="18" fill="#d9731a" text-anchor="start" font-weight="700">10.2%</text>
+<text x="210" y="237" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">술</text>
+<rect x="226" y="212" width="32.0" height="36" rx="5" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="268.0" y="237" font-size="18" fill="#6b55b0" text-anchor="start" font-weight="700">3.2%</text>
+<path d="M60 278H840" fill="none" stroke="#51606e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<text x="60" y="312" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">막을 수 있는 원인을 모두 합치면</text>
+<text x="210" y="353" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">여자</text>
+<rect x="226" y="328" width="297.0" height="36" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="533.0" y="353" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">29.7%</text>
+<text x="210" y="399" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">남자</text>
+<rect x="226" y="374" width="454.0" height="36" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="690.0" y="399" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">45.4%</text>
+<text x="210" y="445" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">동아시아 남자</text>
+<rect x="226" y="420" width="572.0" height="36" rx="5" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="808.0" y="445" font-size="18" fill="#2f8f83" text-anchor="start" font-weight="700">57.2%</text>
+<rect x="50" y="492" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="524" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">세는 것은 돌연변이가 아니라 새로 암에 걸린 사람이다</text>
+</svg>
