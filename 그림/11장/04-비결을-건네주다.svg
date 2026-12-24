@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">비결을 건네주는 세균</title><desc id="d">내성 유전자가 든 고리 모양 플라스미드를 한 세균이 베껴 다른 종의 세균에게 건네준다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">비결을 건네주는 세균</text>
+<rect x="60" y="120" width="310" height="180" rx="80" fill="#fdf3ea" stroke="#d9731a" stroke-width="7"/>
+<text x="215" y="106" font-size="18" fill="#d9731a" text-anchor="middle" font-weight="700">약을 견디는 대장균</text>
+<rect x="530" y="120" width="310" height="180" rx="80" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="7"/>
+<text x="685" y="106" font-size="18" fill="#1f6fb2" text-anchor="middle" font-weight="700">약에 약하던 이질균</text>
+<path d="M120 210C140 170 160 250 180 210S215 170 230 210" fill="none" stroke="#6b55b0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M660 210C680 170 700 250 720 210S755 170 780 210" fill="none" stroke="#6b55b0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="368" y="192" width="164" height="36" rx="4" fill="#ffffff" stroke="#9fb2c1" stroke-width="4"/>
+<circle cx="300" cy="210" r="24" fill="none" stroke="#c0392b" stroke-width="8"/>
+<circle cx="600" cy="210" r="24" fill="none" stroke="#c0392b" stroke-width="8"/>
+<path d="M398 210H490" fill="none" stroke="#c0392b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="513.0,210.0 493.2,218.2 493.2,201.8" fill="#c0392b"/>
+<text x="450" y="176" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">다리</text>
+<text x="450" y="258" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">사본을 건넨다</text>
+<text x="215" y="334" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">고리(플라스미드)에 비결이 들어 있다</text>
+<text x="685" y="334" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">이제 이쪽도 약을 견딘다</text>
+<rect x="50" y="358" width="800" height="46" rx="12" fill="#f8fafb" stroke="#9fb2c1" stroke-width="2"/>
+<text x="450" y="387" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">고리 하나에 여러 약을 견디는 비결이 묶여 있기도 하다</text>
+<rect x="50" y="424" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="456" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">물려받는 것이 아니라 옆에서 베낀다. 종이 달라도 된다</text>
+</svg>

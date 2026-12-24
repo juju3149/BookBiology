@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">세균이 약을 이기는 네 가지 방법</title><desc id="d">약을 부순다, 약을 퍼낸다, 과녁을 바꾼다, 문을 좁힌다</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">세균이 약을 이기는 네 가지 방법</text>
+<rect x="50" y="80" width="380" height="190" rx="16" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="240" y="116" font-size="20" fill="#c0392b" text-anchor="middle" font-weight="700">1. 약을 부순다</text>
+<text x="240" y="250" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">효소가 약을 자른다</text>
+<rect x="155" y="167" width="40" height="22" rx="11" fill="#ffffff" stroke="#22313f" stroke-width="3"/>
+<rect x="285" y="167" width="40" height="22" rx="11" fill="#ffffff" stroke="#22313f" stroke-width="3"/>
+<path d="M220 144L258 212M258 144L220 212" fill="none" stroke="#c0392b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="470" y="80" width="380" height="190" rx="16" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="660" y="116" font-size="20" fill="#1f6fb2" text-anchor="middle" font-weight="700">2. 약을 퍼낸다</text>
+<text x="660" y="250" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">펌프로 도로 내보낸다</text>
+<path d="M610 134V156M610 200V222" fill="none" stroke="#1f6fb2" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="550" y="184" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">세균 안</text>
+<path d="M600 178H666" fill="none" stroke="#1f6fb2" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="689.0,178.0 665.6,187.8 665.6,168.2" fill="#1f6fb2"/>
+<rect x="706" y="167" width="44" height="22" rx="11" fill="#ffffff" stroke="#22313f" stroke-width="3"/>
+<rect x="50" y="290" width="380" height="190" rx="16" fill="#efeafa" stroke="#6b55b0" stroke-width="3"/>
+<text x="240" y="326" font-size="20" fill="#6b55b0" text-anchor="middle" font-weight="700">3. 과녁을 바꾼다</text>
+<text x="240" y="460" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">약이 붙을 자리가 없어진다</text>
+<path d="M160 358H210V418H160" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M320 358L280 388L320 418" fill="none" stroke="#6b55b0" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="226" y="377" width="40" height="22" rx="11" fill="#ffffff" stroke="#22313f" stroke-width="3"/>
+<rect x="470" y="290" width="380" height="190" rx="16" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="660" y="326" font-size="20" fill="#2f8f83" text-anchor="middle" font-weight="700">4. 문을 좁힌다</text>
+<text x="660" y="460" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">약이 들어오지 못한다</text>
+<path d="M660 340V381M660 395V436" fill="none" stroke="#2f8f83" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="562" y="377" width="44" height="22" rx="11" fill="#ffffff" stroke="#22313f" stroke-width="3"/>
+<path d="M616 388H636" fill="none" stroke="#22313f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="730" y="394" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">세균 안</text>
+<rect x="50" y="494" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="526" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">약은 내성을 만들기보다, 견디는 것을 골라낸다</text>
+</svg>

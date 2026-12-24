@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">세균과 바이러스</title><desc id="d">세균은 벽과 부엌이 있는 작은 가게이고 바이러스는 남의 부엌을 빌리는 설계도여서 항생제가 때릴 곳이 없다</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">세균과 바이러스</text>
+<rect x="50" y="80" width="370" height="330" rx="16" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<text x="235" y="116" font-size="20" fill="#2f8f83" text-anchor="middle" font-weight="700">세균: 혼자 사는 작은 가게</text>
+<rect x="95" y="140" width="280" height="150" rx="60" fill="#e6f5f2" stroke="#2f8f83" stroke-width="9"/>
+<path d="M150 215C175 180 195 250 220 215S265 180 285 215" fill="none" stroke="#6b55b0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="140" cy="180" r="8" fill="#d9731a"/>
+<circle cx="180" cy="262" r="8" fill="#d9731a"/>
+<circle cx="245" cy="258" r="8" fill="#d9731a"/>
+<circle cx="315" cy="190" r="8" fill="#d9731a"/>
+<circle cx="325" cy="240" r="8" fill="#d9731a"/>
+<circle cx="255" cy="170" r="8" fill="#d9731a"/>
+<text x="235" y="326" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">벽, 부엌, 설계도가 다 있다</text>
+<text x="235" y="352" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">스스로 둘로 나뉜다</text>
+<rect x="105" y="366" width="260" height="34" rx="10" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="235" y="389" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">항생제가 때릴 곳이 있다</text>
+<rect x="480" y="80" width="370" height="330" rx="16" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<text x="665" y="116" font-size="20" fill="#c0392b" text-anchor="middle" font-weight="700">바이러스: 설계도 한 장</text>
+<path d="M665 158L713 186V242L665 270L617 242V186Z" fill="none" stroke="#c0392b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M645 200C660 185 670 228 690 212" fill="none" stroke="#6b55b0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="665" y="310" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">벽도 부엌도 없다</text>
+<text x="665" y="336" font-size="16.5" fill="#22313f" text-anchor="middle" font-weight="400">우리 세포의 부엌을 빌린다</text>
+<rect x="535" y="366" width="260" height="34" rx="10" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="665" y="389" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">항생제가 때릴 곳이 없다</text>
+<rect x="50" y="436" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="468" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">감기는 바이러스 때문이다. 항생제는 세균의 약이다</text>
+</svg>
