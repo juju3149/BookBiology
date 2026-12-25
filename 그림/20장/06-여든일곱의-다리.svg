@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">여든일곱의 다리</title><desc id="d">평균 87세 요양원 노인의 열 주. 시작할 때 다리 힘을 100으로 놓으면 운동을 안 한 쪽은 103, 근력 운동을 한 쪽은 213</desc>
+<rect width="900" height="440" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">여든일곱의 다리</text>
+<text x="60" y="104" font-size="17" fill="#51606e" text-anchor="start" font-weight="400">다리 힘(시작할 때 = 100), 평균 87세, 열 주 뒤</text>
+<text x="240" y="160" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">시작할 때</text>
+<rect x="260" y="126" width="240.0" height="52" rx="7" fill="#51606e" stroke="none" stroke-width="2"/>
+<text x="514.0" y="162" font-size="24" fill="#22313f" text-anchor="start" font-weight="700">100</text>
+<text x="240" y="232" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">운동을 안 한 쪽</text>
+<rect x="260" y="198" width="247.2" height="52" rx="7" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="521.2" y="234" font-size="24" fill="#1f6fb2" text-anchor="start" font-weight="700">103</text>
+<text x="240" y="304" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">근력 운동을 한 쪽</text>
+<rect x="260" y="270" width="511.2" height="52" rx="7" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="785.2" y="306" font-size="24" fill="#2f8f83" text-anchor="start" font-weight="700">213</text>
+<rect x="50" y="362" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="394" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">여든일곱의 근육도 배운다</text>
+</svg>

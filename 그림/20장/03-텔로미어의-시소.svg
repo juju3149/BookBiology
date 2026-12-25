@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">텔로미어의 시소</title><desc id="d">텔로미어를 길게 타고난 사람의 병: 심장병 0.78배, 폐 선암 3.19배, 신경아교종 5.27배</desc>
+<rect width="900" height="450" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">텔로미어의 시소</text>
+<text x="60" y="104" font-size="17" fill="#51606e" text-anchor="start" font-weight="400">텔로미어를 길게 타고난 사람의 병(보통 = 1배)</text>
+<text x="230" y="162" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">심장병</text>
+<rect x="250" y="128" width="74.88" height="52" rx="7" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="360" y="163" font-size="22" fill="#2f8f83" text-anchor="start" font-weight="700">0.78배</text>
+<text x="230" y="236" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">폐의 선암</text>
+<rect x="250" y="202" width="306.24" height="52" rx="7" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="570.24" y="237" font-size="22" fill="#c0392b" text-anchor="start" font-weight="700">3.19배</text>
+<text x="230" y="310" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">뇌의 신경아교종</text>
+<rect x="250" y="276" width="505.91999999999996" height="52" rx="7" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="769.92" y="311" font-size="22" fill="#c0392b" text-anchor="start" font-weight="700">5.27배</text>
+<path d="M346 114V346" stroke="#22313f" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+<text x="346" y="364" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">보통</text>
+<rect x="50" y="384" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="416" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">심장은 편해지고 암은 늘었다. 길수록 좋은 것이 아니다</text>
+</svg>
