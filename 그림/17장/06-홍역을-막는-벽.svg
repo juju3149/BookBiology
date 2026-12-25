@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">홍역을 막는 벽</title><desc id="d">스무 명 가운데 열아홉이 면역이면 환자의 불꽃이 못 맞는 한 사람에게 가지 못한다. 열 명만 면역이면 번진다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">홍역을 막는 벽</text>
+<rect x="40" y="84" width="390" height="320" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="235" y="116" font-size="18" fill="#c0392b" text-anchor="middle" font-weight="700">스무 명 가운데 열만 맞았다</text>
+<circle cx="150" cy="146" r="11.9" fill="#c0392b"/>
+<path d="M134.7 188.5V173.2Q134.7 161.3 150 161.3Q165.3 161.3 165.3 173.2V188.5Z" fill="#c0392b"/>
+<circle cx="210" cy="146" r="11.9" fill="#2f8f83"/>
+<path d="M194.7 188.5V173.2Q194.7 161.3 210 161.3Q225.3 161.3 225.3 173.2V188.5Z" fill="#2f8f83"/>
+<circle cx="270" cy="146" r="11.9" fill="#2f8f83"/>
+<path d="M254.7 188.5V173.2Q254.7 161.3 270 161.3Q285.3 161.3 285.3 173.2V188.5Z" fill="#2f8f83"/>
+<circle cx="330" cy="146" r="11.9" fill="#c0392b"/>
+<path d="M314.7 188.5V173.2Q314.7 161.3 330 161.3Q345.3 161.3 345.3 173.2V188.5Z" fill="#c0392b"/>
+<circle cx="390" cy="146" r="11.9" fill="#2f8f83"/>
+<path d="M374.7 188.5V173.2Q374.7 161.3 390 161.3Q405.3 161.3 405.3 173.2V188.5Z" fill="#2f8f83"/>
+<circle cx="150" cy="208" r="11.9" fill="#c0392b"/>
+<path d="M134.7 250.5V235.2Q134.7 223.3 150 223.3Q165.3 223.3 165.3 235.2V250.5Z" fill="#c0392b"/>
+<circle cx="210" cy="208" r="11.9" fill="#2f8f83"/>
+<path d="M194.7 250.5V235.2Q194.7 223.3 210 223.3Q225.3 223.3 225.3 235.2V250.5Z" fill="#2f8f83"/>
+<circle cx="270" cy="208" r="11.9" fill="#c0392b"/>
+<path d="M254.7 250.5V235.2Q254.7 223.3 270 223.3Q285.3 223.3 285.3 235.2V250.5Z" fill="#c0392b"/>
+<circle cx="330" cy="208" r="11.9" fill="#2f8f83"/>
+<path d="M314.7 250.5V235.2Q314.7 223.3 330 223.3Q345.3 223.3 345.3 235.2V250.5Z" fill="#2f8f83"/>
+<circle cx="390" cy="208" r="11.9" fill="#c0392b"/>
+<path d="M374.7 250.5V235.2Q374.7 223.3 390 223.3Q405.3 223.3 405.3 235.2V250.5Z" fill="#c0392b"/>
+<circle cx="150" cy="270" r="11.9" fill="#c0392b"/>
+<path d="M134.7 312.5V297.2Q134.7 285.3 150 285.3Q165.3 285.3 165.3 297.2V312.5Z" fill="#c0392b"/>
+<circle cx="210" cy="270" r="11.9" fill="#2f8f83"/>
+<path d="M194.7 312.5V297.2Q194.7 285.3 210 285.3Q225.3 285.3 225.3 297.2V312.5Z" fill="#2f8f83"/>
+<circle cx="270" cy="270" r="11.9" fill="#c0392b"/>
+<path d="M254.7 312.5V297.2Q254.7 285.3 270 285.3Q285.3 285.3 285.3 297.2V312.5Z" fill="#c0392b"/>
+<circle cx="330" cy="270" r="11.9" fill="#2f8f83"/>
+<path d="M314.7 312.5V297.2Q314.7 285.3 330 285.3Q345.3 285.3 345.3 297.2V312.5Z" fill="#2f8f83"/>
+<circle cx="390" cy="270" r="11.9" fill="#c0392b"/>
+<path d="M374.7 312.5V297.2Q374.7 285.3 390 285.3Q405.3 285.3 405.3 297.2V312.5Z" fill="#c0392b"/>
+<circle cx="150" cy="332" r="11.9" fill="#2f8f83"/>
+<path d="M134.7 374.5V359.2Q134.7 347.3 150 347.3Q165.3 347.3 165.3 359.2V374.5Z" fill="#2f8f83"/>
+<circle cx="210" cy="332" r="11.9" fill="#2f8f83"/>
+<path d="M194.7 374.5V359.2Q194.7 347.3 210 347.3Q225.3 347.3 225.3 359.2V374.5Z" fill="#2f8f83"/>
+<circle cx="270" cy="332" r="11.9" fill="#c0392b"/>
+<path d="M254.7 374.5V359.2Q254.7 347.3 270 347.3Q285.3 347.3 285.3 359.2V374.5Z" fill="#c0392b"/>
+<circle cx="330" cy="332" r="11.9" fill="#2f8f83"/>
+<path d="M314.7 374.5V359.2Q314.7 347.3 330 347.3Q345.3 347.3 345.3 359.2V374.5Z" fill="#2f8f83"/>
+<circle cx="390" cy="332" r="11.9" fill="#c0392b"/>
+<path d="M374.7 374.5V359.2Q374.7 347.3 390 347.3Q405.3 347.3 405.3 359.2V374.5Z" fill="#c0392b"/>
+<circle cx="84" cy="236" r="14.0" fill="#c0392b"/>
+<path d="M66.0 286.0V268.0Q66.0 254.0 84 254.0Q102.0 254.0 102.0 268.0V286.0Z" fill="#c0392b"/>
+<path d="M108 254H122" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="84" y="308" font-size="15.5" fill="#c0392b" text-anchor="middle" font-weight="700">환자</text>
+<rect x="470" y="84" width="390" height="320" rx="14" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="665" y="116" font-size="18" fill="#2f8f83" text-anchor="middle" font-weight="700">스무 명 가운데 열아홉이 맞았다</text>
+<circle cx="580" cy="146" r="11.9" fill="#2f8f83"/>
+<path d="M564.7 188.5V173.2Q564.7 161.3 580 161.3Q595.3 161.3 595.3 173.2V188.5Z" fill="#2f8f83"/>
+<circle cx="640" cy="146" r="11.9" fill="#2f8f83"/>
+<path d="M624.7 188.5V173.2Q624.7 161.3 640 161.3Q655.3 161.3 655.3 173.2V188.5Z" fill="#2f8f83"/>
+<circle cx="700" cy="146" r="11.9" fill="#2f8f83"/>
+<path d="M684.7 188.5V173.2Q684.7 161.3 700 161.3Q715.3 161.3 715.3 173.2V188.5Z" fill="#2f8f83"/>
+<circle cx="760" cy="146" r="11.9" fill="#2f8f83"/>
+<path d="M744.7 188.5V173.2Q744.7 161.3 760 161.3Q775.3 161.3 775.3 173.2V188.5Z" fill="#2f8f83"/>
+<circle cx="820" cy="146" r="11.9" fill="#2f8f83"/>
+<path d="M804.7 188.5V173.2Q804.7 161.3 820 161.3Q835.3 161.3 835.3 173.2V188.5Z" fill="#2f8f83"/>
+<circle cx="580" cy="208" r="11.9" fill="#2f8f83"/>
+<path d="M564.7 250.5V235.2Q564.7 223.3 580 223.3Q595.3 223.3 595.3 235.2V250.5Z" fill="#2f8f83"/>
+<circle cx="640" cy="208" r="11.9" fill="#2f8f83"/>
+<path d="M624.7 250.5V235.2Q624.7 223.3 640 223.3Q655.3 223.3 655.3 235.2V250.5Z" fill="#2f8f83"/>
+<circle cx="700" cy="208" r="11.9" fill="#2f8f83"/>
+<path d="M684.7 250.5V235.2Q684.7 223.3 700 223.3Q715.3 223.3 715.3 235.2V250.5Z" fill="#2f8f83"/>
+<circle cx="760" cy="208" r="11.9" fill="#2f8f83"/>
+<path d="M744.7 250.5V235.2Q744.7 223.3 760 223.3Q775.3 223.3 775.3 235.2V250.5Z" fill="#2f8f83"/>
+<circle cx="820" cy="208" r="11.9" fill="#2f8f83"/>
+<path d="M804.7 250.5V235.2Q804.7 223.3 820 223.3Q835.3 223.3 835.3 235.2V250.5Z" fill="#2f8f83"/>
+<circle cx="580" cy="270" r="11.9" fill="#2f8f83"/>
+<path d="M564.7 312.5V297.2Q564.7 285.3 580 285.3Q595.3 285.3 595.3 297.2V312.5Z" fill="#2f8f83"/>
+<circle cx="640" cy="270" r="11.9" fill="#2f8f83"/>
+<path d="M624.7 312.5V297.2Q624.7 285.3 640 285.3Q655.3 285.3 655.3 297.2V312.5Z" fill="#2f8f83"/>
+<circle cx="700" cy="270" r="11.9" fill="#2f8f83"/>
+<path d="M684.7 312.5V297.2Q684.7 285.3 700 285.3Q715.3 285.3 715.3 297.2V312.5Z" fill="#2f8f83"/>
+<circle cx="760" cy="270" r="11.9" fill="#2f8f83"/>
+<path d="M744.7 312.5V297.2Q744.7 285.3 760 285.3Q775.3 285.3 775.3 297.2V312.5Z" fill="#2f8f83"/>
+<circle cx="820" cy="270" r="11.9" fill="#d9731a"/>
+<path d="M804.7 312.5V297.2Q804.7 285.3 820 285.3Q835.3 285.3 835.3 297.2V312.5Z" fill="#d9731a"/>
+<circle cx="580" cy="332" r="11.9" fill="#2f8f83"/>
+<path d="M564.7 374.5V359.2Q564.7 347.3 580 347.3Q595.3 347.3 595.3 359.2V374.5Z" fill="#2f8f83"/>
+<circle cx="640" cy="332" r="11.9" fill="#2f8f83"/>
+<path d="M624.7 374.5V359.2Q624.7 347.3 640 347.3Q655.3 347.3 655.3 359.2V374.5Z" fill="#2f8f83"/>
+<circle cx="700" cy="332" r="11.9" fill="#2f8f83"/>
+<path d="M684.7 374.5V359.2Q684.7 347.3 700 347.3Q715.3 347.3 715.3 359.2V374.5Z" fill="#2f8f83"/>
+<circle cx="760" cy="332" r="11.9" fill="#2f8f83"/>
+<path d="M744.7 374.5V359.2Q744.7 347.3 760 347.3Q775.3 347.3 775.3 359.2V374.5Z" fill="#2f8f83"/>
+<circle cx="820" cy="332" r="11.9" fill="#2f8f83"/>
+<path d="M804.7 374.5V359.2Q804.7 347.3 820 347.3Q835.3 347.3 835.3 359.2V374.5Z" fill="#2f8f83"/>
+<circle cx="514" cy="236" r="14.0" fill="#c0392b"/>
+<path d="M496.0 286.0V268.0Q496.0 254.0 514 254.0Q532.0 254.0 532.0 268.0V286.0Z" fill="#c0392b"/>
+<path d="M538 254H552" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="514" y="308" font-size="15.5" fill="#c0392b" text-anchor="middle" font-weight="700">환자</text>
+<text x="235" y="390" font-size="15.5" fill="#c0392b" text-anchor="middle" font-weight="700">빨강: 옮은 사람</text>
+<text x="665" y="390" font-size="15.5" fill="#8a4a08" text-anchor="middle" font-weight="700">주황: 못 맞는 아기. 불꽃이 닿지 않는다</text>
+<rect x="50" y="424" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="456" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">내가 맞으면, 못 맞는 사람 앞의 벽이 된다</text>
+</svg>

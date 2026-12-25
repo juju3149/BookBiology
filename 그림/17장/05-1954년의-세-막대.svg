@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">1954년의 세 막대</title><desc id="d">10만 명에 소아마비: 소금물을 맞은 아이 81, 신청하지 않은 아이 54, 백신을 맞은 아이 41</desc>
+<rect width="900" height="440" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">1954년의 세 막대</text>
+<text x="60" y="100" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">아이 10만 명에 소아마비가 온 아이</text>
+<text x="262" y="145" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">소금물</text>
+<text x="262" y="168" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">신청하고 가짜를 맞음</text>
+<rect x="280" y="120" width="510.3" height="54" rx="6" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="804.3" y="156" font-size="22" fill="#c0392b" text-anchor="start" font-weight="700">81명</text>
+<text x="262" y="223" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">신청 안 함</text>
+<text x="262" y="246" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">아무것도 안 맞음</text>
+<rect x="280" y="198" width="340.2" height="54" rx="6" fill="#51606e" stroke="none" stroke-width="2"/>
+<text x="634.2" y="234" font-size="22" fill="#22313f" text-anchor="start" font-weight="700">54명</text>
+<text x="262" y="301" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">진짜 백신</text>
+<text x="262" y="324" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">신청하고 진짜를 맞음</text>
+<rect x="280" y="276" width="258.3" height="54" rx="6" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="552.3" y="312" font-size="22" fill="#2f8f83" text-anchor="start" font-weight="700">41명</text>
+<path d="M280 112V350" fill="none" stroke="#51606e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="372" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="404" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">가운데 막대와 견주었다면 백신의 힘을 절반도 못 보았다</text>
+</svg>

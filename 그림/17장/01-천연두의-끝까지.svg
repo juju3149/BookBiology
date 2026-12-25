@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">천연두의 끝까지</title><desc id="d">1721년 보스턴의 인두법, 1796년 제너의 우두, 1879년 지석영, 1977년 마지막 환자, 1980년 박멸 선언</desc>
+<rect width="900" height="440" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">천연두의 끝까지</text>
+<path d="M70 200H830" fill="none" stroke="#51606e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="852.0,200.0 834.0,207.5 834.0,192.5" fill="#51606e"/>
+<circle cx="100" cy="200" r="13" fill="#c0392b" stroke="#ffffff" stroke-width="4"/>
+<text x="100" y="172" font-size="23" fill="#c0392b" text-anchor="middle" font-weight="700">1721</text>
+<rect x="22" y="232" width="156" height="118" rx="12" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="100" y="264" font-size="19" fill="#c0392b" text-anchor="middle" font-weight="700">인두법</text>
+<text x="100" y="296" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">사람의 딱지</text>
+<text x="100" y="326" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">100명에 2명 숨짐</text>
+<circle cx="270" cy="200" r="13" fill="#d9731a" stroke="#ffffff" stroke-width="4"/>
+<text x="270" y="172" font-size="23" fill="#8a4a08" text-anchor="middle" font-weight="700">1796</text>
+<rect x="192" y="232" width="156" height="118" rx="12" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<text x="270" y="264" font-size="19" fill="#8a4a08" text-anchor="middle" font-weight="700">제너</text>
+<text x="270" y="296" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">소의 물집</text>
+<text x="270" y="326" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">한 아이에게서 시작</text>
+<circle cx="440" cy="200" r="13" fill="#6b55b0" stroke="#ffffff" stroke-width="4"/>
+<text x="440" y="172" font-size="23" fill="#6b55b0" text-anchor="middle" font-weight="700">1879</text>
+<rect x="362" y="232" width="156" height="118" rx="12" fill="#efeafa" stroke="#6b55b0" stroke-width="3"/>
+<text x="440" y="264" font-size="19" fill="#6b55b0" text-anchor="middle" font-weight="700">지석영</text>
+<text x="440" y="296" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">충주 처가 마을</text>
+<text x="440" y="326" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">마흔 명 남짓</text>
+<circle cx="610" cy="200" r="13" fill="#1f6fb2" stroke="#ffffff" stroke-width="4"/>
+<text x="610" y="172" font-size="23" fill="#1f6fb2" text-anchor="middle" font-weight="700">1977</text>
+<rect x="532" y="232" width="156" height="118" rx="12" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="610" y="264" font-size="19" fill="#1f6fb2" text-anchor="middle" font-weight="700">마지막 환자</text>
+<text x="610" y="296" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">소말리아 청년</text>
+<text x="610" y="326" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">자연에서 걸린 끝</text>
+<circle cx="780" cy="200" r="13" fill="#2f8f83" stroke="#ffffff" stroke-width="4"/>
+<text x="780" y="172" font-size="23" fill="#2f8f83" text-anchor="middle" font-weight="700">1980</text>
+<rect x="702" y="232" width="156" height="118" rx="12" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="780" y="264" font-size="19" fill="#2f8f83" text-anchor="middle" font-weight="700">사라졌다</text>
+<text x="780" y="296" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">세계보건기구</text>
+<text x="780" y="326" font-size="15.5" fill="#22313f" text-anchor="middle" font-weight="400">사람이 없앤 첫 병</text>
+<text x="450" y="112" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">걸린 사람 셋 가운데 하나를 죽이던 병</text>
+<rect x="50" y="374" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="406" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">일부러 앓기에서, 앓지 않고 기억하기로</text>
+</svg>
