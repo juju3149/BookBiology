@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">두 벌의 제비뽑기</title><desc id="d">보인자 부모의 아이는 넷에 하나 두 벌 멀쩡, 넷에 둘 한 벌만 바뀜, 넷에 하나 두 벌 바뀜</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">두 벌의 제비뽑기</text>
+<text x="300" y="104" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">어머니</text>
+<rect x="264" y="116" width="32" height="54" rx="6" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<path d="M271 131H289" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M271 143H289" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M271 155H289" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="304" y="116" width="32" height="54" rx="6" fill="#c0392b" stroke="#c0392b" stroke-width="3"/>
+<path d="M311 131H329" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311 143H329" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M311 155H329" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="104" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">아버지</text>
+<rect x="564" y="116" width="32" height="54" rx="6" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<path d="M571 131H589" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M571 143H589" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M571 155H589" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="604" y="116" width="32" height="54" rx="6" fill="#c0392b" stroke="#c0392b" stroke-width="3"/>
+<path d="M611 131H629" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M611 143H629" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M611 155H629" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="142" font-size="15.5" fill="#51606e" text-anchor="middle" font-weight="400">둘 다 멀쩡한</text>
+<text x="450" y="163" font-size="17" fill="#d9731a" text-anchor="middle" font-weight="700">보인자</text>
+<path d="M300 184L300 200H600V184" fill="none" stroke="#51606e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450 200V222" fill="none" stroke="#51606e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450.0,239.0 443.2,222.8 456.8,222.8" fill="#51606e"/>
+<rect x="36" y="240" width="200" height="216" rx="14" fill="#f8fafb" stroke="#51606e" stroke-width="3"/>
+<rect x="100" y="256" width="32" height="54" rx="6" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<path d="M107 271H125" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M107 283H125" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M107 295H125" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="140" y="256" width="32" height="54" rx="6" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<path d="M147 271H165" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147 283H165" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147 295H165" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="136" y="346" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">두 벌 멀쩡</text>
+<text x="136" y="382" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">적혈구는 동그랗다</text>
+<text x="136" y="408" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">말라리아에 약하다</text>
+<text x="136" y="438" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">넷에 하나</text>
+<rect x="245" y="240" width="200" height="216" rx="14" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<rect x="309" y="256" width="32" height="54" rx="6" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<path d="M316 271H334" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M316 283H334" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M316 295H334" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="349" y="256" width="32" height="54" rx="6" fill="#c0392b" stroke="#c0392b" stroke-width="3"/>
+<path d="M356 271H374" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M356 283H374" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M356 295H374" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="345" y="346" font-size="20" fill="#2f8f83" text-anchor="middle" font-weight="700">한 벌만</text>
+<text x="345" y="382" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">대개 증상이 없다</text>
+<text x="345" y="408" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">말라리아에 강하다</text>
+<text x="345" y="438" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">넷에 하나</text>
+<rect x="454" y="240" width="200" height="216" rx="14" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<rect x="518" y="256" width="32" height="54" rx="6" fill="#c0392b" stroke="#c0392b" stroke-width="3"/>
+<path d="M525 271H543" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M525 283H543" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M525 295H543" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="558" y="256" width="32" height="54" rx="6" fill="#ffffff" stroke="#2f8f83" stroke-width="3"/>
+<path d="M565 271H583" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 283H583" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 295H583" fill="none" stroke="#2f8f83" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="554" y="346" font-size="20" fill="#2f8f83" text-anchor="middle" font-weight="700">한 벌만</text>
+<text x="554" y="382" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">대개 증상이 없다</text>
+<text x="554" y="408" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">말라리아에 강하다</text>
+<text x="554" y="438" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">넷에 하나</text>
+<rect x="663" y="240" width="200" height="216" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<rect x="727" y="256" width="32" height="54" rx="6" fill="#c0392b" stroke="#c0392b" stroke-width="3"/>
+<path d="M734 271H752" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M734 283H752" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M734 295H752" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="767" y="256" width="32" height="54" rx="6" fill="#c0392b" stroke="#c0392b" stroke-width="3"/>
+<path d="M774 271H792" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M774 283H792" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M774 295H792" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="763" y="346" font-size="20" fill="#c0392b" text-anchor="middle" font-weight="700">두 벌 바뀜</text>
+<text x="763" y="382" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">적혈구가 휜다</text>
+<text x="763" y="408" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">낫모양 적혈구병</text>
+<text x="763" y="438" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">넷에 하나</text>
+<rect x="50" y="480" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="512" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">낳을 때마다 새로 뽑는다. 앞의 아이가 뒤의 아이를 바꾸지 않는다</text>
+</svg>

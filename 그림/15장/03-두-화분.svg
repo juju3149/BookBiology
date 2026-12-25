@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">두 화분</title><desc id="d">같은 씨앗 봉투를 기름진 흙과 메마른 흙에 심으면 화분 안의 차이는 씨앗이, 화분 사이의 차이는 흙이 만든다(개념도)</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">두 화분</text>
+<path d="M120 320V170" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 252Q100 238 96 250Q108 258 120 252Z" fill="#2f8f83"/>
+<path d="M120 244Q140 230 144 242Q132 250 120 244Z" fill="#2f8f83"/>
+<path d="M120 208Q100 194 96 206Q108 214 120 208Z" fill="#2f8f83"/>
+<path d="M120 200Q140 186 144 198Q132 206 120 200Z" fill="#2f8f83"/>
+<circle cx="120" cy="170" r="9" fill="#e4c878" stroke="#d9731a" stroke-width="2"/>
+<path d="M194 320V130" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M194 234Q174 220 170 232Q182 240 194 234Z" fill="#2f8f83"/>
+<path d="M194 226Q214 212 218 224Q206 232 194 226Z" fill="#2f8f83"/>
+<path d="M194 178Q174 164 170 176Q182 184 194 178Z" fill="#2f8f83"/>
+<path d="M194 170Q214 156 218 168Q206 176 194 170Z" fill="#2f8f83"/>
+<circle cx="194" cy="130" r="9" fill="#e4c878" stroke="#d9731a" stroke-width="2"/>
+<path d="M268 320V195" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M268 264Q248 250 244 262Q256 270 268 264Z" fill="#2f8f83"/>
+<path d="M268 256Q288 242 292 254Q280 262 268 256Z" fill="#2f8f83"/>
+<path d="M268 226Q248 212 244 224Q256 232 268 226Z" fill="#2f8f83"/>
+<path d="M268 218Q288 204 292 216Q280 224 268 218Z" fill="#2f8f83"/>
+<circle cx="268" cy="195" r="9" fill="#e4c878" stroke="#d9731a" stroke-width="2"/>
+<path d="M342 320V148" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M342 243Q322 229 318 241Q330 249 342 243Z" fill="#2f8f83"/>
+<path d="M342 235Q362 221 366 233Q354 241 342 235Z" fill="#2f8f83"/>
+<path d="M342 191Q322 177 318 189Q330 197 342 191Z" fill="#2f8f83"/>
+<path d="M342 183Q362 169 366 181Q354 189 342 183Z" fill="#2f8f83"/>
+<circle cx="342" cy="148" r="9" fill="#e4c878" stroke="#d9731a" stroke-width="2"/>
+<path d="M60 320H402L376 400H86Z" fill="#6b4a2f" stroke="#22313f" stroke-width="3"/>
+<text x="231" y="368" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">기름진 흙</text>
+<path d="M560 320V235" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560 282Q540 268 536 280Q548 288 560 282Z" fill="#2f8f83"/>
+<path d="M560 274Q580 260 584 272Q572 280 560 274Z" fill="#2f8f83"/>
+<path d="M560 256Q540 242 536 254Q548 262 560 256Z" fill="#2f8f83"/>
+<path d="M560 248Q580 234 584 246Q572 254 560 248Z" fill="#2f8f83"/>
+<circle cx="560" cy="235" r="9" fill="#e4c878" stroke="#d9731a" stroke-width="2"/>
+<path d="M634 320V195" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M634 264Q614 250 610 262Q622 270 634 264Z" fill="#2f8f83"/>
+<path d="M634 256Q654 242 658 254Q646 262 634 256Z" fill="#2f8f83"/>
+<path d="M634 226Q614 212 610 224Q622 232 634 226Z" fill="#2f8f83"/>
+<path d="M634 218Q654 204 658 216Q646 224 634 218Z" fill="#2f8f83"/>
+<circle cx="634" cy="195" r="9" fill="#e4c878" stroke="#d9731a" stroke-width="2"/>
+<path d="M708 320V255" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M708 291Q688 277 684 289Q696 297 708 291Z" fill="#2f8f83"/>
+<path d="M708 283Q728 269 732 281Q720 289 708 283Z" fill="#2f8f83"/>
+<path d="M708 271Q688 257 684 269Q696 277 708 271Z" fill="#2f8f83"/>
+<path d="M708 263Q728 249 732 261Q720 269 708 263Z" fill="#2f8f83"/>
+<circle cx="708" cy="255" r="9" fill="#e4c878" stroke="#d9731a" stroke-width="2"/>
+<path d="M782 320V215" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M782 273Q762 259 758 271Q770 279 782 273Z" fill="#2f8f83"/>
+<path d="M782 265Q802 251 806 263Q794 271 782 265Z" fill="#2f8f83"/>
+<path d="M782 241Q762 227 758 239Q770 247 782 241Z" fill="#2f8f83"/>
+<path d="M782 233Q802 219 806 231Q794 239 782 233Z" fill="#2f8f83"/>
+<circle cx="782" cy="215" r="9" fill="#e4c878" stroke="#d9731a" stroke-width="2"/>
+<path d="M500 320H842L816 400H526Z" fill="#c9ab84" stroke="#22313f" stroke-width="3"/>
+<text x="671" y="368" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">메마른 흙</text>
+<text x="231" y="92" font-size="18" fill="#2f8f83" text-anchor="middle" font-weight="700">화분 안의 차이: 씨앗</text>
+<text x="671" y="92" font-size="18" fill="#2f8f83" text-anchor="middle" font-weight="700">화분 안의 차이: 씨앗</text>
+<text x="671" y="150" font-size="18" fill="#d9731a" text-anchor="middle" font-weight="700">두 화분 사이의 차이: 흙</text>
+<rect x="50" y="424" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="456" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">같은 화분에서 유전율이 100%여도 흙을 바꾸면 모두 큰다</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">쌍둥이의 암</title><desc id="d">100세까지 암에 걸릴 가능성: 모든 쌍둥이 32, 이란성 형제가 암일 때 37, 일란성 형제가 암일 때 46퍼센트</desc>
+<rect width="900" height="440" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">쌍둥이의 암</text>
+<text x="60" y="100" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">100세까지 암에 걸릴 가능성(북유럽 쌍둥이 203,691명)</text>
+<text x="262" y="146" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">모든 쌍둥이</text>
+<text x="262" y="169" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">평균</text>
+<rect x="280" y="122" width="520" height="50" rx="6" fill="#eef2f5" stroke="none" stroke-width="2"/>
+<rect x="280" y="122" width="166.4" height="50" rx="6" fill="#51606e" stroke="none" stroke-width="2"/>
+<text x="458.4" y="155" font-size="21" fill="#22313f" text-anchor="start" font-weight="700">32%</text>
+<text x="262" y="222" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">이란성 형제가 암</text>
+<text x="262" y="245" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">유전자 절반쯤 같음</text>
+<rect x="280" y="198" width="520" height="50" rx="6" fill="#eef2f5" stroke="none" stroke-width="2"/>
+<rect x="280" y="198" width="192.4" height="50" rx="6" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="484.4" y="231" font-size="21" fill="#1f6fb2" text-anchor="start" font-weight="700">37%</text>
+<text x="262" y="298" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">일란성 형제가 암</text>
+<text x="262" y="321" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">유전자 거의 다 같음</text>
+<rect x="280" y="274" width="520" height="50" rx="6" fill="#eef2f5" stroke="none" stroke-width="2"/>
+<rect x="280" y="274" width="239.20000000000002" height="50" rx="6" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="531.2" y="307" font-size="21" fill="#6b55b0" text-anchor="start" font-weight="700">46%</text>
+<text x="800" y="356" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">100%</text>
+<text x="280" y="358" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">0%</text>
+<rect x="50" y="374" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="406" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">똑같은 유전자인데 100이 아니라 46. 각본이 아니라 기운 주사위다</text>
+</svg>
