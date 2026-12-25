@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">약은 온몸을 돈다</title><desc id="d">삼킨 약은 피를 타고 온몸에 퍼지고 맞는 자물쇠가 있는 곳에서만 일한다(개념도)</desc>
+<rect width="900" height="540" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">약은 온몸을 돈다</text>
+<circle cx="230" cy="128" r="42" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="4"/>
+<rect x="172" y="176" width="116" height="164" rx="30" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="4"/>
+<rect x="120" y="184" width="40" height="140" rx="20" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="4"/>
+<rect x="300" y="184" width="40" height="140" rx="20" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="4"/>
+<rect x="178" y="346" width="46" height="92" rx="20" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="4"/>
+<rect x="236" y="346" width="46" height="92" rx="20" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="4"/>
+<circle cx="212" cy="112" r="7" fill="#d9731a"/>
+<circle cx="248" cy="112" r="7" fill="#d9731a"/>
+<circle cx="230" cy="146" r="7" fill="#d9731a"/>
+<circle cx="198" cy="206" r="7" fill="#d9731a"/>
+<circle cx="262" cy="206" r="7" fill="#d9731a"/>
+<circle cx="230" cy="232" r="7" fill="#d9731a"/>
+<circle cx="198" cy="262" r="7" fill="#d9731a"/>
+<circle cx="262" cy="268" r="7" fill="#d9731a"/>
+<circle cx="230" cy="300" r="7" fill="#d9731a"/>
+<circle cx="140" cy="212" r="7" fill="#d9731a"/>
+<circle cx="140" cy="258" r="7" fill="#d9731a"/>
+<circle cx="140" cy="300" r="7" fill="#d9731a"/>
+<circle cx="320" cy="212" r="7" fill="#d9731a"/>
+<circle cx="320" cy="258" r="7" fill="#d9731a"/>
+<circle cx="320" cy="300" r="7" fill="#d9731a"/>
+<circle cx="200" cy="372" r="7" fill="#d9731a"/>
+<circle cx="200" cy="412" r="7" fill="#d9731a"/>
+<circle cx="260" cy="372" r="7" fill="#d9731a"/>
+<circle cx="260" cy="412" r="7" fill="#d9731a"/>
+<circle cx="198" cy="322" r="7" fill="#d9731a"/>
+<circle cx="262" cy="322" r="7" fill="#d9731a"/>
+<circle cx="230" cy="192" r="7" fill="#d9731a"/>
+<text x="230" y="462" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">주황 점이 약이다</text>
+<rect x="410" y="92" width="440" height="106" rx="14" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<path d="M448 138V124A14 14 0 0 1 476 124V130" fill="none" stroke="#2f8f83" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="440" y="138" width="44" height="34" rx="6" fill="#2f8f83" stroke="#2f8f83" stroke-width="2"/>
+<circle cx="462" cy="152" r="6" fill="#ffffff"/>
+<text x="510" y="128" font-size="20" fill="#2f8f83" text-anchor="start" font-weight="700">아픈 곳</text>
+<text x="510" y="156" font-size="17" fill="#22313f" text-anchor="start" font-weight="400">자물쇠가 맞는다</text>
+<text x="510" y="182" font-size="17" fill="#2f8f83" text-anchor="start" font-weight="700">약이 일한다</text>
+<rect x="410" y="214" width="440" height="106" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<path d="M448 260V246A14 14 0 0 1 476 246V252" fill="none" stroke="#c0392b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="440" y="260" width="44" height="34" rx="6" fill="#c0392b" stroke="#c0392b" stroke-width="2"/>
+<circle cx="462" cy="274" r="6" fill="#ffffff"/>
+<text x="510" y="250" font-size="20" fill="#c0392b" text-anchor="start" font-weight="700">다른 동네</text>
+<text x="510" y="278" font-size="17" fill="#22313f" text-anchor="start" font-weight="400">같은 자물쇠가 있다</text>
+<text x="510" y="304" font-size="17" fill="#c0392b" text-anchor="start" font-weight="700">부작용이 된다</text>
+<rect x="410" y="336" width="440" height="106" rx="14" fill="#f8fafb" stroke="#51606e" stroke-width="3"/>
+<path d="M448 382V368A14 14 0 0 1 476 368V382" fill="none" stroke="#51606e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="440" y="382" width="44" height="34" rx="6" fill="#51606e" stroke="#51606e" stroke-width="2"/>
+<circle cx="462" cy="396" r="6" fill="#ffffff"/>
+<text x="510" y="372" font-size="20" fill="#22313f" text-anchor="start" font-weight="700">나머지 온몸</text>
+<text x="510" y="400" font-size="17" fill="#22313f" text-anchor="start" font-weight="400">자물쇠가 없다</text>
+<text x="510" y="426" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">그냥 지나간다</text>
+<rect x="50" y="474" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="506" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">찾아가는 것이 아니라, 다 가서 맞는 곳에서만 일한다</text>
+</svg>

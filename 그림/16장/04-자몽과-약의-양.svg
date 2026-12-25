@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">자몽과 약의 양</title><desc id="d">물로 먹을 때를 1이라 하면 자몽 주스 한 잔이면 3배, 날마다 마시면 5배쯤</desc>
+<rect width="900" height="430" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">자몽과 약의 양</text>
+<text x="60" y="100" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">피 속에 들어온 펠로디핀의 양(물로 먹을 때를 1로)</text>
+<text x="230" y="155" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">물</text>
+<rect x="248" y="122" width="110" height="52" rx="6" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="372" y="156" font-size="22" fill="#1f6fb2" text-anchor="start" font-weight="700">1</text>
+<text x="230" y="231" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">자몽 주스 한 잔</text>
+<rect x="248" y="198" width="330" height="52" rx="6" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="592" y="232" font-size="22" fill="#d9731a" text-anchor="start" font-weight="700">3배</text>
+<text x="230" y="307" font-size="19" fill="#22313f" text-anchor="end" font-weight="700">날마다 자몽</text>
+<rect x="248" y="274" width="550" height="52" rx="6" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="812" y="308" font-size="22" fill="#c0392b" text-anchor="start" font-weight="700">5배</text>
+<path d="M248 112V340" fill="none" stroke="#51606e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="362" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="394" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">평균이다. 거의 그대로인 사람도 여덟 배인 사람도 있었다</text>
+</svg>

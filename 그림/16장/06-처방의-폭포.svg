@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">처방의 폭포</title><desc id="d">혈압약의 부작용으로 발목이 붓자 새 병으로 보고 이뇨제를 더하고 그 부작용에 또 약을 더한다</desc>
+<rect width="900" height="450" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">처방의 폭포</text>
+<rect x="36" y="86" width="194" height="82" rx="14" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="133" y="122" font-size="19" fill="#2f8f83" text-anchor="middle" font-weight="700">혈압약</text>
+<text x="133" y="150" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">새로 먹는다</text>
+<path d="M193 170V194H238" fill="none" stroke="#51606e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="254.0,194.0 239.6,200.0 239.6,188.0" fill="#51606e"/>
+<rect x="248" y="132" width="194" height="82" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="345" y="168" font-size="19" fill="#c0392b" text-anchor="middle" font-weight="700">발목이 붓는다</text>
+<text x="345" y="196" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">약의 부작용</text>
+<path d="M405 216V240H450" fill="none" stroke="#51606e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="466.0,240.0 451.6,246.0 451.6,234.0" fill="#51606e"/>
+<rect x="460" y="178" width="194" height="82" rx="14" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<text x="557" y="214" font-size="19" fill="#8a4a08" text-anchor="middle" font-weight="700">이뇨제</text>
+<text x="557" y="242" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">새 병으로 보았다</text>
+<path d="M617 262V286H662" fill="none" stroke="#51606e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="678.0,286.0 663.6,292.0 663.6,280.0" fill="#51606e"/>
+<rect x="672" y="224" width="194" height="82" rx="14" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="769" y="260" font-size="17.5" fill="#c0392b" text-anchor="middle" font-weight="700">어지럽다, 쥐가 난다</text>
+<text x="769" y="288" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">또 부작용</text>
+<text x="60" y="318" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">물어볼 말:</text>
+<text x="60" y="346" font-size="20" fill="#6b55b0" text-anchor="start" font-weight="700">"이거, 새 약 때문은 아닐까요?"</text>
+<rect x="50" y="384" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="416" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">약이 약을 부르기 전에 처음 칸으로 돌아가 묻는다</text>
+</svg>

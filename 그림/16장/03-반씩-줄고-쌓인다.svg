@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">반씩 줄고, 쌓여서 평평해진다</title><desc id="d">한 번 먹으면 100, 50, 25, 13, 6, 3으로 줄고, 반감기마다 먹으면 다섯 번쯤에 평평해진다(개념도)</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">반씩 줄고, 쌓여서 평평해진다</text>
+<text x="235" y="96" font-size="19" fill="#d9731a" text-anchor="middle" font-weight="700">한 번 먹고 말 때</text>
+<text x="665" y="96" font-size="19" fill="#2f8f83" text-anchor="middle" font-weight="700">반감기마다 먹을 때</text>
+<rect x="56" y="146.00000000000003" width="50" height="229.99999999999997" rx="4" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="81" y="138.00000000000003" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">100</text>
+<text x="81" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">0</text>
+<rect x="118" y="261.0" width="50" height="114.99999999999999" rx="4" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="143" y="253.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">50</text>
+<text x="143" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1</text>
+<rect x="180" y="318.5" width="50" height="57.49999999999999" rx="4" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="205" y="310.5" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">25</text>
+<text x="205" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">2</text>
+<rect x="242" y="346.1" width="50" height="29.9" rx="4" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="267" y="338.1" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">13</text>
+<text x="267" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">3</text>
+<rect x="304" y="362.2" width="50" height="13.799999999999999" rx="4" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="329" y="354.2" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">6</text>
+<text x="329" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">4</text>
+<rect x="366" y="369.1" width="50" height="6.8999999999999995" rx="4" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="391" y="361.1" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">3</text>
+<text x="391" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">5</text>
+<rect x="486" y="261.0" width="50" height="114.99999999999999" rx="4" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="511" y="287.0" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">50</text>
+<text x="511" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1</text>
+<rect x="548" y="203.5" width="50" height="172.5" rx="4" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="573" y="229.5" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">75</text>
+<text x="573" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">2</text>
+<rect x="610" y="173.60000000000002" width="50" height="202.39999999999998" rx="4" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="635" y="199.60000000000002" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">88</text>
+<text x="635" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">3</text>
+<rect x="672" y="159.8" width="50" height="216.2" rx="4" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="697" y="185.8" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">94</text>
+<text x="697" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">4</text>
+<rect x="734" y="152.9" width="50" height="223.1" rx="4" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="759" y="178.9" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">97</text>
+<text x="759" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">5</text>
+<rect x="796" y="150.60000000000002" width="50" height="225.39999999999998" rx="4" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="821" y="176.60000000000002" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">98</text>
+<text x="821" y="398" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">6</text>
+<path d="M50 376H432" fill="none" stroke="#51606e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480 376H862" fill="none" stroke="#51606e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480 146H862" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text x="862" y="136" font-size="15.5" fill="#c0392b" text-anchor="end" font-weight="700">평평한 곳</text>
+<text x="235" y="424" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">지나간 반감기의 수</text>
+<text x="665" y="424" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">지나간 반감기의 수</text>
+<rect x="50" y="438" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="470" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">다 나가는 데도, 평평해지는 데도 네다섯 번이 걸린다</text>
+</svg>
