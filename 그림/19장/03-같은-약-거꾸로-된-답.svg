@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">같은 약, 거꾸로 된 답</title><desc id="d">호르몬을 안 쓴 사람의 심장병을 100으로 놓으면 지켜본 연구에서는 56, 제비를 뽑은 시험에서는 129</desc>
+<rect width="900" height="440" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">같은 약, 거꾸로 된 답</text>
+<text x="60" y="104" font-size="17" fill="#51606e" text-anchor="start" font-weight="400">호르몬을 쓴 사람의 심장병(안 쓴 사람을 100으로)</text>
+<text x="270" y="164" font-size="20" fill="#22313f" text-anchor="end" font-weight="700">지켜본 연구</text>
+<text x="270" y="190" font-size="15.5" fill="#51606e" text-anchor="end" font-weight="400">스스로 골라 쓴 사람</text>
+<rect x="290" y="136" width="201.6" height="66" rx="8" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="505.6" y="178" font-size="26" fill="#2f8f83" text-anchor="start" font-weight="700">56</text>
+<text x="270" y="268" font-size="20" fill="#22313f" text-anchor="end" font-weight="700">제비를 뽑은 시험</text>
+<text x="270" y="294" font-size="15.5" fill="#51606e" text-anchor="end" font-weight="400">제비가 정해 준 사람</text>
+<rect x="290" y="240" width="464.40000000000003" height="66" rx="8" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="768.4000000000001" y="282" font-size="26" fill="#c0392b" text-anchor="start" font-weight="700">129</text>
+<path d="M650 116V338" stroke="#22313f" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+<text x="650" y="356" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">안 쓴 사람 = 100</text>
+<rect x="50" y="376" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="408" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">고른 사람이 다르면 약이 좋아 보인다</text>
+</svg>

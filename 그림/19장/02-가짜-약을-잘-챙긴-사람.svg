@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">가짜 약을 잘 챙겨 먹은 사람</title><desc id="d">다섯 해 안에 죽은 비율: 진짜 약을 잘 먹은 사람 15.0, 거른 사람 24.6, 가짜 약을 잘 먹은 사람 15.1, 거른 사람 28.2퍼센트</desc>
+<rect width="900" height="470" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">가짜 약을 잘 챙겨 먹은 사람</text>
+<text x="60" y="104" font-size="17" fill="#51606e" text-anchor="start" font-weight="400">다섯 해 안에 숨진 사람(100명 가운데)</text>
+<text x="150" y="155" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">진짜 약</text>
+<text x="268" y="155" font-size="17" fill="#2f8f83" text-anchor="end" font-weight="700">잘 챙겼다</text>
+<rect x="286" y="124" width="247.5" height="46" rx="8" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="547.5" y="156" font-size="21" fill="#2f8f83" text-anchor="start" font-weight="700">15.0명</text>
+<text x="150" y="217" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">진짜 약</text>
+<text x="268" y="217" font-size="17" fill="#c0392b" text-anchor="end" font-weight="700">자주 걸렀다</text>
+<rect x="286" y="186" width="405.90000000000003" height="46" rx="8" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="705.9000000000001" y="218" font-size="21" fill="#c0392b" text-anchor="start" font-weight="700">24.6명</text>
+<text x="150" y="297" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">가짜 약</text>
+<text x="268" y="297" font-size="17" fill="#2f8f83" text-anchor="end" font-weight="700">잘 챙겼다</text>
+<rect x="286" y="266" width="249.15" height="46" rx="8" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="549.15" y="298" font-size="21" fill="#2f8f83" text-anchor="start" font-weight="700">15.1명</text>
+<text x="150" y="359" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">가짜 약</text>
+<text x="268" y="359" font-size="17" fill="#c0392b" text-anchor="end" font-weight="700">자주 걸렀다</text>
+<rect x="286" y="328" width="465.3" height="46" rx="8" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="765.3" y="360" font-size="21" fill="#c0392b" text-anchor="start" font-weight="700">28.2명</text>
+<path d="M60 257H840" stroke="#9fb2c1" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+<rect x="50" y="402" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="434" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">알약이 아니라 사람이 달랐다</text>
+</svg>

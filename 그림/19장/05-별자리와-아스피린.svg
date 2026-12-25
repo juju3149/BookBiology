@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">별자리와 아스피린</title><desc id="d">전체에서는 아스피린 804명 대 안 준 쪽 1016명이 숨졌다. 천칭자리와 쌍둥이자리만 보면 150명 대 147명이다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">별자리와 아스피린</text>
+<rect x="40" y="84" width="390" height="320" rx="14" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="235" y="120" font-size="21" fill="#2f8f83" text-anchor="middle" font-weight="700">모두</text>
+<text x="235" y="146" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">17,000여 명</text>
+<rect x="110" y="229.32" width="110" height="136.68" rx="6" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="165" y="219.32" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">804명</text>
+<text x="165" y="390" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">아스피린</text>
+<rect x="250" y="193.28" width="110" height="172.72" rx="6" fill="#51606e" stroke="none" stroke-width="2"/>
+<text x="305" y="183.28" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">1,016명</text>
+<text x="305" y="390" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">안 줌</text>
+<rect x="470" y="84" width="390" height="320" rx="14" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<text x="665" y="120" font-size="21" fill="#8a4a08" text-anchor="middle" font-weight="700">천칭자리와 쌍둥이자리만</text>
+<text x="665" y="146" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">열둘로 쪼갠 가운데 둘</text>
+<rect x="540" y="216.0" width="110" height="150.0" rx="6" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="595" y="206.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">150명</text>
+<text x="595" y="390" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">아스피린</text>
+<rect x="680" y="219.0" width="110" height="147.0" rx="6" fill="#51606e" stroke="none" stroke-width="2"/>
+<text x="735" y="209.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">147명</text>
+<text x="735" y="390" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">안 줌</text>
+<rect x="50" y="426" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="458" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">많이 쪼개면 우연이 한 칸을 이긴다</text>
+</svg>
