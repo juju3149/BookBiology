@@ -55,7 +55,7 @@
 
 여기서 흔한 오해 하나. "넷에 하나"는 아이 넷을 낳으면 하나라는 뜻이 아닙니다. 낳을 때마다 **새로 던지는 주사위**입니다.
 
-앞쪽, 두 벌이 다 고장 나야 생기는 병 가운데 가장 이상한 이야기가 **낫모양 적혈구병**입니다. 적혈구 속 단백질의 설계도에서 글자 **딱 하나**가 바뀌었습니다. [[8]](https://pmc.ncbi.nlm.nih.gov/articles/PMC8171370) 두 벌이 다 그러면 동그란 적혈구가 낫처럼 휘어 가는 혈관을 막습니다. 심한 통증이 되풀이됩니다. [[9]](https://medlineplus.gov/genetics/condition/sickle-cell-disease) 의료가 부족한 아프리카에서는 많은 아이가 다섯 살을 넘기지 못합니다. [[8]](https://pmc.ncbi.nlm.nih.gov/articles/PMC8171370)
+두 벌이 다 고장 나야 생기는 병 가운데 가장 이상한 이야기가 **낫모양 적혈구병**입니다. 적혈구 속 단백질의 설계도에서 글자 **딱 하나**가 바뀌었습니다. [[8]](https://pmc.ncbi.nlm.nih.gov/articles/PMC8171370) 두 벌이 다 그러면 동그란 적혈구가 낫처럼 휘어 가는 혈관을 막습니다. 심한 통증이 되풀이됩니다. [[9]](https://medlineplus.gov/genetics/condition/sickle-cell-disease) 의료가 부족한 아프리카에서는 많은 아이가 다섯 살을 넘기지 못합니다. [[8]](https://pmc.ncbi.nlm.nih.gov/articles/PMC8171370)
 
 그런데 이런 무서운 글자가 왜 사라지지 않았을까요? 케냐의 아이들을 지켜본 연구가 답을 줍니다. 글자를 **한 벌만** 가진 아이들은 두 벌 다 멀쩡한 아이들보다 심한 **말라리아**가 **83% 적었습니다.** [[10]](https://pmc.ncbi.nlm.nih.gov/articles/PMC3545189)
 
