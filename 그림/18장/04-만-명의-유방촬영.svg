@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">만 명의 유방촬영</title><desc id="d">만 명이 찍으면 1442명이 더 보자는 말을 듣고 17명에게서 암이 찾아진다. 벨이 안 울린 사람 가운데 6명은 뒤에 암이 나온다</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">만 명의 유방촬영</text>
+<rect x="300" y="84" width="300" height="58" rx="12" fill="#f8fafb" stroke="#22313f" stroke-width="3"/>
+<text x="450" y="121" font-size="21" fill="#22313f" text-anchor="middle" font-weight="700">찍은 사람 10,000명</text>
+<path d="M400 142L250 186M500 142L650 186" fill="none" stroke="#51606e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="60" y="188" width="390" height="66" rx="12" fill="#fdf3ea" stroke="#d9731a" stroke-width="3"/>
+<text x="255" y="229" font-size="21" fill="#8a4a08" text-anchor="middle" font-weight="700">벨이 울렸다 1,442명</text>
+<rect x="480" y="188" width="360" height="66" rx="12" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="660" y="229" font-size="21" fill="#2f8f83" text-anchor="middle" font-weight="700">조용했다 8,558명</text>
+<path d="M150 254V300M350 254V300M570 254V300M750 254V300" fill="none" stroke="#51606e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="60" y="302" width="180" height="104" rx="12" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="150.0" y="338" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">암이 찾아졌다</text>
+<text x="150.0" y="380" font-size="26" fill="#c0392b" text-anchor="middle" font-weight="700">17명</text>
+<rect x="260" y="302" width="190" height="104" rx="12" fill="#f8fafb" stroke="#51606e" stroke-width="3"/>
+<text x="355.0" y="338" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">암이 아니었다</text>
+<text x="355.0" y="380" font-size="26" fill="#22313f" text-anchor="middle" font-weight="700">1,425명</text>
+<rect x="480" y="302" width="180" height="104" rx="12" fill="#fbeceb" stroke="#c0392b" stroke-width="3"/>
+<text x="570.0" y="338" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">뒤에 암이 나왔다</text>
+<text x="570.0" y="380" font-size="26" fill="#c0392b" text-anchor="middle" font-weight="700">6명</text>
+<rect x="680" y="302" width="160" height="104" rx="12" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="760.0" y="338" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">괜찮았다</text>
+<text x="760.0" y="380" font-size="26" fill="#2f8f83" text-anchor="middle" font-weight="700">8,552명</text>
+<rect x="50" y="440" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="472" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">벨이 울린 100명 가운데 암은 한 명 남짓이다</text>
+</svg>

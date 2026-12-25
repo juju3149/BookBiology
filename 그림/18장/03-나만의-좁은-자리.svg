@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">나만의 좁은 자리</title><desc id="d">모두의 참고범위는 넓고 두 사람의 평소 자리는 그 안에서 좁다(개념도)</desc>
+<rect width="900" height="430" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">나만의 좁은 자리</text>
+<rect x="120" y="104" width="660" height="64" rx="12" fill="#eaf3fb" stroke="#1f6fb2" stroke-width="3"/>
+<text x="450" y="144" font-size="21" fill="#1f6fb2" text-anchor="middle" font-weight="700">모두의 참고범위</text>
+<path d="M120 223H780" stroke="#9fb2c1" stroke-width="3" fill="none"/>
+<rect x="560" y="196" width="130" height="54" rx="10" fill="#e6f5f2" stroke="#2f8f83" stroke-width="3"/>
+<text x="625.0" y="230" font-size="16" fill="#2f8f83" text-anchor="middle" font-weight="700">문지현의 평소</text>
+<circle cx="330" cy="223" r="11" fill="#c0392b"/>
+<text x="330" y="199" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">오늘</text>
+<path d="M550 223H356" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="339.0,223.0 355.2,216.2 355.2,229.8" fill="#c0392b"/>
+<path d="M120 301H780" stroke="#9fb2c1" stroke-width="3" fill="none"/>
+<rect x="210" y="274" width="130" height="54" rx="10" fill="#efeafa" stroke="#6b55b0" stroke-width="3"/>
+<text x="275.0" y="308" font-size="16" fill="#6b55b0" text-anchor="middle" font-weight="700">오보영의 평소</text>
+<text x="120" y="350" font-size="15.5" fill="#51606e" text-anchor="start" font-weight="400">낮음</text>
+<text x="780" y="350" font-size="15.5" fill="#51606e" text-anchor="end" font-weight="400">높음</text>
+<rect x="50" y="362" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="394" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">칸 안이라도 내 자리에서 멀어졌으면 물어본다</text>
+</svg>

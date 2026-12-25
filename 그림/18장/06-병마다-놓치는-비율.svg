@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">병마다 놓치는 비율</title><desc id="d">그 병이 있는 사람 100명 가운데 진단이 빗나간 사람: 심근경색 1.5명, 큰 세 갈래 병의 평균 11명, 뇌졸중 17.5명, 척추 고름집 62명</desc>
+<rect width="900" height="440" rx="14" fill="#ffffff"/>
+<text x="450.0" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">병마다 놓치는 비율</text>
+<text x="60" y="104" font-size="17" fill="#51606e" text-anchor="start" font-weight="400">그 병이 있는 100명 가운데 진단이 빗나간 사람</text>
+<text x="222" y="152" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">심근경색</text>
+<rect x="240" y="122" width="12.0" height="44" rx="6" fill="#2f8f83" stroke="none" stroke-width="2"/>
+<text x="266.0" y="152" font-size="21" fill="#2f8f83" text-anchor="start" font-weight="700">1.5명</text>
+<text x="222" y="212" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">큰 병들의 평균</text>
+<rect x="240" y="182" width="88.8" height="44" rx="6" fill="#51606e" stroke="none" stroke-width="2"/>
+<text x="342.8" y="212" font-size="21" fill="#22313f" text-anchor="start" font-weight="700">11명</text>
+<text x="222" y="272" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">뇌졸중</text>
+<rect x="240" y="242" width="140.0" height="44" rx="6" fill="#d9731a" stroke="none" stroke-width="2"/>
+<text x="394.0" y="272" font-size="21" fill="#22313f" text-anchor="start" font-weight="700">17.5명</text>
+<text x="222" y="332" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">척추 고름집</text>
+<rect x="240" y="302" width="496.8" height="44" rx="6" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="750.8" y="332" font-size="21" fill="#c0392b" text-anchor="start" font-weight="700">62명</text>
+<path d="M240 114V354" fill="none" stroke="#51606e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="50" y="372" width="800" height="50" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450" y="404" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">흔하고 좋은 벨이 있는 병은 덜 놓친다</text>
+</svg>
